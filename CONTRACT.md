@@ -11764,3 +11764,62 @@ charged to this round as its
 first business and standing
 charged first among this
 round's family at OR-206.
+
+OR-204. The base gate, on main
+at 7c8cef53a82b6ec1cc1a60150be
+d6e6e4a232e62 extracted fresh
+through the API and verified
+blob for blob (21 blobs, no
+mismatches; the oracle at 14;
+the pin at 50). The gate's
+road ran through the device
+law's weather, and its
+launches stand disclosed
+whole. Launch 1 (14:59Z)
+extracted the trees and died
+in the gate's device wait when
+the restart at about 16:48Z
+killed the chain, no leg
+executed. Launch 2 (16:52Z)
+probed the device genuine in
+its own tree and ran the legs,
+but the window in the detached
+view, genuine from 16:52:14Z
+through 17:47:17Z, closed
+while the test leg stood in
+the shared slot's queue behind
+sibling holds, and the leg
+executed in the closed form:
+the store suite whole at 50
+passed, the streams suite at 8
+passed with exactly the eleven
+known device cells failing,
+clippy and fmt each clean;
+that execution counts nowhere
+as a gate, in the pattern of
+Round 33's launches 7 and 8,
+and its result stands banked
+in the lane record. Launch 3
+(18:46Z, the next boot probing
+genuine at three detached
+probes) executed inside the
+window, and the gate stands on
+it: cargo test, clippy and fmt
+each exit 0 at the first
+attempt, the suites at 69 in
+total, 50 store and 19
+streams, the device verified
+genuine in the gate tree's own
+probe (char device 1,7, a
+write raising ENOSPC), no
+failed cells. The battery at
+the base, driven in the same
+launch and window against both
+implementations, stands at 55
+cells with no splits, 39
+stream and 16 budget, the
+reroute flip and the past-
+capacity refusal standing
+where the stream law puts them
+(120 at 8,191 buffered bytes,
+1 at 8,192 and 8,193).
