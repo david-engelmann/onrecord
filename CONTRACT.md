@@ -11902,3 +11902,76 @@ budget constants stand at
 read at src/store.rs lines 30
 and 31 of the extracted base
 tree.
+
+OR-206. The realistic, charged
+first among the family: it
+stands NOT COMPLETED at Rounds
+32 and 33, and this round's
+bound of three disclosed
+attempts is spent whole
+without a completion, each
+attempt killed mid-composition
+by a runtime restart, in the
+pattern of the two rounds
+before it. The run stands at
+OR-115's shape, 3,100 cells,
+both implementations driven
+over the same corpora, the
+record composing in phase 1
+(the adds and the interleaved
+reads) before the later phases
+run. Attempt 1 (driver
+launched 19:42Z, the harness
+launched about 20:07Z once its
+window waits passed) composed
+its twin records to 500 lines,
+124,655 bytes, md5 5e59d0eae3f
+fa04f7811695d914c4495, the
+twins byte-identical, before
+the restart at about 20:28Z
+killed it in phase 1. Attempt
+2 (driver launched 20:31Z, the
+slot acquired 20:49Z) composed
+to 1,800 lines, 451,083 bytes,
+md5 089ec154c8ee597863e5c8e2c2
+a3e873, the twins byte-
+identical, the deepest corpse
+of the round, before the
+restart at about 22:49Z killed
+it in phase 1; its two-hour
+hold on the shared slot is
+also the queue the pin stage
+waited behind, as OR-205
+records. Attempt 3 (driver
+launched 23:21Z, the slot
+acquired 23:24Z, the chain by
+then done and the slot clear
+of this round's own work)
+composed to 1,400 lines,
+350,449 bytes, md5 dd05ccbb87e
+d9e2fe7953d9917318c28, the
+twins byte-identical, before
+the restart at about 00:47Z on
+2026-11-29 killed it in phase
+1. No split stands anywhere
+the three runs reached; the
+composition crawls because
+each oracle invocation stalls
+in device wait on this volume
+under the box's load, and no
+attempt has yet held an
+uninterrupted span long enough
+to finish phase 1. The
+completed form stands
+unchanged at 2,600 lines,
+652,833 bytes, md5 6cba153da88
+3f7b76ad69373719b72ac, and the
+completion is charged to Round
+35 as its first business, the
+ledger above standing as this
+round's whole account of the
+run. An honest non-completion
+is what stands here; no
+completion is claimed on
+anything but a whole run, and
+no whole run stands.
