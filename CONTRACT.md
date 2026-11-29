@@ -12920,3 +12920,60 @@ budget constants stand at
 read at src/store.rs lines 30
 and 31 of the extracted base
 tree.
+
+OR-218. The realistic, as
+standing business under OR-150
+and first business of this
+round for the fifth
+consecutive round: NOT
+COMPLETED. The bound of three
+harness launches in substance
+stands spent whole, each
+attempt killed in phase 1 by a
+runtime restart, and every
+attempt is recorded here
+whole. Attempt 1 in substance
+(launched 2026-11-29T17:43:38Z
+by the build lane under this
+lane's own lock, the device
+genuine at its probe) died in
+the restart at about 18:41Z;
+its twins stand byte-identical
+at 1,091 lines, 272,676 bytes,
+md5 d7bc2b7bb8091e077adcf4c8ee
+2196e2. Attempt 2 in substance
+(launched 2026-11-29T18:44:35Z
+by the build lane under the
+lane lock, the device genuine
+at its probe) ran detached
+across the lane seatings,
+adopted without interference
+by the first completion lane,
+and died in the restart at
+about 20:46Z; its twins stand
+byte-identical at 1,468 lines,
+367,881 bytes, md5 3eed28a2d19
+48abc2e43c3e07468d59f. Attempt
+3 in substance (launched
+2026-11-29T20:55:09Z by the
+second completion lane under
+the lane lock, the device
+genuine at its probe) died in
+the restart at about 22:45Z;
+its twins stand byte-identical
+at 1,395 lines, 349,119 bytes,
+md5 d6fb6bb497a0c446deb63c47cd
+cf47af. No split stands
+anywhere the three runs
+reached, and every attempt log
+stands empty, no split line
+ever printed, phase 1 never
+completing in any of them. The
+completed form stands
+unchanged at 3,100 cells with
+no splits on a record of 2,600
+lines, 652,833 bytes, md5 6cba
+153da883f7b76ad69373719b72ac,
+and the completion is charged
+to Round 37 as its first
+business.
