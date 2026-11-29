@@ -4,7 +4,12 @@ Cross-session memory where nothing is stored as a bare fact: every memory is a c
 
 Onrecord is an append-only claim store for agent memory. Every memory is stored as a claim with its receipts, who asserted it, when, and the evidence behind it, entry by entry. Claims are never edited, only superseded, and the record keeps the whole chain, so a later session can inspect or argue with what an earlier one believed. The store is a Rust library with a thin command line over a JSON lines file, and its own check recomputes every claim id and names any line that does not belong.
 
-[![ci](https://github.com/david-engelmann/onrecord/actions/workflows/ci.yml/badge.svg)](https://github.com/david-engelmann/onrecord/actions/workflows/ci.yml)
+<p align="center">
+  <a href="https://github.com/david-engelmann/onrecord/actions/workflows/ci.yml"><img src="https://github.com/david-engelmann/onrecord/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
+  <a href="https://github.com/david-engelmann/onrecord/actions/workflows/clean-install.yml"><img src="https://github.com/david-engelmann/onrecord/actions/workflows/clean-install.yml/badge.svg" alt="clean-install"></a>
+  <a href="https://github.com/david-engelmann/onrecord/actions/workflows/docs.yml"><img src="https://github.com/david-engelmann/onrecord/actions/workflows/docs.yml/badge.svg" alt="docs"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blueviolet.svg" alt="MIT License"></a>
+</p>
 
 ```console
 $ onrecord add record.jsonl --text "The staging deploy is broken" --asserter agent-a --at 2026-01-01T09:00:00Z --evidence trace:run-17 --subject deploy --due 2026-02-01
@@ -13,14 +18,33 @@ $ onrecord check record.jsonl
 the record is sound
 ```
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lockup-dark.svg">
+    <img src="docs/media/lockup-light.svg" alt="onrecord" width="780">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="docs/media/money-shot.gif" alt="onrecord subject conflict and self-audit CLI showcase" width="880">
+</p>
+
 ## Install
 
-A Rust toolchain is the only prerequisite. Clone the repo and install the command from it.
+### Prebuilt Binary (Linux & macOS)
+
+```console
+$ curl -fsSL https://raw.githubusercontent.com/david-engelmann/onrecord/main/install.sh | sh
+```
+
+The installer resolves the latest release tag, downloads the archive plus `SHA256SUMS`, and verifies the archive's SHA-256 before installing. No release has been published yet. The first follows the launch release sequence, and until then the source build below is the install route. The binstall metadata in Cargo.toml is a template for that first release, not an install route today.
+
+### Build from Source
 
 ```console
 $ git clone https://github.com/david-engelmann/onrecord
 $ cd onrecord
-$ cargo install --path .
+$ cargo install --path . --locked
 ```
 
 The build pulls in one more crate from this fleet, flighttape, at a pinned revision in Cargo.toml. Onrecord takes the timestamp grammar behind every asserted_at value and the canonical digest its claim ids rest on from flighttape, so both are defined once in the crate that owns them and never forked into this repo.
@@ -28,6 +52,16 @@ The build pulls in one more crate from this fleet, flighttape, at a pinned revis
 The same build gives the library. The crate is named onrecord and other crates in this fleet consume it as a library, tetlock among them.
 
 ## Quickstart
+
+From a local checkout of this repository:
+
+Try `subject`, `due`, and `check` immediately against the shipped `examples/demo_record.jsonl` ledger, or create a new ledger from scratch:
+
+```console
+$ onrecord subject examples/demo_record.jsonl deploy
+$ onrecord check examples/demo_record.jsonl
+the record is sound
+```
 
 Add a claim and read it back. The add prints the claim id, which the store derives from the claim content and its position in the record.
 
@@ -72,6 +106,12 @@ $ onrecord get record.jsonl claim-2946b699934e0f6b
 ```
 
 The get view returns the claim with its supersession chain, oldest first. A claim that nothing has superseded is its own chain of one.
+
+## Architecture
+
+<p align="center">
+  <img src="docs/media/architecture.svg" alt="onrecord position-bound claim ledger architecture" width="900">
+</p>
 
 ## Usage
 
@@ -142,10 +182,40 @@ the record is sound
 
 The store never invents a time. Every timestamp in a claim is one the caller supplied, and a timestamp the grammar refuses is refused by name at add time. Flighttape records the run and onrecord remembers across runs.
 
+## Performance
+
+<p align="center">
+  <img src="docs/media/benchmark-chart.svg" alt="benchmark profile" width="900">
+</p>
+
+Measured on hosted `ubuntu-latest` runners with a `--release` build (`590.6 KiB` binary). Details in [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
+
+| Claims in `record.jsonl` | Ledger Size | `onrecord check` | `onrecord subject` | `onrecord due` | `check` Throughput |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| `500` | `129.4 KiB` | `10.46 ms` | `12.44 ms` | `12.76 ms` | `47,801 claims/s` |
+| `2,000` | `520.1 KiB` | `41.57 ms` | `60.79 ms` | `62.50 ms` | `48,112 claims/s` |
+| `5,000` | `1303.5 KiB` | `127.21 ms` | `218.51 ms` | `216.86 ms` | `39,305 claims/s` |
+
+## Where `onrecord` Fits in the Retrospective Line
+
+<p align="center">
+  <img src="docs/media/retrospective-arc.svg" alt="Retrospective Line ten-repository architecture" width="900">
+</p>
+
+## Documentation
+
+- [Documentation Index](docs/README.md) & [Searchable Handbook](https://david-engelmann.github.io/onrecord/)
+- [Operator & Integrator Guide](docs/GUIDE.md)
+- [Technical Architecture](docs/ARCHITECTURE.md)
+- [Wire Formats & JSON Schemas](docs/FORMATS.md)
+- [Ecosystem Comparison](docs/COMPARISON.md)
+- [Performance Benchmarks](docs/PERFORMANCE.md)
+- [FAQ](docs/FAQ.md)
+
 ## Status
 
 The claim store is complete at its contracted scope and in daily use by its sibling tools. Closed perfection rounds, 35 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
 
 ## License
 
-MIT. See the LICENSE file.
+MIT. See the [LICENSE](LICENSE) file.
