@@ -30,12 +30,11 @@ Onrecord is an append-only claim store for agent memory. Every memory is stored 
 $ curl -fsSL https://raw.githubusercontent.com/david-engelmann/onrecord/main/install.sh | sh
 ```
 
-### Cargo Binstall or Build from Source
+The installer resolves the latest release tag, downloads the archive plus `SHA256SUMS`, and verifies the archive's SHA-256 before installing. No release has been published yet; the first follows the launch release sequence, and until then the source build below is the install route.
+
+### Build from Source
 
 ```console
-$ cargo binstall onrecord
-
-# Or build CLI + library crate from source
 $ git clone https://github.com/david-engelmann/onrecord
 $ cd onrecord
 $ cargo install --path . --locked
@@ -81,13 +80,13 @@ $ onrecord get record.jsonl claim-2946b699934e0f6b
   <img src="media/benchmark-chart.svg" alt="benchmark profile" width="900">
 </p>
 
-Measured on Apple M3 Max (`--release`, `745.8 KiB` binary; details in [docs/PERFORMANCE.md](performance.md)):
+Measured on hosted `ubuntu-latest` runners (`--release`, `590.6 KiB` binary; details in [docs/PERFORMANCE.md](performance.md)):
 
 | Claims in `record.jsonl` | Ledger Size | `onrecord check` | `onrecord subject` | `onrecord due` | `check` Throughput |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| `100` | `25.7 KiB` | `49.16 ms` | `39.83 ms` | `28.38 ms` | `2,034 claims/s` |
-| `1,000` | `263.8 KiB` | `254.18 ms` | `289.49 ms` | `284.4 ms` | `3,934 claims/s` |
-| `5,000` | `1326.1 KiB` | `1284.58 ms` | `1233.73 ms` | `1233.54 ms` | `3,892 claims/s` |
+| `500` | `129.4 KiB` | `10.46 ms` | `12.44 ms` | `12.76 ms` | `47,801 claims/s` |
+| `2,000` | `520.1 KiB` | `41.57 ms` | `60.79 ms` | `62.50 ms` | `48,112 claims/s` |
+| `5,000` | `1303.5 KiB` | `127.21 ms` | `218.51 ms` | `216.86 ms` | `39,305 claims/s` |
 
 ## Where `onrecord` Fits in the Retrospective Line
 
@@ -97,7 +96,7 @@ Measured on Apple M3 Max (`--release`, `745.8 KiB` binary; details in [docs/PERF
 
 ## Documentation
 
-- [Documentation Index](introduction.md) & [Searchable Handbook](https://david-engelmann.github.io/onrecord/)
+- [Documentation Index](https://github.com/david-engelmann/onrecord/blob/main/docs/README.md) & [Searchable Handbook](https://david-engelmann.github.io/onrecord/)
 - [Operator & Integrator Guide](guide.md)
 - [Technical Architecture](architecture.md)
 - [Wire Formats & JSON Schemas](formats.md)
@@ -107,7 +106,7 @@ Measured on Apple M3 Max (`--release`, `745.8 KiB` binary; details in [docs/PERF
 
 ## Status
 
-The claim store is complete at its contracted scope and in daily use by its sibling tools. Closed perfection rounds, 33 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
+The claim store is complete at its contracted scope and in daily use by its sibling tools. Closed perfection rounds, 34 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
 
 ## License
 

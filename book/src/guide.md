@@ -25,7 +25,7 @@ While `flighttape` records what happened inside a single session, `onrecord` pre
 
 ### Prebuilt Release Binary (`install.sh`)
 
-On Linux and macOS, install a prebuilt binary verified against `SHA256SUMS`:
+On Linux and macOS, install a prebuilt binary verified against `SHA256SUMS`. The installer resolves the latest release tag, downloads the archive plus `SHA256SUMS`, and verifies the archive's SHA-256 before installing. No release has been published yet; the first follows the launch release sequence, and until then the source build below is the install route:
 
 ```console
 $ ./install.sh
@@ -45,7 +45,7 @@ $ cd onrecord
 $ cargo install --path .
 ```
 
-Minimum supported Rust version is `1.74`.
+Minimum supported Rust version is `1.78`.
 
 ---
 
@@ -361,7 +361,7 @@ When defects are present, `check` prints every defect with its 1-based line numb
 
 ## 5. Multi-Agent Concurrency Guidance
 
-Every claim ID binds to its 0-based line `position` in `record.jsonl`. `Store::add` reads the current record to determine `position`, derives the ID, and appends the new line. If multiple OS processes or threads append concurrently to the same `record.jsonl`, serialize `add` calls with an external advisory lock on a companion lockfile (for example `flock record.jsonl.lock onrecord add record.jsonl ...` in shell scripts) so two writers never compute the same `position`.
+Every claim ID binds to its 0-based line `position` in `record.jsonl`. `Store::add` reads the current record to determine `position`, derives the ID, and appends the new line. `Store::add` serializes concurrent writers itself: before reading the record it takes an OS advisory lock (an in-process mutex plus a per-record lockfile under the system temp directory, held with `flock` on Unix or `LockFileEx` on Windows, with an additional `flock` on the record file itself on Unix), so two writers never compute the same `position` and no external lock is needed.
 
 ---
 
@@ -382,7 +382,7 @@ Every claim ID binds to its 0-based line `position` in `record.jsonl`. `Store::a
 - `onrecord::store::AddClaim`:
   - `text: Text`, `asserter: Text`, `asserted_at: Text`, `evidence: Value`
   - `supersedes: Option<Text>`, `subject: Option<Text>`, `due: Option<Text>`
-  - `extra: Vec<(Text, Value)>`: attaches custom domain keys onto the stored claim object. Extra keys are included in Canonical Form 1 ID derivation (`OR-6a`), preserved verbatim in `get`/`subject`/`due` views, and refused by name (`extra field <key> collides with a claim field`) if they collide with `id`, `text`, `asserter`, `asserted_at`, `evidence`, `supersedes`, `subject`, `due`, or an earlier key in `extra`.
+  - `extra: Vec<(Text, Value)>`: attaches custom domain keys onto the stored claim object. Extra keys are included in Canonical Form 1 ID derivation (`OR-6a`), preserved verbatim in `get`/`subject`/`due` views, and refused by name (`extra field <key> collides with a claim field`) if they collide with `id`, `text`, `asserter`, `asserted_at`, `evidence`, `supersedes`, or an earlier key in `extra`. The keys `subject` and `due` collide only when the request itself sets them: when `subject` or `due` is `None`, an `extra` key of that name is accepted and stored as a custom key.
 - Low-level verification helpers: `onrecord::{derive_id, claim_defects, load_record}`.
 
 ### Library Example (with `AddClaim.extra`)
@@ -423,15 +423,13 @@ fn append_confession() -> Result<String, onrecord::StoreError> {
 | `0` | Command succeeded (`check` found zero defects; `add`, `get`, `subject`, or `due` completed cleanly; `-h` / `--help` printed help). |
 | `1` | Domain or I/O refusal (`error, <reason>` on stderr), `check` found one or more record defects (printed on stdout), or unrecoverable stream/encoding failure when standard streams were closed at launch. |
 | `2` | CLI usage / argument parse error (`argparse`-compatible usage and error message on stderr). |
-| `120` | Buffered stdout or stderr flush failed at interpreter-mode shutdown (for example writing redirected output to a full device or broken pipe). |
+| `120` | Standard output or standard error flush failed at shutdown (for example writing redirected output to a full device or broken pipe). |
 
 ---
 
-## Shell Completions & `cargo-binstall`
+## Shell Completions
 
 ```sh
-cargo binstall onrecord
-
 # Shell completions (bash, zsh, fish, PowerShell)
 source completions/onrecord.bash
 ```

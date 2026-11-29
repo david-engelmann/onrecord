@@ -10,8 +10,9 @@ onrecord \- append-only self-verifying claim store for agent memory
 .I NAME
 .B \-\-at
 .I ISO8601
-.B \-\-evidence
+.RI [ \-\-evidence
 .I SRC:REF
+.RI ]...
 .RI [ options ]
 .br
 .B onrecord
@@ -23,13 +24,15 @@ onrecord \- append-only self-verifying claim store for agent memory
 maintains an append-only JSONL ledger of attributed, timestamped,
 evidence-backed claims keyed by position-bound Canonical Form 1 IDs
 .RB ( claim-<16hex> ).
-Updates append superseding claims without overwriting history, and supersession forks are refused (coordinate concurrent
+Updates append superseding claims without overwriting history, and supersession forks are refused (concurrent
 .B add
-writers externally until cross-platform file locking in PR #49 lands).
+calls serialize under an OS advisory file lock held by the store).
 .SH COMMANDS
 .TP
 .BI "add " "record.jsonl " "[required and optional flags]"
-Validate, derive position-bound ID, and append one claim line (optional
+Validate, derive position-bound ID, and append one claim line (repeatable
+.BR \-\-evidence ;
+optional
 .BR \-\-supersedes ,
 .BR \-\-subject ,
 .BR \-\-due ).
