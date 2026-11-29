@@ -12977,3 +12977,52 @@ lines, 652,833 bytes, md5 6cba
 and the completion is charged
 to Round 37 as its first
 business.
+
+OR-219. The closure gate, in
+OR-182's form: the closure
+content was staged locally and
+computed to its tree, the API
+tree asserted equal to it, and
+the gate executed whole on the
+staged tree and on the API
+extraction of it, each
+returning CLOSURE_GATE_OK with
+every leg at exit 0 (build,
+test at 50 store and 19
+streams, clippy, fmt, the
+battery at 55 cells with no
+splits), the device verified
+genuine in each gate tree's
+own probe at its hand. The
+item names no literal SHA, by
+the identity form; the closure
+tree's identity stands
+asserted by the equality and
+by the two executions, and no
+staging claim in it names a
+tree the gate did not run on.
+
+OR-220. Closure. The Status
+range above now reads OR-1 to
+OR-220. The README rounds line
+moves from 35 of 100 to 36 of
+100 in this commit alone.
+OR-51, the Mach-O constructor
+arm, stands discharged in this
+round: the takeover fold has
+landed whole since OR-215 was
+written, PR 49 merged as
+6a026f26 and PR 48 merged as
+f709c328 with merge tree
+645b7100, and the arm stands
+on main at src/main.rs line 40
+in its cfg_attr macOS form,
+read live at the completion
+lane's hand. The fold's own
+record stands recorded in this
+round at this item, not at
+Round 37's settlement as
+OR-215 stated at its read;
+OR-215 stands unrewritten, its
+at-read statement corrected
+here by addition.
