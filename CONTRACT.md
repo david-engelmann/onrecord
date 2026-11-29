@@ -12397,3 +12397,118 @@ budget constants stand at
 read at src/store.rs lines 30
 and 31 of the extracted base
 tree.
+
+OR-212. The realistic, charged
+first among the family in
+execution priority: it stands
+NOT COMPLETED at Rounds 32, 33
+and 34, and this round's bound
+of three disclosed harness
+launches is spent whole
+without a completion, each
+launch killed mid-composition
+by a runtime restart, in the
+pattern of the three rounds
+before it. The run stands at
+OR-115's shape, 3,100 cells,
+both implementations driven
+over the same corpora, the
+record composing in phase 1
+(the adds and the interleaved
+reads) before the later phases
+run. Three drivers before the
+bound's launches never
+launched a harness and count
+as no attempt under the bound,
+which governs harness
+launches: driver 1 (launched
+06:33:08Z, the device genuine
+at its probe) died queued on
+the shared slot in the restart
+at about 06:47Z; driver 2
+(launched 06:50:13Z) queued
+about forty minutes behind
+verified-live holds and was
+killed at the lane's hand
+unlaunched; driver 3 (launched
+07:22Z under the lane's own
+lock) probe-waited through
+ninety-one one-minute probes
+for a genuine window that
+never opened in its tree and
+died with its lane's transport
+error at 08:55:13Z. Attempt 1
+in substance (the ledger's
+attempt 3, launched 09:02:41Z
+by the completion lane on the
+fresh boot's genuine probe)
+died in the restart at about
+10:28Z in phase 1: the rust
+twin at 1,098 lines, 274,404
+bytes, md5 9577a8511160a44a240
+1a7c921a0d956; the oracle twin
+at 1,097 lines, 274,149 bytes,
+md5 fc38c9d49c832516b7784d1da9
+fa361f, an exact byte prefix
+of the rust twin, the kill
+landing inside add step 1,097
+after the rust side wrote its
+line and before the oracle
+side ran. Attempt 2 in
+substance (the ledger's
+attempt 4, launched 10:31:31Z)
+ran detached after its lane
+errored on a transport failure
+at 12:05Z, stood monitored
+without interference by the
+second completion lane from
+its seating, and died in the
+restart at about 12:51Z in
+phase 1: the twins byte-
+identical at 1,384 lines,
+346,398 bytes, md5 7a50097f3a4
+fea308c785008de588edd on both
+sides, the kill landing at a
+step boundary with both sides
+standing at the same step.
+Attempt 3 in substance (the
+ledger's attempt 5, launched
+12:54:41Z by the second
+completion lane on the fresh
+boot's genuine probe) died in
+the restart at about 14:31Z in
+phase 1: the rust twin at
+1,247 lines, 311,819 bytes,
+md5 9401872fbd5807885ba9824749
+ae5961; the oracle twin at
+1,246 lines, 311,583 bytes,
+md5 8b31426d9d54103caf2ca154c1
+7d5f6e, an exact byte prefix
+of the rust twin verified
+mechanically at that lane's
+hand, the kill landing inside
+add step 1,246 after the rust
+side wrote its line and before
+the oracle side ran. No split
+stands anywhere the three runs
+reached, and every attempt log
+stands empty; the composition
+crawls because each oracle
+invocation stalls in device
+wait on this volume under the
+box's load, and no launch has
+yet held an uninterrupted span
+long enough to finish phase 1.
+The completed form stands
+unchanged at 2,600 lines,
+652,833 bytes, md5 6cba153da88
+3f7b76ad69373719b72ac, and the
+completion is charged to Round
+36 as its first business, the
+ledger above standing as this
+round's whole account of the
+run. An honest non-completion
+is what stands here; no
+completion is claimed on
+anything but a whole run, and
+no whole run stands.
