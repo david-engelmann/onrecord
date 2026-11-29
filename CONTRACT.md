@@ -12836,3 +12836,87 @@ capacity refusal standing
 where the stream law puts them
 (120 at 8,191 buffered bytes,
 1 at 8,192 and 8,193).
+
+OR-217. The verification
+family at the base, each
+member executed whole at this
+round's own hand, the family
+run in the same lane-lock
+course as the base gate on the
+IP-130 precedent OR-216
+records, items 6 and 7
+carrying their own road as
+stated below. Provenance: the
+clean-rebuild pair at this
+round's own target path, the
+first build and the clean
+rebuild both at md5 6dddce8a81
+2329d10326bb81428cc6b7,
+identical. The value is build-
+path scoped, a property of
+this round's target path, and
+is stated so. The pin stands
+at the fleet pin 74a83298aeb31
+c82e62b9fb0c613f5bc8600799e:
+its suite at 241 over its
+nineteen result lines (the
+first line 3 passed) with the
+screen suite inside it at 13,
+exit 0. The golden's identity
+is its digest alone, per
+OR-151: convert, digest and
+verify each exit 0 in that
+same course, the tape at 1,663
+bytes digesting to cc9c4e01fca
+418dcc33114caf75fae1f6bf0d401f
+297b5d61f6776903fa955a3, and
+the pin tree carries exactly
+one file of 1,661 bytes (its
+conversion fixture) and none
+of 1,663, so the digest is the
+identity and no byte claim
+stands anywhere in this
+record. The oracle stands
+extracted whole at 0c25a9aa703
+b38c7579f7928d61443a881a62465
+(tree f88eb750, 14 blobs).
+Checklist item 6: the crate
+installs from the extracted
+tree, the installed binary at
+873,584 bytes. Item 7 runs
+from that installed binary:
+the README's add at its
+printed form, printing
+claim-2946b699934e0f6b; the
+get view at 719 bytes, byte-
+identical to the view the
+README prints; and check
+printing the record is sound;
+the run exits 0 whole. Items 6
+and 7 carry their own road,
+disclosed here: their first
+launch died at its log
+redirect in a drained exec
+before anything executed; the
+relaunched instance stood
+queued about twenty-five
+minutes on the shared build
+slot behind the same holds
+OR-216 records and was killed
+at this lane's hand
+unexecuted; and the pair ran
+whole under a lane-local lock
+on the same precedent, the
+lock path the only change.
+Item 3 passes outright: the
+repository description (read
+live this round), the README
+lede and the Cargo.toml
+description are byte-
+identical, graded here against
+the extracted base tree. The
+budget constants stand at
+(990, 988) and (989, 987),
+read at src/store.rs lines 30
+and 31 of the extracted base
+tree.
