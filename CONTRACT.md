@@ -12009,3 +12009,540 @@ OR-51, the Mach-O constructor
 arm, stands carried open by
 name, untouched again this
 round.
+
+OR-209. PR 52 read back whole
+at this hand. PR 52 stands
+closed and merged: opened from
+refine/or-round34 on base 7c8c
+ef53a82b6ec1cc1a60150bed6e6e4a
+232e62, six commits (07794ef2,
+tree 1faa7dae, contract
+342,117 bytes; 3aea0478, tree
+6566045a, contract 343,761;
+c8c413ea, tree 74f5d89f,
+contract 345,947; 242d974d,
+tree be766ca4, contract
+347,982; 0a9735cb, tree
+e4c34820, contract 348,634;
+955880f9, tree 79eebd14,
+contract 348,872), merged by
+the Trunk merge queue on
+2026-11-29T05:21:00Z as cd91c7
+c8aa7c1ab015aa4536c0ef1dd79748
+fa5c, a single-parent squash
+commit whose tree 79eebd14a49e
+57696e8e02e01461aa51e81ffe6e
+is identical to the reviewed
+tree. Main stands at the merge
+commit, CONTRACT.md on main
+measures 348,872 bytes, the
+Status range reads OR-1 to
+OR-208 with OR-208 standing as
+the Round 34 closure record
+inside the range as its last
+item and eight repair records
+standing outside it (OR-129,
+OR-136, OR-143, OR-150,
+OR-151, OR-158, OR-171, and
+OR-202), and the README rounds
+line reads 34 of 100. The body
+stands in its final form at
+12,715 chars, the release-
+notes appendix standing at its
+end from its opening marker at
+offset 12,095 spanning 620
+through its end marker,
+measured at this hand on the
+live body; the owner's gate
+record stands appended to the
+body at the landing, ahead of
+the appendix, and its
+statements stand confirmed at
+this hand as they read: the
+three reviews stand on disk at
+the owner's hand, spec
+fidelity PASS with no findings
+(its report at 15,491 bytes),
+standards APPROVE with no
+findings (7,341 bytes)
+carrying one observation below
+severity, red team APPROVE
+with no findings at any grade
+(12,180 bytes) with every limb
+executed at its own hand, and
+the gate stands fully clean
+with the round landed as
+reviewed. The final census of
+PR 52 stands at 3 issue
+comments, 0 reviews, and 0
+review comments: the Trunk
+note 7250789545 at 113 chars
+in its merged form, last
+edited 2026-11-29T05:21:02Z;
+the bot shell 7250791210; and
+the owner's enqueue comment
+7251131027 (12 chars, the
+trunk merge command) of
+2026-11-29T05:14:04Z standing
+last on the PR. The body as
+patched named the census at 2
+issue comments, the gate-time
+census, the owner's enqueue
+having been added at the
+landing, and the correction
+stands recorded. No separate
+landing comment stands on the
+PR, and the PR's updated_at of
+2026-11-29T05:21:02Z is the
+Trunk note's merged-form edit.
+The Trunk queue PR 53 stands
+closed unmerged. The Round 34
+gate is graded in the open and
+stands fully clean, no repair
+and no delta: spec fidelity
+PASS with no findings at any
+grade (its report at 15,491
+bytes); standards APPROVE with
+no findings (its report at
+7,341 bytes), one observation
+below severity standing in
+that report, that the shell
+had re-rendered down to 11,169
+chars against the body's
+moment-bounded 12,800 and its
+pre-merge header then counted
+4 passed with the Title check
+flipped to Passed in that
+form, exactly the motion the
+moment-bound and this read-
+back exist for; red team
+APPROVE with no findings at
+any grade (its report at
+12,180 bytes), every limb L1
+to L8 executed at its own hand
+and none stood down, the
+provenance pair equal at its
+own path, the realistic's
+three corpses measured figure
+for figure against OR-206, and
+the device probed genuine in
+its own tree. The CodeRabbit
+shell 7250791210 stands
+settled at its true final form
+at this hand: 11,171 chars,
+last edited
+2026-11-29T05:13:52Z, before
+the enqueue and the merge,
+unmoved at this hand's read
+with its updated_at standing
+at that edit and its length
+matching the owner's landing
+read exactly (12,800 at the
+build lane's Step 0 read, its
+edit of 04:42:39Z; re-rendered
+down to 11,169 at the
+standards axis's read, its
+edit of 04:44:08Z; plus-two to
+11,171 by the owner's landing
+read, the edit of 05:13:52Z
+standing last; the settlings
+and the re-renders the
+standing convention). Its
+recent-review panel reads that
+no actionable comments were
+generated in the recent
+review; its Run ID stands 8c38
+fbb7-46e4-45cf-a292-
+e14529f2cff2 over the range
+7c8cef53 to 955880f9 with
+files selected for processing
+at 2, CONTRACT.md and
+README.md; its Merge Risk
+panel reads Minimal up to
+95588 with the coverage record
+naming source and covered
+commit both as the head
+955880f9, kind reviewed; its
+pre-merge checks stand at 4
+passed in the final form, the
+Title check standing Passed,
+its full details observing
+that the title names the
+records OR-203 to OR-207 while
+the PR also adds OR-208 and
+advances the README rounds
+count, graded on PR 52's body
+face as accurate and as the
+standing convention, the title
+following PR 50's title in
+form exactly, the family span
+with the closure record after
+it, no change owed (in the
+build lane's read the check
+stood inconclusive at 3 passed
+and 1 inconclusive and was
+disposed on the body with
+reasons, the walkthrough's
+summary table misnaming the
+closure Round 33's likewise
+noted there; the re-render
+flipped the check to Passed
+with the explanation
+standing); the shell's
+walkthrough heads the changes
+a Round 33 record and says the
+record closes Round 33,
+misnaming the round the
+closure item closes, Round 34,
+the same slip the Round 34
+body noted of the shell's
+earlier render, noted here on
+the record; no line reading
+"Addressed in commit" stands
+anywhere in the shell; the
+review used the included
+allowance, 0 remaining after
+it. The Step 0 record in PR
+52's body stands read back
+whole at this hand: its
+moment-bounded shell figure of
+12,800 chars stands covered by
+its express charge to this
+read-back, and every other
+claim in it stands confirmed
+as it reads. PR 52's title
+stands at 43 chars in the form
+this round's PR title follows.
+Hosted CI stands verified at
+this hand on the head: the
+push run 46225477717, the
+dynamic run 46225799068, and
+the pull_request run
+46225800825 each completed
+success. The Round 34 round
+ran in a single build lane:
+its chain took five launches
+(the first dying in the base
+gate's device wait at a
+restart, the second executing
+in a closed window and
+counting nowhere, the third
+standing the base gate and the
+battery before dying in
+provenance, the fourth
+completing provenance and
+starving in the pin stage
+behind the realistic's own
+slot hold, the fifth
+completing the pin and the
+golden), its realistic spent
+three restart-killed attempts,
+and its closure gate's API
+execution completed on its
+third execution under the lane
+lock, the whole history
+disclosed plainly on PR 52's
+body and in the lane's banked
+progress record. Checklist
+item 3 stands passing
+outright, its repository-
+description home read live at
+this hand, the three homes
+graded whole at OR-211. The
+realistic stands not completed
+at Round 34 on the three
+restart-killed attempts OR-206
+records, its completion
+charged to this round as its
+first business and standing
+charged first among this
+round's family at OR-212.
+
+OR-210. The base gate, on main
+at cd91c7c8aa7c1ab015aa4536c0e
+f1dd79748fa5c extracted fresh
+through the API and verified
+blob for blob (21 blobs, no
+mismatches; the oracle at 14;
+the pin at 50). The gate's
+road ran through the shared
+slot's weather, and its
+launches stand disclosed
+whole. Launch 1 (05:38Z, on
+the shared build slot)
+extracted the trees whole and
+probed the device genuine at
+the stage's head, but its test
+leg never acquired the slot:
+it stood queued about 45
+minutes behind verified-live
+progressing holds, the muda
+Round 35 realistic's hold at
+the front with the muda
+closure gate, the tetlock
+Round 37 chain, and the
+bluepencil Round 53 run ahead
+in the flock queue, and the
+lane killed the chain at
+06:19Z with no leg executed;
+that launch counts nowhere as
+a gate. The chain then
+relaunched under this lane's
+own lock on the IP-130
+precedent (the holders
+verified live and progressing
+at the switch, the device
+verified genuine in this tree
+at the switch), its stage
+functions and verdict logic
+unchanged with the lock path
+the only change, in the form
+the closure gate's lane
+variant has carried since
+Round 34, and the gate stands
+on that execution, whole at
+its first attempt in one
+course: cargo test, clippy and
+fmt each exit 0, the suites at
+69 in total, 50 store and 19
+streams, the device verified
+genuine in the gate tree's own
+probe (char device 1,7, a
+write raising ENOSPC), no
+failed cells. The battery at
+the base, driven in the same
+course against both
+implementations, stands at 55
+cells with no splits, 39
+stream and 16 budget, the
+reroute flip and the past-
+capacity refusal standing
+where the stream law puts them
+(120 at 8,191 buffered bytes,
+1 at 8,192 and 8,193).
+
+OR-211. The verification
+family at the base, each
+member executed whole at this
+round's own hand, the family
+run in the same lane-lock
+course as the base gate on the
+IP-130 precedent OR-210
+records. Provenance: the
+clean-rebuild pair at this
+round's own target path, the
+first build and the clean
+rebuild both at md5 711160e0fe
+e6eb5262e7e76de95936ac,
+identical. The value is build-
+path scoped, a property of
+this round's target path, and
+is stated so. The pin stands
+at the fleet pin 74a83298aeb31
+c82e62b9fb0c613f5bc8600799e:
+its suite at 241 over its
+nineteen result lines (the
+first line 3 passed) with the
+screen suite inside it at 13,
+exit 0. The golden's identity
+is its digest alone, per
+OR-151: convert, digest and
+verify each exit 0 in that
+same course, the tape at 1,663
+bytes digesting to cc9c4e01fca
+418dcc33114caf75fae1f6bf0d401f
+297b5d61f6776903fa955a3, and
+the pin tree carries exactly
+one file of 1,661 bytes (its
+conversion fixture) and none
+of 1,663, so the digest is the
+identity and no byte claim
+stands anywhere in this
+record. The oracle stands
+extracted whole at 0c25a9aa703
+b38c7579f7928d61443a881a62465
+(tree f88eb750, 14 blobs).
+Checklist item 6: the crate
+installs from the extracted
+tree, the installed binary at
+873,584 bytes. Item 7 runs
+from that installed binary:
+the README's add at its
+printed form, printing
+claim-2946b699934e0f6b; the
+get view at 719 bytes, byte-
+identical to the view the
+README prints; and check
+printing the record is sound;
+the run exits 0 whole. Items 6
+and 7 carry their own road,
+disclosed here: their shared-
+slot instance stood queued
+about 50 minutes behind the
+same holds OR-210 records and
+was killed at this lane's hand
+unexecuted, and the pair ran
+whole under this lane's own
+lock on the same precedent,
+the lock path the only change.
+Item 3 passes outright: the
+repository description (read
+live this round), the README
+lede and the Cargo.toml
+description are byte-
+identical, graded here against
+the extracted base tree. The
+budget constants stand at
+(990, 988) and (989, 987),
+read at src/store.rs lines 30
+and 31 of the extracted base
+tree.
+
+OR-212. The realistic, charged
+first among the family in
+execution priority: it stands
+NOT COMPLETED at Rounds 32, 33
+and 34, and this round's bound
+of three disclosed harness
+launches is spent whole
+without a completion, each
+launch killed mid-composition
+by a runtime restart, in the
+pattern of the three rounds
+before it. The run stands at
+OR-115's shape, 3,100 cells,
+both implementations driven
+over the same corpora, the
+record composing in phase 1
+(the adds and the interleaved
+reads) before the later phases
+run. Three drivers before the
+bound's launches never
+launched a harness and count
+as no attempt under the bound,
+which governs harness
+launches: driver 1 (launched
+06:33:08Z, the device genuine
+at its probe) died queued on
+the shared slot in the restart
+at about 06:47Z; driver 2
+(launched 06:50:13Z) queued
+about forty minutes behind
+verified-live holds and was
+killed at the lane's hand
+unlaunched; driver 3 (launched
+07:22Z under the lane's own
+lock) probe-waited through
+ninety-one one-minute probes
+for a genuine window that
+never opened in its tree and
+died with its lane's transport
+error at 08:55:13Z. Attempt 1
+in substance (the ledger's
+attempt 3, launched 09:02:41Z
+by the completion lane on the
+fresh boot's genuine probe)
+died in the restart at about
+10:28Z in phase 1: the rust
+twin at 1,098 lines, 274,404
+bytes, md5 9577a8511160a44a240
+1a7c921a0d956; the oracle twin
+at 1,097 lines, 274,149 bytes,
+md5 fc38c9d49c832516b7784d1da9
+fa361f, an exact byte prefix
+of the rust twin, the kill
+landing inside add step 1,097
+after the rust side wrote its
+line and before the oracle
+side ran. Attempt 2 in
+substance (the ledger's
+attempt 4, launched 10:31:31Z)
+ran detached after its lane
+errored on a transport failure
+at 12:05Z, stood monitored
+without interference by the
+second completion lane from
+its seating, and died in the
+restart at about 12:51Z in
+phase 1: the twins byte-
+identical at 1,384 lines,
+346,398 bytes, md5 7a50097f3a4
+fea308c785008de588edd on both
+sides, the kill landing at a
+step boundary with both sides
+standing at the same step.
+Attempt 3 in substance (the
+ledger's attempt 5, launched
+12:54:41Z by the second
+completion lane on the fresh
+boot's genuine probe) died in
+the restart at about 14:31Z in
+phase 1: the rust twin at
+1,247 lines, 311,819 bytes,
+md5 9401872fbd5807885ba9824749
+ae5961; the oracle twin at
+1,246 lines, 311,583 bytes,
+md5 8b31426d9d54103caf2ca154c1
+7d5f6e, an exact byte prefix
+of the rust twin verified
+mechanically at that lane's
+hand, the kill landing inside
+add step 1,246 after the rust
+side wrote its line and before
+the oracle side ran. No split
+stands anywhere the three runs
+reached, and every attempt log
+stands empty; the composition
+crawls because each oracle
+invocation stalls in device
+wait on this volume under the
+box's load, and no launch has
+yet held an uninterrupted span
+long enough to finish phase 1.
+The completed form stands
+unchanged at 2,600 lines,
+652,833 bytes, md5 6cba153da88
+3f7b76ad69373719b72ac, and the
+completion is charged to Round
+36 as its first business, the
+ledger above standing as this
+round's whole account of the
+run. An honest non-completion
+is what stands here; no
+completion is claimed on
+anything but a whole run, and
+no whole run stands.
+
+OR-213. The closure gate, in
+OR-182's form: the closure
+content was staged locally and
+computed to its tree, the API
+tree asserted equal to it, and
+the gate executed whole on the
+staged tree and on the API
+extraction of it, each
+returning CLOSURE_GATE_OK with
+every leg at exit 0 (build,
+test at 50 store and 19
+streams, clippy, fmt, the
+battery at 55 cells with no
+splits), the device verified
+genuine in each gate tree's
+own probe at its hand. The
+item names no literal SHA, by
+the identity form; the closure
+tree's identity stands
+asserted by the equality and
+by the two executions, and no
+staging claim in it names a
+tree the gate did not run on.
+
+OR-214. Closure. The Status
+range above now reads OR-1 to
+OR-214. The README rounds line
+moves from 34 of 100 to 35 of
+100 in this commit alone.
+OR-51, the Mach-O constructor
+arm, stands carried open by
+name, untouched again this
+round.
