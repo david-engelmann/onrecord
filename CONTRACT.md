@@ -12512,3 +12512,27 @@ is what stands here; no
 completion is claimed on
 anything but a whole run, and
 no whole run stands.
+
+OR-213. The closure gate, in
+OR-182's form: the closure
+content was staged locally and
+computed to its tree, the API
+tree asserted equal to it, and
+the gate executed whole on the
+staged tree and on the API
+extraction of it, each
+returning CLOSURE_GATE_OK with
+every leg at exit 0 (build,
+test at 50 store and 19
+streams, clippy, fmt, the
+battery at 55 cells with no
+splits), the device verified
+genuine in each gate tree's
+own probe at its hand. The
+item names no literal SHA, by
+the identity form; the closure
+tree's identity stands
+asserted by the equality and
+by the two executions, and no
+staging claim in it names a
+tree the gate did not run on.
