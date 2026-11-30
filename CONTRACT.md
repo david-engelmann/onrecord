@@ -14250,3 +14250,98 @@ therefore not asserted: 55
 battery cells stand in OR-229,
 and no realistic figure joins
 them.
+
+OR-232. The closure gate for
+Round 38 runs whole on the
+closure tree itself, the tree
+this round's closure commit
+carries, staged locally from
+the item files and asserted
+equal to the tree the API
+builds from the same inputs
+before any push. Its battery
+leg and its device-dependent
+cells contract only from a
+genuine /dev/full window
+probed in the gate's own
+process tree. Its figures
+stand in the closure item that
+follows and on the pull
+request record; the gate's
+verdict is contracted here as
+CLOSURE_GATE_OK on both the
+staged tree and the API
+extraction of the pushed
+closure tree, each with its
+closing pair equal.
+
+OR-233. Round 38 closes. The
+Status range above now reads
+OR-1 to OR-233, this closure
+record inside it as its last
+item, and the README rounds
+line moves from 37 to 38 in
+this commit alone. The round
+stands on the folded main at c
+6dbc46909805eca88270270a5e583d
+66511a660 (contract at 393,731
+bytes, the range at OR-1 to
+OR-226) and carries the
+settlement of pull request 60
+whole at OR-228 and OR-229
+(the shell at its true final
+form of 11,601 bytes, the
+final census at 3, 0, 0, the
+gate FULLY CLEAN on its true
+figures, the landing recorded
+whole), the base gate and the
+battery at OR-229 (cargo 70 as
+51 store and 19 streams at 0
+failed, clippy and fmt clean,
+the battery at 55 cells and 0
+splits with the reroute flip
+at its contracted points), the
+provenance pair's equality,
+the pin suite at 241 over 19,
+the golden whole by digest,
+items 6 and 7, item 3 at its
+three homes, and the budget
+constants at OR-230, and the
+realistic's non-completion
+recorded whole at OR-231
+(three launches in substance,
+no result file, no total
+asserted, completion charged
+to Round 39 as its first
+business). The closure gate
+ran whole on the closure tree
+itself under the device law:
+cargo 70 as 51 store and 19
+streams at 0 failed on the
+closure tree, its closing
+pairs standing equal at md5 0f
+6daee3d6b2b3ef5bf922ea6e3eb7dd
+on the staged target and md5 3
+d26688b893c827c71762a38cb6d744
+f on the API target (the value
+build-path scoped, the
+contracted property the pair's
+equality on each), the verdict
+CLOSURE_GATE_OK on both the
+staged tree and the API
+extraction of the pushed
+closure tree (each run's legs
+standing all green at its
+runner's last write, each
+runner dying under load after
+its battery and its closing-
+pair leg completed by this
+lane's own hand on its own
+target, each pair equal).
+Round 39 opens at OR-234. Its
+settlement item reads this
+round's pull request whole,
+this shell's true final form
+included, and its first
+business is the realistic's
+completion.
