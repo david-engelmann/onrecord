@@ -13573,3 +13573,58 @@ range above now reads OR-1 to
 OR-226. The README rounds line
 moves from 36 of 100 to 37 of
 100 in this commit alone.
+
+OR-227. Repair record,
+appended after the Round 37
+gate reviews of the closure
+head, answering the spec
+axis's finding S-2 (Minor)
+against OR-221, with OR-221
+unrewritten. One clause stands
+corrected by this record:
+OR-221 states the
+reconciliation's README is
+folded main's promoted text
+with its rounds line 'at 36 of
+100 on line 216 alone'. The
+line number stands off by one,
+re-measured at this repair
+lane's hand from the blobs
+themselves: folded main's
+README (tree 645b7100, blob
+ae5c1dd9, 9,208 bytes) and the
+reconciled README (tree
+4334e171, blob b57a85b6, 9,208
+bytes) differ on exactly one
+line, the rounds line, 35 of
+100 to 36 of 100, and that
+line is line 217 in both
+files, counted 1-indexed from
+each file's opening title
+line, the two files otherwise
+byte-identical. The clause's
+substance, the count of one
+differing line, and every
+other figure in OR-221 stand
+exactly as OR-221 states them,
+and no figure in any item
+changes on this correction.
+The gate's standing at this
+repair: the spec axis returned
+REPAIR on two Minor findings,
+S-1 against the PR body alone,
+discharged by the owner's body
+patch and not by this record,
+and S-2 here; the standards
+axis APPROVE with no findings;
+and the red team APPROVE with
+no findings at any grade,
+every limb executed at its own
+hand. OR-221 stands
+unrewritten in every other
+particular, and nothing else
+in this round's record is
+implicated by this correction.
+This record stands outside the
+Status range, which continues
+to run through OR-226.
