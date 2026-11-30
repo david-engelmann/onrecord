@@ -14088,3 +14088,77 @@ the device-dependent cells
 contracted only from the
 genuine window with the probe
 at the battery's own head.
+
+OR-230. The remaining
+families, each re-measured on
+the folded trees at this
+round's hand. Provenance
+stands as the clean-rebuild
+pair's equality at this lane's
+path: the first build and the
+clean rebuild of the folded
+base tree both stand at md5 f5
+66c510d408a324f1867068b88cbf90
+, byte-identical (the value is
+build-path scoped and stands
+as this round's; the
+contracted property is the
+pair's equality, and the
+battery of OR-229 ran on a
+byte-for-byte copy of the
+first build). The pin suite on
+the pinned flighttape tree (74
+a83298aeb31c82e62b9fb0c613f5bc
+8600799e, extracted fresh
+through the API at this lane's
+target path and verified blob
+for blob, 50 blobs at 0
+mismatches) stands at 241
+tests passed and 0 failed over
+19 result lines, the first
+line at 3 passed and the
+screen suite among them at 13,
+the device standing genuine in
+the suite's own process tree
+at its head probe. The golden
+stands whole by the digest
+alone (OR-151): the pin tree's
+own command line converts its
+only conversion fixture to a
+tape of 1,663 bytes at exit 0,
+its digest prints cc9c4e01fca4
+18dcc33114caf75fae1f6bf0d401f2
+97b5d61f6776903fa955a3, and
+its verify exits 0; the pin
+tree carries exactly one file
+of 1,661 bytes (tests/fixtures
+/claude_session_synthetic.json
+l) and no file of 1,663 bytes.
+Items 6 and 7 stand re-proven
+from the binary installed at
+this round's hand under this
+lane's own lock (cargo install
+--locked from the folded base
+tree): the installed binary
+stands at 662,632 bytes (the
+fold's stripped release
+profile), its add of the
+README's quickstart record
+prints claim-2946b699934e0f6b,
+its get view stands at 719
+bytes byte-identical to the
+view the README prints, and
+its check prints the record is
+sound. Storefront item 3
+stands passing outright at all
+three homes: the repository
+description (read live), the
+README lede, and the
+Cargo.toml description in the
+folded base tree stand byte-
+identical at 194 chars. The
+budget constants stand re-read
+at src/store.rs lines 30 and
+31 of the folded base tree:
+BUDGET_READ (990, 988) and
+BUDGET_READ_NARROW (989, 987).
