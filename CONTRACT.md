@@ -13026,3 +13026,275 @@ OR-215 stated at its read;
 OR-215 stands unrewritten, its
 at-read statement corrected
 here by addition.
+
+OR-221. PR 58 read back whole
+at this hand. PR 58 stands
+closed and merged: opened from
+refine/or-round36 on base 9aa7
+7245d6c5f518bfbf41b6adba188b04
+de005d, six commits on the
+branch (1ecfa11f, tree
+197172b2, contract 370,132
+bytes; ab46bea5, tree
+958bde53, contract 371,810;
+69203a6b, tree bfe95d5a,
+contract 374,095; a7ee2a0f,
+tree af5e0d48, contract
+375,678; f28ed2b4, tree
+29a2674a, contract 377,006;
+and the owner's landing
+reconciliation merge commit
+6b0d6329, tree 4334e171,
+parents f28ed2b4 and
+f709c328), merged by the Trunk
+merge queue on
+2026-11-30T01:18:32Z as cde972
+1e585dec88a79a6cee06a528b81e45
+6173, a single-parent squash
+commit whose tree 4334e1712e49
+fb233e629f38e763796f071449a6
+is identical to the reconciled
+head's tree. The
+reconciliation stands recorded
+whole: the round branch was
+built on pre-fold main
+9aa77245 and main had advanced
+to folded main f709c32891d1f29
+3ac2b1e883f073585be0fea36, so
+the owner merged folded main
+into the branch as 6b0d6329,
+its tree's recursive diff
+against folded main listing
+exactly CONTRACT.md and
+README.md, the contract blob
+the reviewed head's own, the
+README folded main's promoted
+text with its rounds line at
+36 of 100 on line 216 alone,
+hosted CI green whole on the
+reconciled head before the
+enqueue. Main stands at the
+merge commit, CONTRACT.md on
+main measures 377,006 bytes,
+the Status range reads OR-1 to
+OR-220 with OR-220 standing as
+the Round 36 closure record
+inside the range as its last
+item and eight repair records
+standing outside it (OR-129,
+OR-136, OR-143, OR-150,
+OR-151, OR-158, OR-171, and
+OR-202), and the README rounds
+line reads 36 of 100, the
+README standing as the fold's
+promoted text. The body stands
+in its final form at 13,646
+chars, the release-notes
+appendix standing at its end
+from its opening marker at
+offset 13,143 spanning 503
+through its end marker in the
+re-rendered form the
+reconciliation push produced,
+measured at this hand on the
+live body; the owner's gate
+record stands appended to the
+body at the landing, ahead of
+the appendix, and its
+statements stand confirmed at
+this hand as they read: the
+three reviews stand complete
+on the reviewed head f28ed2b4
+and the gate stands fully
+clean, spec fidelity PASS with
+no findings (its report at
+7,969 bytes), standards
+APPROVE with no findings
+(7,609 bytes), red team
+APPROVE with no findings at
+any grade (8,834 bytes) with
+every limb executed at its own
+hand, and the landing
+reconciliation stands executed
+as charged. The final census
+of PR 58 stands at 3 issue
+comments, 0 reviews, and 0
+review comments: the Trunk
+note 7264213981 at 113 chars
+in its merged form, last
+edited 2026-11-30T01:18:36Z at
+the merge; the bot shell
+7264216608; and the owner's
+enqueue comment 7265901897 (12
+chars, the trunk merge
+command) of
+2026-11-30T01:10:08Z. The gate
+record on the body named the
+census at 2 issue comments,
+the gate-time census, the
+owner's enqueue having been
+added at the landing after it,
+and the correction stands
+recorded. No separate landing
+comment stands on the PR. The
+Trunk queue PR 59 stands
+closed unmerged. The Round 36
+gate is graded in the open and
+stands fully clean, no repair
+and no delta: spec fidelity
+PASS with no findings at any
+grade (its report at 7,969
+bytes); standards APPROVE with
+no findings at any grade (its
+report at 7,609 bytes), one
+observation below severity
+standing on its report, that
+the build lane's landing note
+to the owner stands in the
+lane's banked progress record
+rather than as a sentence on
+the body, its substance
+carried on the body, no repair
+owed; red team APPROVE with no
+findings at any grade (its
+report at 8,834 bytes), every
+limb L1 to L7 executed at its
+own hand and none stood down,
+the provenance pair equal at
+its own path, the closure gate
+returned CLOSURE_GATE_OK on
+its own verified extraction of
+the closure tree, OR-51's
+discharge verified on landed
+main itself, and the
+realistic's three corpses re-
+measured from the files figure
+for figure against OR-218. The
+CodeRabbit shell 7264216608
+stands settled at its true
+final form at this hand:
+10,865 chars, last edited
+2026-11-30T01:10:13Z, after
+the reconciliation push and
+before the merge, read whole
+at this hand (10,802 at the
+build lane's Step 0 read, its
+edit of 2026-11-29T23:11:12Z;
+plus-two to 10,804 at the
+standards axis's read; the
+reconciliation push then re-
+rendered the shell whole
+against the reconciled head,
+its final form standing at
+10,865 by this hand's read,
+the edit of 01:10:13Z standing
+last; the settlings and the
+re-renders the standing
+convention). Its recent-review
+panel reads that no actionable
+comments were generated in the
+recent review; its Run ID in
+the final form stands 13647127
+-9297-421e-a489-d68f0d1427f9
+over the span f28ed2b4 to
+6b0d6329 with files selected
+for processing at 1,
+README.md, the reconciliation
+commit's own change, and the
+earlier render the body
+records (Run ID 19ee9205-4636-
+4847-80af-9f29af2ea55f over
+the span f709c328 to f28ed2b4,
+files selected 2, CONTRACT.md
+and README.md) stands
+superseded by the final form,
+stated here so the record
+carries both; its Merge Risk
+panel reads Minimal up to
+6b0d6 with the coverage record
+naming source and covered
+commit both as the reconciled
+head 6b0d6329, kind reviewed;
+its pre-merge checks stand at
+4 passed in the final form,
+the Title check standing
+Passed, its full details
+observing that the title names
+the OR-215 to OR-219 range
+while the objectives describe
+OR-215 to OR-220, the range
+stopping one item short, and
+that the author states the
+range is kept as the standing
+convention, so the mismatch is
+a minor scope note and does
+not make the title misleading,
+graded on PR 58's body face as
+accurate and as the standing
+convention, the title
+following PR 54's title in
+form exactly, the family span
+with the closure record after
+it, no change owed; the
+shell's walkthrough names the
+round correctly throughout,
+records the closure and the
+discharged OR-51, and carries
+no slip noted against it; no
+line reading "Addressed in
+commit" stands anywhere in the
+shell; the review used the
+included allowance, 0
+remaining after it. The Step 0
+record in PR 58's body stands
+read back whole at this hand:
+its moment-bounded shell
+figure of 10,802 chars stands
+covered by its express charge
+to this read-back, and every
+other claim in it stands
+confirmed as it reads. PR 58's
+title stands at 43 chars in
+the form this round's PR title
+follows. Hosted CI stands
+verified at this hand on both
+heads: on the reviewed head
+f28ed2b4 the push run
+46321322022, the dynamic run
+46321552139, and the
+pull_request runs 46321555341,
+46321555392, and 46321555427
+each completed success, the
+check run gate success on both
+events; on the reconciled head
+6b0d6329 the push runs
+46332810088 and 46332810133,
+the dynamic run 46332811351,
+and the pull_request runs
+46332816818, 46332816820, and
+46332816849 each completed
+success, the gate success on
+both events. The Round 36
+round ran across three lane
+seatings and a landing
+reconciliation lane, each
+seating ended by a transport
+failure or a restart and each
+banked whole before it ended,
+the whole history disclosed
+plainly on PR 58's body and in
+the lane's banked progress
+record. Checklist item 3
+stands passing outright, its
+repository-description home
+read live at this hand, the
+three homes graded whole at
+OR-223. The realistic stands
+not completed at Round 36 on
+the three restart-killed
+attempts OR-218 records, its
+completion charged to this
+round as its first business
+and standing charged first
+among this round's family at
+OR-224.
