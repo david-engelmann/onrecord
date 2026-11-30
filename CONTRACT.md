@@ -13298,3 +13298,84 @@ round as its first business
 and standing charged first
 among this round's family at
 OR-224.
+
+OR-222. The base gate, on main
+at cde9721e585dec88a79a6cee06a
+528b81e456173 extracted fresh
+through the API and verified
+blob for blob (75 blobs, no
+mismatches; the oracle at 14;
+the pin at 50). The gate's
+road ran through the shared
+slot's weather and a stale
+pairing constant, and its
+launches stand disclosed
+whole. Launch 1 (01:48Z, on
+the shared build slot)
+extracted the trees whole and
+probed the device genuine at
+the stage's head, but its test
+leg never acquired the slot:
+it stood queued about twenty-
+five minutes behind verified-
+live progressing holds, the
+flighttape Round 54 red team's
+heavy leg at the front with
+the tetlock Round 40 chain
+also queued, and the lane
+killed the chain by its exact
+process ids with no leg
+executed; that launch counts
+nowhere as a gate. The chain
+relaunched under this lane's
+own lock on the IP-130
+precedent (the device verified
+genuine in this tree at the
+switch), its stage functions
+and verdict logic unchanged
+with the lock path the only
+change, in the form the
+closure gate's lane variant
+has carried since Round 34.
+Its first course halted at the
+base gate on the stage's
+pairing check alone: every leg
+stood at exit 0 (test, clippy,
+and fmt), the device genuine,
+the failed-cells list empty,
+but the stage read for the
+pre-fold store pairing of 50
+while the folded base's store
+suite stands at 51, the fold's
+PR 49 having added one store
+test (the fold's own merged-
+tree rehearsal counted the
+suite at 70, 51 store and 19
+streams), so the stage
+returned its fail verdict on
+the pairing string and that
+execution counts nowhere as a
+gate either. The pairing
+constant stands corrected to
+the base's own figure, 51, the
+stage otherwise unchanged, and
+the gate stands on the next
+execution, whole at its first
+attempt in one course: cargo
+test, clippy and fmt each exit
+0, the suites at 70 in total,
+51 store and 19 streams, the
+device verified genuine in the
+gate tree's own probe (char
+device 1,7, a write raising
+ENOSPC), no failed cells. The
+battery at the base, driven in
+the same course against both
+implementations, stands at 55
+cells with no splits, 39
+stream and 16 budget, the
+reroute flip and the past-
+capacity refusal standing
+where the stream law puts them
+(120 at 8,191 buffered bytes,
+1 at 8,192 and 8,193).
