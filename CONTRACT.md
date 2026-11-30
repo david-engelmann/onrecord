@@ -13911,3 +13911,180 @@ charged to this round as its
 first business and standing
 charged first among this
 round's family at OR-231.
+
+OR-229. The settlement of
+Round 37's pull request 60,
+read back whole through the
+API at this round's hand (the
+body, the issue comments, the
+reviews, and the review
+comments, each read to its
+end, the acknowledgment
+replies included). The bot's
+summary shell 7268521541
+stands at its TRUE FINAL FORM
+of 11,601 bytes: created
+2026-11-30T04:09:39Z, its last
+edit at 2026-11-30T05:24:44Z,
+before the merge and not at or
+after it, the form at the
+owner's landing census read
+already the final form's
+substance with the last render
+completing it; its motion
+stands at 11,038 bytes at the
+body's writing, 11,040 at the
+axes' reads, 11,599 at the
+owner's landing census read,
+and 11,601 at this settlement.
+Its final Run ID stands 16906e
+d3-6c84-4b48-8518-14a5ad5c383a
+over the span
+d9f9b8bb..f06b1c56, its
+earlier render at Run ID dbb1b
+663-01cd-4439-91b8-
+a56693893d17 standing
+superseded; 1 file selected
+(CONTRACT.md), 1 skipped as
+similar; Merge Risk Minimal up
+to f06b1; coverage source and
+covered both f06b1c56, kind
+reviewed; pre-merge checks 4
+passed; its Title check Passed
+with its details graded
+accurate as the standing
+convention; its recent-review
+panel carries no actionable
+comments; it carries no line
+of the form that names a
+finding addressed in a commit;
+its allowance stands used, 0
+remaining. The final census of
+pull request 60 stands at 3
+issue comments (the Trunk note
+7268518558 at 113 bytes in its
+merged form, the shell, and
+the owner's enqueue 7269641686
+at 12 bytes), 0 reviews, and 0
+review comments. The Trunk
+queue pull request 61, opened
+by the queue for pull request
+60 at 05:31:43Z, stands closed
+unmerged at 05:32:35Z. Round
+37's gate stands graded FULLY
+CLEAN on its true figures:
+spec REPAIR on two Minors at
+13,201 bytes, both discharged
+(S-2 by OR-227's appended
+repair, S-1 by the owner's
+length-preserving body patch),
+the spec delta PASS at 5,270
+bytes, standards APPROVE at
+8,033 bytes, the standards
+delta APPROVE at 6,453 bytes,
+and red team APPROVE at 8,881
+bytes with every limb executed
+at its own hand. The landing
+stands recorded whole: merged
+2026-11-30T05:32:58Z as c6dbc4
+6909805eca88270270a5e583d66511
+a660, a single parent
+cde9721e, its merge tree 6070d
+11e5eb700b0700acec3d16962838cc
+fd532 identical to the repair
+head f06b1c56's tree, the
+contract there at 393,731
+bytes, the final body at
+16,791 bytes with the owner's
+gate record appended after the
+bot's appendix (the appendix
+at offset 14,972 spanning 558,
+the pair summing to the pre-
+record length 15,530). The
+road into this round stands in
+three courses. The chain's
+first course extracted the
+three trees whole (the base at
+75 blobs, the oracle at 14,
+the pin at 50, every blob
+hash-verified at 0 mismatches)
+and then waited at the base
+gate's head from 05:55:40Z
+with /dev/full standing a
+regular file (mode 0o100600,
+2,082 bytes) in its tree, its
+waits logged to 96 at
+07:50:42Z, the wait not an
+attempt; a write-fault wave in
+the same period dropped some
+of its log-file appends, its
+stdout carrying every line. A
+runtime restart at about
+07:52Z killed that chain. The
+second course, relaunched at
+07:57:47Z, drew the device
+genuine in its own tree after
+0 waits and its test leg then
+queued on the shared build
+slot behind verified-live
+progressing sibling holds; the
+bounded wait of about twenty-
+five minutes spent whole with
+the leg still queued and no
+leg executed, this lane killed
+that chain by its exact
+process ids and relaunched the
+chain under this lane's own
+lock on the IP-130 precedent
+at 08:25:07Z, in a tree
+drawing the device not
+genuine, which waited to wait
+71 at 09:35:08Z, when a second
+runtime restart killed it. The
+third course, launched at
+09:37:58Z from the post-
+restart session, drew the
+device genuine after 0 waits
+and the chain ran whole to its
+end at 09:41:56Z. The base
+gate at this round's hand,
+executed on the folded base
+tree extracted fresh through
+the API at this lane's target
+path and verified blob for
+blob (75 blobs, 0 mismatches):
+cargo test exits 0 with 70
+passed and 0 failed, as 51
+store tests and 19 stream
+tests (the pairing as
+corrected at OR-222, re-
+measured here from the suites'
+own result lines, 51 in
+tests/test_store.rs at 7.92s
+and 19 in
+tests/test_streams.rs at
+0.85s, the remaining suites at
+0), clippy exits 0, cargo fmt
+--check exits 0, the device
+standing genuine in the gate's
+own process tree (char device
+1,7, a write raising ENOSPC at
+its head probe), the gate's
+failed list empty. The battery
+at the base, on the same
+folded tree and the standing
+binary copied byte-for-byte
+from the base build (its md5
+standing in OR-230): 55 cells
+(39 stream and 16 budget) at 0
+splits, every cell agreeing,
+the reroute flip standing at
+its contracted points (the
+rerouted refusal's exit at 120
+at a total of 8,191 and at 1
+at totals of 8,192 and 8,193,
+the arms agreeing at each),
+the device-dependent cells
+contracted only from the
+genuine window with the probe
+at the battery's own head.
