@@ -14162,3 +14162,91 @@ at src/store.rs lines 30 and
 31 of the folded base tree:
 BUDGET_READ (990, 988) and
 BUDGET_READ_NARROW (989, 987).
+
+OR-231. The realistic battery
+did NOT complete this round,
+and this item records its
+attempts whole and asserts
+nothing partial. Three harness
+launches in substance, each on
+the folded tree at OR-115's
+shape against the standing
+binary copied byte-for-byte
+from the base build, each
+finding the device genuine at
+its head probe (char device
+1,7, a write raising ENOSPC).
+The first launch (09:41:15Z)
+was restart-killed in phase 1
+at about 11:27Z, its twins
+standing preserved at 2,238
+lines and 561,298 bytes each,
+md5 7902c41768c6c4e138adfe1836
+577833 on both, byte-identical
+at the kill. The second launch
+(11:30:20Z) was killed by the
+box's file-count quota at step
+add-1225, the harness exiting
+1 on OSError 122 (Disk quota
+exceeded), its twins standing
+at 1,226 lines and 306,685
+bytes (md5 236ce8708a8210162d3
+d66f0cc197706) on the rust
+side and 1,227 lines and
+306,930 bytes (md5 f0574a69b44
+9dee16a64d4b0b93fc982) on the
+py side, the py append of that
+step landed and the rust
+append dead on the quota; the
+download caches stood cleared
+before the third launch. The
+third launch (12:29:59Z,
+standing numbered 4 in the
+ledger because the driver
+numbers launches by ledger
+ATTEMPT lines and the second
+launch's end line counts) lost
+the rust append of step
+add-812 to the box's write
+fault: the step's claim
+(claim-056c5e1fcf2dd158)
+stands absent from the rust
+twin while present in the py,
+and the loss stands proven
+environmental by exact replay
+at this lane's hand, the first
+812 lines of the rust twin
+plus the step's own arguments
+yielding that very claim id
+and a record byte-identical to
+the py twin through line 813,
+so the port's append stands
+exonerated and no product
+divergence is recorded; every
+step from add-812 through
+add-829 then split on the
+record bytes (22 split steps),
+and the driver tree died under
+load at 12:51:52Z with no
+result file, its twins
+standing at 829 lines and
+207,053 bytes (md5 bc45d51315f
+ae0decbd52f9ba308ae42) on the
+rust side and 830 lines and
+207,315 bytes (md5 1afa7b109fa
+e8b5ee9a452ef8401709f) on the
+py side. The attempts' ledger
+stands at or38-
+scratch/realistic_attempts.txt
+with the corpses preserved
+under
+or38-scratch/work/realistic24.
+Completion stands charged to
+Round 39 as its first
+business, the eighth round the
+charge has stood open in this
+form. The round's total is
+therefore not asserted: 55
+battery cells stand in OR-229,
+and no realistic figure joins
+them.
