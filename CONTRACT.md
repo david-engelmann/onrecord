@@ -14821,3 +14821,112 @@ charged first among this
 round's family at OR-236, in
 the repo's Codespace under the
 standing heavy-build order.
+
+OR-236. The realistic battery
+COMPLETED this round, fresh,
+in the repo's Codespace, the
+first completion since Round
+27 (OR-159) and the end of the
+seven-round non-completion
+series that ran from Round 32
+through Round 38. Two harness
+launches in substance, each on
+the folded base at OR-115's
+shape against the stable
+binary copied byte-for-byte
+from the codespace's base
+build (md5 9283d2a701dc621df36
+a505ae49edca9 at both its
+build path and its stable
+copy), each finding the device
+genuine at its head probe
+(char device 1,7, a write
+raising ENOSPC; the
+codespace's /dev/full is the
+genuine article throughout).
+The route stands as charged:
+the Codespace onrecord-build-
+gpwpqq57w7qf9qx7
+(standardLinux32gb) was
+created on this lane's third
+creation attempt, the first
+two refused at the account cap
+with other seats' machines
+standing Available and neither
+touched; its checkout of main
+verified at the folded base
+before reliance (HEAD 3b17c015
+6e2ae276348748df28e97e18ca63b9
+67, tree 20fdd3eee04187b10f6ae
+86a09d68ffd3bd5deaa); the
+oracle assembled inside it
+from the clone's own history (
+0c25a9aa703b38c7579f7928d61443
+a881a62465, tree f88eb75044f2e
+751915ab9a825426177972f2b58,
+14 blobs); and the machine was
+stopped the moment this item's
+course was decided, per the
+rotation rule. The first
+launch (2026-11-30T21:08Z) ran
+under the codespace's default
+interpreter, CPython 3.14.2,
+and was stopped by this lane
+at 7 minutes 13 seconds
+elapsed, by its exact process
+id and no other, once the
+battery's first codespace run
+under that same interpreter
+(recorded whole at OR-237)
+returned 9 splits on the
+stream-finalization cells and
+identified 3.14 as an
+environment whose oracle
+stream behavior diverges from
+the contracted one: its phase
+4 would have measured the
+interpreter, not the code. At
+the stop its phase 1 stood in
+progress with the twins
+identical at 1,754 lines and
+439,848 bytes, md5 30c15d421c8
+1cc10b96b7ba2e16c06b0 on both,
+no split at any compared step,
+its corpse preserved in the
+codespace's work directory
+(run or24-real-9zn9zva1). The
+second launch
+(2026-11-30T21:18Z) ran under
+CPython 3.12.16, a standalone
+build of the oracle's own
+interpreter family (the box's
+oracle runs CPython 3.12.3),
+and ran whole to its own end:
+phase 1 completed at 2,600
+adds and 416 interleaved read
+steps with the record at 2,600
+lines and 652,833 bytes; phase
+2 (55 cells) done; phase 3 (16
+budget cells) done; phase 4
+(13 stream cells) done, every
+step agreeing, the defect
+cells standing at exit 120
+under the full and pipe
+postures as the stream law
+contracts; and the harness's
+final accounting stands
+REALISTIC cells 3100, splits
+0. The completed run's record
+figures reproduce OR-159's
+completion exactly: the twins
+byte-identical at 2,600 lines
+and 652,833 bytes, md5 6cba153
+da883f7b76ad69373719b72ac on
+both. The round's realistic
+total therefore stands
+asserted here at its own item:
+3,100 compared cells at 0
+splits, joining the battery's
+55 at OR-237 for the round
+total the closure record
+states.
