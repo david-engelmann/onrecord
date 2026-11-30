@@ -14930,3 +14930,92 @@ splits, joining the battery's
 55 at OR-237 for the round
 total the closure record
 states.
+
+OR-237. The base gate ran
+whole fresh on the folded
+base, on the Codespace route
+this round was charged: the
+codespace's own checkout of
+main, verified at the folded
+base by its HEAD and tree (3b1
+7c0156e2ae276348748df28e97e18c
+a63b967, 20fdd3eee04187b10f6ae
+86a09d68ffd3bd5deaa) before
+any reliance, under rustc
+1.100.1, the hosted
+toolchain's version (this repo
+carries no toolchain pin
+file). Cargo test exits 0 with
+70 passed and 0 failed, as 51
+store tests and 19 stream
+tests, measured from the
+suites' own result lines (51
+in tests/test_store.rs, 19 in
+tests/test_streams.rs, the
+remaining suites at 0); clippy
+--all-targets with -D warnings
+exits 0; cargo fmt --check
+exits 0; the device standing
+genuine in the gate's own
+process tree (char device 1,7,
+a write raising ENOSPC at its
+probe); the gate's verdict in
+the standing form,
+BASEGATE_OK. The battery ran
+twice in the codespace, and
+both runs stand recorded. The
+first, under the codespace's
+default interpreter CPython
+3.14.2, returned 55 cells with
+9 splits at exit 1: the
+stream-finalization cells
+check1 at the full1 and pipe1
+postures for totals of 8,191,
+8,192, and 8,193, reroute
+closed2-full1 at 8,192 and
+8,193, and capacity
+closed2-full1. The splits are
+the interpreter's, measured:
+under 3.14 the oracle's exit
+on a failed final flush reads
+120 where CPython 3.12 reads
+1, and its stderr text on the
+check cells differs; the
+record files agree in all nine
+split cells, the stderr agrees
+in the reroute and capacity
+cells, and the exits differ
+exactly where the oracle's
+failed flush decides them (the
+8,191 check1 cells agreeing at
+120 on both sides), so no
+split cell implicates the
+port's output. The second run,
+under CPython 3.12.16 (a
+standalone build of the
+oracle's own interpreter
+family; the box's oracle
+interpreter is CPython 3.12.3,
+the interpreter every prior
+round's battery ran on),
+returned BATTERY24 cells 55,
+splits 0 at exit 0: 39 stream
+cells and 16 budget cells,
+every cell agreeing, the
+reroute flip standing at its
+contracted points (the
+rerouted refusal's exit at 120
+at a total of 8,191 bytes and
+at 1 at totals of 8,192 and
+8,193, the arms agreeing at
+each), the device-dependent
+cells contracted from the
+codespace's genuine device
+probed at the battery's own
+head. The 3.14 run stands in
+this record as an environment
+measurement, not a divergence:
+no cell of either run
+implicates the port, and the
+contracted battery result is
+the 3.12 run's 55 at 0.
