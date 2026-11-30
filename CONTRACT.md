@@ -14345,3 +14345,115 @@ this shell's true final form
 included, and its first
 business is the realistic's
 completion.
+
+OR-234. Repair record,
+appended after the Round 38
+gate reviews of the closure
+head, answering the spec
+axis's findings S-1 and S-2
+(both Minor), the standards
+axis's finding S-1 (Minor),
+and the red team's finding
+RT-1 (Minor), all against
+OR-231, with OR-231
+unrewritten; the spec axis's
+S-2 and the red team's RT-1
+answer in turn the bot's Major
+inline comment 4743042270 on
+that item. Two statements in
+OR-231 stand corrected or
+qualified by this record, and
+no other statement in any item
+is implicated. First, the
+ordinal. OR-231 closes its
+account of the realistic with
+the charge standing open at
+Round 38 as 'the eighth round
+the charge has stood open in
+this form'. That figure is
+wrong by one. The contract's
+own series counts it: OR-218
+states the realistic stood as
+first business at Round 36 for
+the fifth consecutive round,
+OR-224 states it did not
+complete at Round 37 for the
+sixth consecutive round, and
+OR-187 records the realistic
+completed fresh at Round 31,
+so the non-completion series
+runs from Round 32 through
+Round 38, seven rounds on
+either count. The true figure
+is the seventh consecutive
+round, as this round's pull
+request body itself states,
+and OR-231's eighth stands
+corrected to it here. Second,
+the add-812 evidence, restated
+precisely. The original
+add-812 command's exit status,
+stdout, and stderr were not
+captured or retained in any
+surviving artifact: the
+harness captures each step's
+output in memory for
+comparison and persists none
+of it, and the surviving
+driver logs carry only the
+step's SPLIT line. What the
+evidence does prove is this:
+the replay, executed by the
+lane and independently by the
+red team, shows the attempt-4
+divergence is exactly one
+missing append, the step's own
+arguments yielding
+claim-056c5e1fcf2dd158 at exit
+0 and a record byte-identical
+to the py twin through line
+813, so the port's append
+logic stands proven correct on
+the exact input. The loss
+mechanism, the box's write
+fault, stands as inference and
+not as a recorded status,
+strongly corroborated by the
+day's pervasive write fault
+and by the second launch's
+file-count quota death in the
+same ledger, but inference is
+what it is. OR-231's 'proven
+environmental by exact replay'
+and 'the port's append stands
+exonerated' are therefore
+qualified to this form: the
+append logic stands proven on
+the exact input, and the
+mechanism stands inferred, not
+recorded. No figure, total, or
+gate outcome turns on the
+distinction: the realistic
+asserts no total, and its non-
+completion stands proven by
+artifacts either way. The
+gate's standing at this
+repair: the spec axis returned
+REPAIR on the two Minors named
+above, the standards axis
+REPAIR on its one Minor, the
+same ordinal, and the red team
+REPAIR on its one Minor, the
+same evidence gap, every other
+limb of every axis standing
+clean. One consequence stands
+recorded for the next round:
+this record stands outside the
+Status range, which continues
+to run through OR-233, and
+with OR-234 taken by it, Round
+39 opens at OR-235, not at the
+OR-234 that OR-233 states;
+OR-233 stands unrewritten, and
+Round 39's settlement records
+the shift from this record.
