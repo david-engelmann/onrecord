@@ -13463,3 +13463,77 @@ stand at (990, 988) and (989,
 987), read at src/store.rs
 lines 30 and 31 of the
 extracted base tree.
+
+OR-224. The realistic did not
+complete at Round 37, for the
+sixth consecutive round, and
+this item records the non-
+completion whole. The run was
+ordered fresh at OR-115's
+shape (3,100 cells) on the
+base build's binary, copied
+byte for byte to a stable path
+in this lane's scratch before
+the first launch so no later
+build could move it mid-run,
+against the oracle extracted
+whole at OR-223; each launch
+ran under this lane's own
+lock, the device verified
+genuine at each attempt's
+probe (char device 1,7, a
+write raising ENOSPC), and the
+attempt ledger stands in this
+lane's scratch. Three attempts
+launched in substance under
+the standing bound, and the
+box's session and restart
+cadence killed all three in
+phase 1. Attempt 1 (02:36Z)
+died when the lane's session
+processes were swept at about
+02:39Z, its twins standing at
+85 lines and 20,644 bytes (md5
+64db66a2a68ebc9716c4d662a42fcd
+74) on the rust side and 84
+lines and 20,404 bytes (md5 34
+1ce8042d1c20b0bfb3dc0cbe720cb)
+on the oracle side, the kill
+landed inside a step with the
+rust side one line ahead, so
+the twins do not stand byte-
+identical for that attempt.
+Attempt 2 (02:43Z) died at the
+runtime restart at about
+03:07Z, its twins standing at
+592 lines and 148,035 bytes
+(md5 08ab97a11cbd16a037b427c1b
+cb96bfa) on the rust side and
+591 lines and 147,802 bytes
+(md5 3041026be80a6328aa0939557
+441b29a) on the oracle side,
+the kill again inside a step.
+Attempt 3 (03:10Z), the last
+of the bound, died at the next
+restart at about 03:38Z, its
+twins standing byte-identical
+at 688 lines and 171,754
+bytes, md5 4d7e784589e85179a7e
+668659ff0a19f on each side. No
+attempt wrote a result file,
+no attempt's log printed a
+split, and no split stands
+anywhere any attempt reached;
+phase 1 never completed in any
+attempt, so phases 2 to 4
+never ran. The bound of three
+in substance stands spent
+whole at this hand. No
+completion is claimed: no
+figure at completion's shape
+stands anywhere in this record
+for Round 37, and the
+completion stands charged to
+Round 38, to run fresh and
+whole at the same shape
+against the same oracle.
