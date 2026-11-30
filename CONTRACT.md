@@ -13537,3 +13537,39 @@ completion stands charged to
 Round 38, to run fresh and
 whole at the same shape
 against the same oracle.
+
+OR-225. The closure gate, in
+OR-182's form, executed whole
+on the closure tree itself:
+the closure content, items
+OR-221 through this item with
+the Status range line reading
+OR-1 to OR-226, staged locally
+and computed to its tree, the
+API's own computation of that
+same content asserted equal to
+it, and the gate run on both
+the staged tree and a fresh
+extraction of the closure tree
+assembled through the API,
+each returning the gate's pass
+verdict (cargo at 70, 51 store
+and 19 streams, no failed
+cells; clippy and fmt at exit
+0; the battery at 55 cells
+with no splits; the codepoint
+scan at 0 and 0 with its
+planted control counted first;
+the device verified genuine in
+the gate's own probe), the
+closure record standing inside
+the range as its last item.
+The figures are the gate's
+own, from its run on this
+tree, not the base gate's.
+
+OR-226. Closure. The Status
+range above now reads OR-1 to
+OR-226. The README rounds line
+moves from 36 of 100 to 37 of
+100 in this commit alone.
