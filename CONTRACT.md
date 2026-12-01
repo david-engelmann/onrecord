@@ -17362,3 +17362,89 @@ pair standing as the
 interpreter measurement, taken
 both ways as the charge
 requires.
+
+OR-256. Verification family
+whole on the folded base in
+the repo's Codespace. The
+provenance pair stands
+reproduced: a clean rebuild in
+the Codespace checkout at /wor
+kspaces/onrecord/target/debug/
+onrecord stands equal at md5 9
+283d2a701dc621df36a505ae49edca
+9, the same value the Round
+39, Round 40, and Round 41
+pairs took at the same
+Codespace path under the same
+toolchain, the contracted
+property being the pair's
+equality, the value build-path
+scoped, each build's own test
+run standing at OR-255. The
+pin stands verified whole from
+a fresh clone in the machine:
+flighttape at 74a83298aeb31c82
+e62b9fb0c613f5bc8600799e (tree
+afd4d7d13520411e003762548fc790
+82a1b9cf6e), its 50 blobs
+counted and its tree read at
+the clone and confirmed
+through the API at this hand,
+its suite at 241 passed and 0
+failed over 19 result lines,
+its own library unittests
+standing first at 3 (not the
+base tree's 7, per FT-290's
+distinction), screen 13 among
+them. The golden stands by the
+digest alone per OR-151: the
+pin tree's own CLI converted
+its only conversion fixture, t
+ests/fixtures/claude_session_s
+ynthetic.jsonl at 1,661 bytes
+(no file of 1,663 bytes stands
+anywhere in the pin tree), to
+a 1,663-byte tape at exit 0,
+and its digest printed cc9c4e0
+1fca418dcc33114caf75fae1f6bf0d
+401f297b5d61f6776903fa955a3,
+verified at exit 0. The budget
+constants stand re-read at
+src/store.rs lines 30 and 31
+at the base: BUDGET_READ at
+(990, 988) and
+BUDGET_READ_NARROW at (989,
+987). Items 6 and 7 stand
+executed against an installed
+binary: cargo install --locked
+from the folded base tree
+exits 0, the installed binary
+standing at 614,344 bytes at
+~/work42/install/bin/onrecord
+in the machine; its add of the
+README's quickstart record
+prints claim-2946b699934e0f6b,
+its get view measures 719
+bytes and stands byte-
+identical to the README's
+printed view, and its check
+prints "the record is sound",
+each command at exit 0.
+Checklist item 3 stands graded
+whole and stands passing
+outright: the 194-char line
+"Cross-session memory where
+nothing is stored as a bare
+fact: every memory is a claim
+on the record, carrying who
+asserted it, when, the
+evidence behind it, and the
+chain of claims it
+superseded." stands byte-
+identical at its three homes,
+the repository description
+(read live at OR-253's
+seating), the README lede, and
+the Cargo.toml description,
+each read at this hand at the
+base.
