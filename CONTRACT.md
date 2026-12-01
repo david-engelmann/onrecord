@@ -18202,3 +18202,103 @@ measured at this hand and both
 disclosed, the 3.12 arm the
 battery of record. No other
 file of the tree moved.
+
+OR-262. Verification family,
+executed whole in the local
+course on the verified
+assemblies. The provenance
+pair stands at OR-261 (equal
+at f9d74ea18b433ed4128132b8513
+4617b at the local path). The
+pin suite ran against a fresh
+clone of flighttape at the pin
+74a83298aeb31c82e62b9fb0c613f5
+bc8600799e: the pin tree's 50
+blobs verified whole, its head
+and tree (afd4d7d13520411e0037
+62548fc79082a1b9cf6e) verified
+three ways (the clone's own
+rev-parse, the API's commit
+read, and the prior round's
+recorded constant), the suite
+at 241 passed and 0 failed
+over 19 result lines (the
+first line at 3, the pin
+tree's own library unittests
+per FT-290, the screen suite's
+13 among the lines). Three
+lane-side tooling faults stand
+disclosed in this round's
+attempts ledger and are
+recorded here in short: this
+lane's first local pin runner
+carried the pin-tree constant
+typed from memory and its own
+assertion caught the mismatch
+before any figure was taken,
+the constant corrected against
+the three reads above; its
+first golden invocation
+carried a convert argument
+shape typed from memory and
+was refused by the pin
+binary's own argument check;
+and its first items runner
+carried an add argument shape
+typed from memory and was
+refused the same way. Each leg
+then ran in the prior round's
+exact form, no figure touched
+by any of the three, and the
+ledger counts them whole
+against the round's attempt
+history. The golden identity
+stands proved by the digest
+alone, per OR-151's
+contraction of it: the pin
+tree's only conversion
+fixture, tests/fixtures/claude
+_session_synthetic.jsonl at
+1,661 bytes, with no file of
+1,663 bytes anywhere in the
+pin tree, converted by the pin
+binary at exit 0 to a tape of
+1,663 bytes, the pin binary's
+digest command printing cc9c4e
+01fca418dcc33114caf75fae1f6bf0
+d401f297b5d61f6776903fa955a3,
+verify exit 0. The read
+budgets stand re-read at the
+head: BUDGET_READ (990, 988)
+at src/store.rs line 30 and
+BUDGET_READ_NARROW (989, 987)
+at line 31, the battery's
+budget cells at OR-261
+standing against them.
+Storefront items 6 and 7 stand
+executed: cargo install
+--locked from the assembled
+base installed the binary at
+662,632 bytes (this course's
+toolchain value, build-path
+scoped as the pair is); the
+README quickstart's add prints
+claim-2946b699934e0f6b at exit
+0, its get view measures 719
+bytes and stands byte-
+identical to the view the
+README itself prints, and its
+check prints "the record is
+sound", each at exit 0.
+Checklist item 3 stands
+passing outright, graded whole
+here at the folded base: the
+canonical line (194 chars)
+stands byte-identical at its
+three homes, the repository
+description read live, the
+README's lede (line 3 of
+README.md), and the package
+description in Cargo.toml. The
+remaining storefront items
+stand as the body states them.
