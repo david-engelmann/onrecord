@@ -18302,3 +18302,94 @@ README.md), and the package
 description in Cargo.toml. The
 remaining storefront items
 stand as the body states them.
+
+OR-263. Closure gate, whole,
+on the closure tree itself, in
+this repo's standing form: the
+draft closure tree is built
+through the API from the
+OR-262 head tree (the contract
+carrying OR-259 to OR-264,
+this item and OR-264 among
+them, OR-264 carrying the
+closing pairs as placeholders
+of the same byte length), and
+the gate runs whole on two
+independent assemblies of the
+identical tree, a staged
+construction built from the
+verified base extraction and
+the item texts with its
+computed tree hash required
+equal to the API tree before
+the gate runs, and a fresh API
+extraction of the same tree
+assembled blob by blob with
+every blob's hash verified.
+The gate's legs, on each
+target: the /dev/full probe in
+the gate's own process tree,
+the clean-rebuild pair, the
+cargo sum, clippy, fmt, the
+55-cell battery under CPython
+3.12.14, and the codepoint
+scan of the target CONTRACT.md
+with the planted control
+counted first. The pairs print
+inside OR-264, equal within
+each target required, the
+final tree then built with the
+pairs substituted at the same
+byte length and the gate run
+whole again on both assemblies
+of the final tree before the
+closure commit is pushed. The
+route is the local course
+under the shared build slot on
+both targets, the Codespace
+course standing closed as
+OR-261 records.
+
+OR-264. Round 43 closes. PR 71
+settled whole at OR-259. The
+realistic stands NOT COMPLETED
+at OR-260, its three launches
+killed by runtime restarts
+inside their bound of three,
+its completion charged to
+Round 44 first among its
+family, the run of consecutive
+completions ending at four,
+and no figure in this round
+rests on the killed launches.
+The base gate stands whole at
+OR-261 in the local course,
+the Codespace course standing
+closed as that item records,
+and the verification family
+stands whole at OR-262. The
+closure gate of OR-263 ran
+whole on the closure tree
+itself on both assemblies, the
+staged tree and the fresh API
+extraction, GATE_STAGED_OK and
+GATE_API_OK, their closing
+pairs equal within each target
+at 32fd33177c5cb2a434097de3b93
+3aeb6 and d9af848d9a32b9ba1ffe
+bbb9d787d441. Wrap care stands
+across the appended span: the
+appended items add no
+trailing-whitespace lines, the
+head contract carrying exactly
+the six such lines of the base
+prefix and no more. The
+round's completed cells stand
+at 55 in terms, the battery's
+55 at the base and at each
+closure target; the
+realistic's 3,100 stand
+uncompleted under OR-260 and
+counted nowhere. No public
+surface was touched this round
+beyond CONTRACT.md.
