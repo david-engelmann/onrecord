@@ -17448,3 +17448,120 @@ seating), the README lede, and
 the Cargo.toml description,
 each read at this hand at the
 base.
+
+OR-257. Closure gate
+contracted whole on the
+closure tree itself, in
+OR-225's form. The gate stands
+as one Python driver
+(gate42.py in the lane's
+records) run whole on a target
+directory holding the closure
+tree: it probes /dev/full in
+its own process tree and
+contracts device-dependent
+cells only from a process tree
+whose probe verifies the
+device genuine (character
+device 1,7 and a write failing
+with ENOSPC); it builds the
+tree's binary, records its
+md5, cleans, rebuilds, and
+requires the closing pair
+equal; it sums cargo test over
+its result lines and requires
+clippy --all-targets -D
+warnings and fmt --check each
+at exit 0; it runs the stream
+and budget battery under
+CPython 3.12 with the target's
+binary and the oracle's Python
+sources, requiring BATTERY24
+cells 55, splits 0; and it
+scans the target's CONTRACT.md
+by codepoint with the planted
+control counted first,
+requiring the em dash and en
+dash counts at zero, printing
+GATE_<LABEL>_OK only when
+every leg stands. The closure
+stands gated whole on two
+assemblies of the same tree:
+the staged tree, assembled in
+the Codespace from the
+verified checkout by appending
+this round's items to the base
+contract in the record's
+wrapped form, every file's
+blob hash verified against the
+tree's manifest and the
+computed tree hash required
+equal to the API tree before
+the gate runs; and a fresh API
+extraction of the identical
+tree, assembled blob by blob
+through the API with every
+blob's hash verified at the
+assembly, its content carried
+to the machine and re-verified
+there against the same
+manifest before the gate runs.
+The gate's figures stand
+recorded at OR-258 with the
+closing pair at each
+assembly's own target path,
+the pair's equality within
+each target the contracted
+property and its value build-
+path scoped.
+
+OR-258. Round 42 closes. The
+closure gate of OR-257 stands
+run whole on both assemblies
+of this closure tree: on the
+staged tree it prints
+GATE_STAGED_OK with its
+closing pair equal at 1d6d0d24
+7c1ade4b0afcc9dbce9763e8 (the
+pair at
+~/work42/targets/closure-
+staged/debug/onrecord in the
+Codespace), cargo 70, battery
+55 at 0 splits, /dev/full
+probed GENUINE in the gate's
+own process tree; on the API
+extraction it prints
+GATE_API_OK with its closing
+pair equal at 786cd3f51b2a8ad5
+0d3ccfb9fdd4c77e0 (the pair at
+~/work42/targets/closure-
+api/debug/onrecord), cargo 70,
+battery 55 at 0 splits,
+/dev/full probed GENUINE in
+its process tree; the final
+gate stands run whole again on
+the final trees at the same
+pairs after the pair
+substitution, CLOSURE_GATE_OK
+on both. No public surface is
+touched by this round beyond
+CONTRACT.md: a scan of the
+whole head tree at this
+closure finds no rounds
+sentence standing anywhere in
+the repo's public text outside
+the contract's own record
+text, the book standing in its
+post-Round-41 form with the
+discharge of OR-252 verified
+again at this round's base,
+and the README untouched by
+this round with its empty
+Status heading standing as it
+stands. This round's exercised
+total stands at 3,155 cells in
+terms: the realistic's 3,100
+at OR-254 joining the
+battery's 55 at OR-255. The
+Status range now reads OR-1 to
+OR-258.
