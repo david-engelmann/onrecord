@@ -18095,3 +18095,110 @@ stands byte-identical to the
 copy of record, its md5 re-
 verified at this hand after
 the launches.
+
+OR-261. Base gate. The base
+gate was executed whole on
+main at e7c85a5ce34d5308b78c25
+c33a77c1a8399f8b05, the base
+tree assembled fresh through
+the API and verified blob for
+blob (75 blobs, tree 9c3e2e766
+0da210b3d1d1caba27da46d5f7c206
+e; the oracle likewise
+assembled through the API at
+its tree f88eb75044f2e751915ab
+9a825426177972f2b58 and
+verified blob for blob, 14
+files). The round's heavy
+course stands disclosed here
+whole: the Codespace course
+was charged first and closed
+before any heavy leg ran.
+Three starts of the repo's
+machine (onrecord-build) were
+attempted in sequence at the
+seating, the first two refused
+at the account's running cap
+in terms (HTTP 400, too many
+codespaces running, other
+seats' machines standing
+Available and untouched) and
+the third returning no boot
+with the machine standing
+Shutdown on the list read
+after it; a re-probe made
+hours later, with the local
+course already under way, was
+refused in different terms
+(HTTP 402, usage of the
+codespace disallowed over a
+billing issue preventing the
+start). The family therefore
+ran in the local course under
+the shared build slot (flock
+on the line's lock) on the
+verified extractions, in the
+brief's disclosed fallback
+form, under rustc 1.91.1 (this
+box's toolchain; the repo
+carries no toolchain pin file)
+and CPython 3.12.14 (the uv
+build installed on this box,
+this course's 3.12 of record),
+with /dev/full probed GENUINE
+in the gate's own process tree
+before reliance (char device
+1,7, a write failing with
+ENOSPC). The clean-rebuild
+provenance pair at the base
+stands equal at md5 f9d74ea18b
+433ed4128132b85134617b at its
+path on this course (the
+assembled base tree's
+target/debug/onrecord): the
+first build's binary and the
+binary rebuilt after a full
+cargo clean carry the
+identical digest. The
+contracted property is the
+pair's equality; the value
+itself is build-path scoped,
+as every round's has been, and
+no other round's value is
+expected or claimed here. The
+base build stands banked byte-
+for-byte as the stable binary
+the realistic's launches ran
+against. Cargo stands at 70
+tests, 51 store and 19
+streams, over five result
+lines with three at zero, no
+failures, on the folded base's
+own suites. Clippy (--all-
+targets, warnings denied) and
+rustfmt (--check) each exit 0.
+The battery stands at 55 cells
+with 0 splits under CPython
+3.12.14, the reroute flip
+standing at its contracted
+points (the rerouted refusal
+exits 120 at 8,191 buffered
+bytes and 1 at 8,192 and
+8,193) and the past-capacity
+refusal standing where the
+stream law puts it; and at
+exactly 9 splits under CPython
+3.14.10, the local course's
+3.14 arm, at the stream-
+finalization cells alone
+(check1 full1 and pipe1 at
+8,191, 8,192, and 8,193,
+reroute closed2-full1 at 8,192
+and 8,193, and capacity
+closed2-full1), the
+interpreter effect recorded
+since OR-236, both arms
+measured at this hand and both
+disclosed, the 3.12 arm the
+battery of record. No other
+file of the tree moved.
