@@ -15855,3 +15855,88 @@ no cell of either run
 implicates the port, and the
 contracted battery result is
 the 3.12 run's 55 at 0.
+
+OR-244. The remaining
+families, each re-measured on
+the folded trees at this
+round's hand, on the codespace
+route. Provenance stands as
+the clean-rebuild pair's
+equality at the codespace's
+path: the first build and the
+clean rebuild of the folded
+base tree both stand at md5 92
+83d2a701dc621df36a505ae49edca9
+at /workspaces/onrecord/target
+/debug/onrecord, byte-
+identical (the value is build-
+path scoped and stands as this
+round's, under rustc 1.100.1;
+it reproduces Round 39's
+codespace value at the same
+path under the same toolchain,
+the contracted property being
+the pair's equality, and the
+realistic of OR-242 ran on a
+byte-for-byte copy of the
+first build at the same md5).
+The pin stands verified whole:
+a fresh clone of flighttape in
+the codespace checked out at 7
+4a83298aeb31c82e62b9fb0c613f5b
+c8600799e, its tree afd4d7d135
+20411e003762548fc79082a1b9cf6e
+at 50 blobs; the pin suite on
+that tree stands at 241 tests
+passed and 0 failed summed
+across its own 19 result
+lines, the first line at 3
+passed and the screen suite
+among them at 13. The golden
+stands whole by the digest
+alone (OR-151): the pin tree's
+own command line converts its
+only conversion fixture to a
+tape of 1,663 bytes at exit 0,
+its digest prints cc9c4e01fca4
+18dcc33114caf75fae1f6bf0d401f2
+97b5d61f6776903fa955a3 at exit
+0, and its verify of the tape
+against that digest exits 0;
+the pin tree carries exactly
+one file of 1,661 bytes (tests
+/fixtures/claude_session_synth
+etic.jsonl) and no file of
+1,663 bytes. Items 6 and 7
+stand re-proven from the
+binary installed at this
+round's hand in the codespace
+(cargo install --locked from
+the folded base tree): the
+installed binary stands at
+614,344 bytes at the
+codespace's install root (the
+value build-path and toolchain
+scoped, rustc 1.100.1), its
+add of the README's quickstart
+record prints
+claim-2946b699934e0f6b at exit
+0, its get view stands at 719
+bytes byte-identical to the
+view the README prints at exit
+0, and its check prints the
+record is sound at exit 0.
+Storefront item 3 stands
+passing outright at all three
+homes: the repository
+description (read live), the
+README lede, and the
+Cargo.toml description in the
+folded base tree stand byte-
+identical at 194 chars,
+verified at OR-241. The budget
+constants stand re-read at
+src/store.rs lines 30 and 31
+of the folded base tree:
+BUDGET_READ (990, 988) and
+BUDGET_READ_NARROW (989, 987).
