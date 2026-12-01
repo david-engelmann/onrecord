@@ -15940,3 +15940,158 @@ src/store.rs lines 30 and 31
 of the folded base tree:
 BUDGET_READ (990, 988) and
 BUDGET_READ_NARROW (989, 987).
+
+OR-245. The closure gate for
+Round 40 runs whole on the
+closure tree itself, the tree
+this round's closure commit
+carries, staged locally from
+the item files and asserted
+equal to the tree the API
+builds from the same inputs
+before any push, the gate run
+in the repo's Codespace on the
+staged tree and on a fresh
+extraction of the closure tree
+assembled through the API. Its
+battery leg and its device-
+dependent cells contract only
+from a genuine /dev/full
+window probed in the gate's
+own process tree. Its figures
+stand in the closure item that
+follows and on the pull
+request record; the gate's
+verdict is contracted here as
+CLOSURE_GATE_OK on both the
+staged tree and the API
+extraction, each with its
+closing pair equal.
+
+OR-246. Round 40 closes. The
+Status range above now reads
+OR-1 to OR-246, this closure
+record inside it as its last
+item. No README text changes
+in this round: the rounds line
+stands removed since Round
+39's closure and the README's
+Status heading stands empty,
+both left exactly as they
+stand, and the one rounds line
+remaining in the repo's public
+text, the standing status
+paragraph at line 109 of
+book/src/introduction.md
+reading 34 of 100 in its stale
+form, stands left exactly as
+it is for the next docs pass,
+as OR-241 records. The round
+stands on the folded main at 0
+35c9c216561d254851b068ba927cc4
+257a95b03 (contract at 440,021
+bytes, the range at OR-1 to
+OR-240 with OR-240 the Round
+39 closure record inside it as
+its last item and ten repair
+records standing outside it)
+and carries the settlement of
+pull request 65 whole at
+OR-241 (the shell at its true
+final form of 11,805 chars,
+the final census at 6 issue
+comments, 0 reviews, and 0
+review comments, the Round 39
+gate clean on its head with no
+repair outstanding, spec
+fidelity PASS, the one
+standards Minor discharged by
+the owner's body patch with no
+repair record appended and no
+delta review owed, red team
+APPROVE across two seatings,
+the queue PR 66 closed
+unmerged, the Grokbot PR 64
+named standing open on Main's
+route and acted on none), the
+realistic's completion fresh
+in the repo's Codespace at
+OR-242 (one launch in
+substance under CPython
+3.12.16, running whole to
+REALISTIC cells 3100, splits
+0, the twins byte-identical at
+2,600 lines and 652,833 bytes,
+md5 6cba153da883f7b76ad6937371
+9b72ac on both, reproducing
+the completions at OR-159 and
+OR-236 exactly and standing as
+the second consecutive
+completion), the base gate and
+the battery at OR-243 (cargo
+70 as 51 store and 19 streams
+at 0 failed on the Codespace
+route, clippy and fmt clean,
+the battery at 55 cells and 0
+splits under CPython 3.12.16,
+the 3.14 run's 9 splits
+recorded as the interpreter
+measurement they are at the
+identical nine cells Round 39
+recorded, the reroute flip at
+its contracted points), and
+the verification family at
+OR-244 (the provenance pair's
+equality at the codespace
+path, the pin suite at 241
+over 19 result lines, the
+golden whole by digest, items
+6 and 7 executed from the
+installed binary, item 3
+passing outright at its three
+homes, and the budget
+constants re-read at their
+lines). The round's total
+stands at 3,155 compared cells
+at 0 splits, the realistic's
+3,100 at OR-242 joining the
+battery's 55 at OR-243. The
+closure gate ran whole on the
+closure tree itself under the
+device law, in the repo's
+Codespace: cargo 70 as 51
+store and 19 streams at 0
+failed, clippy and fmt at exit
+0, the battery at 55 cells
+with 0 splits under CPython
+3.12.16, the codepoint scan at
+0 and 0 with its planted
+control counted first, the
+device verified genuine in
+each gate tree's own probe,
+its closing pairs standing
+equal at md5 ddc959c4b8edd0a1a
+930202d676a70bf on the staged
+target (at the codespace path
+work40/closure-
+staged/target/debug/onrecord)
+and md5 f1f5de7dbc376d39e7842f
+831d81babd on the API target
+(at work40/closure-
+api/target/debug/onrecord),
+the value build-path scoped,
+the contracted property the
+pair's equality on each, the
+verdict CLOSURE_GATE_OK on
+both the staged tree and the
+API extraction of the closure
+tree. The round ran in one
+build lane seating. Round 41
+opens at OR-247. Its
+settlement item reads this
+round's pull request whole,
+this shell's true final form
+included, and the realistic's
+completion fresh stands
+charged to it in the standing
+form.
