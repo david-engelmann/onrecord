@@ -16501,3 +16501,56 @@ in the repo's Codespace under
 CPython 3.12, the third
 consecutive completion the
 charge.
+
+OR-248. The realistic
+completed on launch 1 in the
+repo's Codespace. The round's
+harness stands as the Round 24
+realistic at OR-115's shape,
+byte-identical to the copies
+of record by the md5 recorded
+at OR-249, running against a
+byte-for-byte copy of the
+Codespace's own base build
+banked at ~/work41/stable-bin
+in the machine (its md5 stands
+at OR-250 with the provenance
+pair) under the Codespace's
+CPython 3.12.16, TMPDIR
+standing at
+~/work41/realistic-tmp in the
+machine, its one launch of
+this round completing whole in
+about thirteen minutes: the
+summary line reads REALISTIC
+cells 3100, splits 0, phase 1
+standing at 2,600 adds and 416
+interleaved read steps, its
+twin records standing byte-
+identical at 2,600 lines and
+652,833 bytes, md5 6cba153da88
+3f7b76ad69373719b72ac on both,
+verified at this hand from the
+twin files themselves,
+reproducing OR-159's Round 27
+figures exactly as the Round
+39 and Round 40 completions
+reproduced them. The
+completion is the third
+consecutive: the realistic
+stands completed fresh at
+Rounds 39, 40, and 41 after
+the seven consecutive non-
+completions at Rounds 32
+through 38 recorded at OR-240,
+each of the three completions
+at the identical figures under
+CPython 3.12 in the repo's
+Codespace. No 3.14 launch
+stands charged or was run: the
+interpreter divergence stands
+measured at the battery under
+both interpreters at OR-249,
+and the completion stands as a
+CPython 3.12 completion,
+stated so.
