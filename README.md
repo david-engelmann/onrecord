@@ -233,7 +233,6 @@ Measured on hosted `ubuntu-latest` runners with a `--release` build (`590.6 KiB`
 
 ## Status
 
-The claim store is complete at its contracted scope and in daily use by its sibling tools. Closed perfection rounds, 38 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
 
 ## License
 

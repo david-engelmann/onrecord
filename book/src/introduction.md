@@ -106,7 +106,7 @@ Measured on hosted `ubuntu-latest` runners (`--release`, `590.6 KiB` binary; det
 
 ## Status
 
-The claim store is complete at its contracted scope and in daily use by its sibling tools. Closed perfection rounds, 34 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
+The claim store is complete at its contracted scope and in daily use by its sibling tools. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
 
 ## License
 
