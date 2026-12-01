@@ -18003,3 +18003,95 @@ in the repo's Codespace under
 CPython 3.12, the fifth
 consecutive completion the
 charge.
+
+OR-260. The realistic, charged
+first among the family in
+execution: it stands NOT
+COMPLETED at this round, and
+this item records the non-
+completion whole. The
+completion run of record at
+Rounds 39, 40, 41, and 42
+(3,100 cells, 0 splits, the
+twins byte-identical at 2,600
+lines and 652,833 bytes, md5 6
+cba153da883f7b76ad69373719b72a
+c) is not repeated here, and
+the run of consecutive
+completions ends at four. The
+run was ordered fresh at
+OR-115's shape in the standing
+fresh form: the harness byte-
+identical to the copy of
+record (realistic24.py, md5 f7
+a0c00151cfe413cc577568e1aac48f
+), the oracle assembled fresh
+through the API at 0c25a9aa703
+b38c7579f7928d61443a881a62465
+and verified blob for blob (14
+files), run against a byte-
+for-byte copy of the base
+build banked as the stable
+binary at the base gate, under
+CPython 3.12.14, this round's
+3.12 of record in the local
+course (the round's route
+stands at OR-261: the
+Codespace course closed before
+any heavy leg ran, three
+machine starts refused at the
+account's running cap and a
+later re-probe refused in
+different terms, HTTP 402, a
+billing issue disallowing the
+start, so the family ran in
+the local course under the
+shared build slot on verified
+extractions). The bound of
+three launches in substance
+stands spent whole without a
+completion, each launch killed
+mid-composition in phase 1 by
+a runtime restart, none
+reaching the harness's
+completed final accounting,
+and none counts. Launch 1 ran
+about 65 minutes and was
+killed at 1,224 of the 2,600
+phase-1 adds, the twins byte-
+identical at 306,198 bytes
+each at the kill. Launch 2 ran
+about 100 minutes and was
+killed at 1,830 of 2,600, the
+twins one line apart mid-add
+at the kill. Launch 3, its
+temp root moved to /tmp in the
+one environment lever the
+harness leaves open, ran past
+2,165 of 2,600 and was killed
+by a third restart, which also
+wiped its temp root with /tmp
+itself. In every completed
+cell of the three launches the
+two implementations agreed: no
+split stands recorded in any
+completed cell across the
+three, and the twins stood
+byte-identical at every
+observation this lane took.
+That agreement is stated
+exactly as far as it goes: it
+is not a completion, it is not
+counted as one anywhere in
+this round, and no figure in
+this round rests on it. The
+completion stands charged to
+Round 44, first among its
+family, in the standing fresh
+form, the Codespace course
+first if the machine stands
+startable then. The harness
+stands byte-identical to the
+copy of record, its md5 re-
+verified at this hand after
+the launches.
