@@ -18393,3 +18393,41 @@ uncompleted under OR-260 and
 counted nowhere. No public
 surface was touched this round
 beyond CONTRACT.md.
+
+OR-265. Repair record,
+appended in Round 43 at the
+round's Step 0 and standing
+outside the Status range.
+OR-260's sentence reading that
+the twins stood byte-identical
+at every observation
+overstates the record it
+summarizes: the second
+launch's kill caught the twins
+one line apart mid-add, as
+OR-260 itself records in its
+own launch account, so that
+observation was not byte-
+identical. The sentence stands
+corrected here: no split
+stands recorded in any
+completed cell of the three
+launches, and the twins stood
+byte-identical at every
+observation at which the add
+step in flight had completed
+on both files, the second
+launch's kill state being the
+harness's ordinary mid-add
+condition and not a
+divergence. OR-260's text
+stands unrewritten; this
+record carries the correction,
+and the advisory finding that
+raised it stands answered by
+this record. Nothing else in
+OR-260 changes: no launch
+completed, no figure rests on
+the three launches, and the
+realistic's completion stands
+charged to Round 44.
