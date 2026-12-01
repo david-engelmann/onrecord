@@ -15660,3 +15660,105 @@ this round's family at OR-242,
 in the repo's Codespace under
 the standing heavy-build
 order.
+
+OR-242. The realistic battery
+COMPLETED this round, fresh,
+in the repo's Codespace, on
+its first launch, the second
+consecutive completion after
+Round 39's ended the seven-
+round non-completion series
+that ran from Round 32 through
+Round 38. One harness launch
+in substance, on the folded
+base at OR-115's shape against
+the stable binary copied byte-
+for-byte from the codespace's
+base build (md5 9283d2a701dc62
+1df36a505ae49edca9 at both its
+build path and its stable
+copy), finding the device
+genuine at its head probe
+(char device 1,7, a write
+raising ENOSPC; the
+codespace's /dev/full is the
+genuine article throughout).
+The route stands as charged,
+with one disclosed variation
+of form: the Codespace is the
+Round 39 machine (onrecord-
+build-gpwpqq57w7qf9qx7,
+standardLinux32gb) restarted
+from its stopped state, the
+rotation rule's own course,
+three creation attempts for a
+fresh machine having been
+refused first at the account
+cap with other seats' machines
+standing Available and none
+touched, and the stopped
+machine's start then
+succeeding once a slot freed;
+its checkout was updated to
+and verified at the folded
+base before any reliance (HEAD
+035c9c216561d254851b068ba927cc
+4257a95b03, tree 77e6106b09575
+e43bb2ab7cb8ff4f3e34cbfdf09,
+working tree clean), the
+oracle assembled inside it
+from the checkout's own
+history (0c25a9aa703b38c7579f7
+928d61443a881a62465, tree f88e
+b75044f2e751915ab9a82542617797
+2f2b58, 14 files), and every
+assembly this round stands at
+fresh work40 paths. The launch
+(2026-12-01T02:55:12Z) ran
+under CPython 3.12.16, the
+interpreter of record (a
+standalone build of the
+oracle's own interpreter
+family; the box's oracle runs
+CPython 3.12.3), and ran whole
+to its own end at 03:08:40Z,
+exit 0: phase 1 completed at
+2,600 adds and 416 interleaved
+read steps with the record at
+2,600 lines and 652,833 bytes;
+phase 2 (55 cells) done; phase
+3 (16 budget cells) done;
+phase 4 (13 stream cells)
+done, every step agreeing, the
+defect cells standing at exit
+120 under the full and pipe
+postures as the stream law
+contracts; and the harness's
+final accounting stands
+REALISTIC cells 3100, splits
+0. The completed run's record
+figures reproduce OR-159's and
+OR-236's completions exactly:
+the twins byte-identical at
+2,600 lines and 652,833 bytes,
+md5 6cba153da883f7b76ad6937371
+9b72ac on both, the run
+preserved in the codespace's
+work directory (run or24-real-
+rty4fk2x). No second launch
+stood needed, and no launch
+ran under the codespace's
+default interpreter this
+round: Round 39's stopped 3.14
+launch identified that
+environment once, and this
+round measures the divergence
+at the battery instead, both
+ways, at OR-243. The round's
+realistic total therefore
+stands asserted here at its
+own item: 3,100 compared cells
+at 0 splits, joining the
+battery's 55 at OR-243 for the
+round total the closure record
+states.
