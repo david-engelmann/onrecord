@@ -16554,3 +16554,74 @@ both interpreters at OR-249,
 and the completion stands as a
 CPython 3.12 completion,
 stated so.
+
+OR-249. Base gate whole fresh
+on the folded base in the
+repo's Codespace (onrecord-
+build), its route stated
+whole. The lane's assembly
+stands at ~/work41 in the
+machine: the checkout stands
+updated to and verified at the
+folded base (HEAD d380425bf40f
+2026c34614b431ea4f6a17066fe9,
+tree c11d1a5fa1236b9f899f30300
+48148d86cd8361b, the working
+tree clean), rustc and cargo
+stable at 1.100.1 (onrecord
+carries no rust-
+toolchain.toml, the toolchain
+standing as the prior lanes
+installed it), CPython 3.12.16
+at ~/.local/bin/python3.12
+beside the machine's default
+CPython 3.14.2, /dev/full
+probed GENUINE in the assembly
+(character device 1,7, a write
+failing with ENOSPC), the
+oracle tree extracted from the
+checkout's own history at 0c25
+a9aa703b38c7579f7928d61443a881
+a62465 (tree f88eb75044f2e7519
+15ab9a825426177972f2b58, 14
+files) at ~/work41/oracle, and
+the two harnesses transferred
+over the SSH route and
+verified byte-identical by md5
+against the lane's copies of
+record (battery24.py at e8d3e8
+38593ac55bd7a19bf56bee6b9d,
+realistic24.py at f7a0c00151cf
+e413cc577568e1aac48f). Cargo
+test passes 70 at 51 store and
+19 streams over five result
+lines (three at zero), clippy
+--all-targets -D warnings
+exits 0, and fmt --check exits
+0, each on the folded base
+tree itself. The stream and
+budget battery stands measured
+at the base under both
+interpreters at the same
+harness: under CPython 3.14.2
+the battery reports 55 cells
+with 9 splits, the nine
+standing at the stream-
+finalization cells alone
+(check1 full1 and pipe1 at
+each of 8,191, 8,192, and
+8,193, reroute closed2-full1
+at 8,192 and 8,193, and
+capacity closed2-full1), the
+interpreter effect recorded
+since OR-236; under CPython
+3.12.16 of record the battery
+reports BATTERY24 cells 55,
+splits 0, the reroute flip
+standing at its contracted
+points (exit 120 at 8,191 and
+1 at 8,192 and 8,193), the
+pair standing as the
+interpreter measurement, taken
+both ways as the charge
+requires.
