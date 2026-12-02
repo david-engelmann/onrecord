@@ -18955,3 +18955,110 @@ Codespace course standing
 closed as recorded above), the
 completion streak restarting
 at one the charge.
+
+OR-267. The realistic, charged
+first among the family by
+OR-260 and OR-264, ran in the
+local course and stands NOT
+COMPLETED. The harness of
+record (realistic24.py, md5 f7
+a0c00151cfe413cc577568e1aac48f
+, verified before reliance)
+ran under this lane's own
+detached supervisor with
+progress checkpointed to the
+scratch at 60-second
+intervals, against a byte-for-
+byte copy of the base build
+banked as the stable binary at
+md5 0dac247865c0a563ca38fecf7c
+172672 and the oracle
+assembled fresh through the
+API at 0c25a9aa703b38c7579f792
+8d61443a881a62465 and verified
+blob for blob (14 blobs, tree
+f88eb750), under CPython
+3.12.14 (uv build) at /home/ha
+tch/.local/share/uv/python/cpy
+thon-3.12.14-linux-x86_64-
+gnu/bin/python3.12, this
+round's 3.12 of record, the
+harness's temp root on the
+workspace volume so a kill is
+measurable to the add. Launch
+1 began 2026-12-02T06:48:04Z
+and was killed by a runtime
+restart at 957 completed adds
+of phase 1's 2,600, its
+surviving twins agreeing there
+at 957 lines and 238,949 bytes
+with equal md5s. Launch 2
+began 2026-12-02T07:23:28Z and
+completed phase 1 whole, its
+twins standing at 2,600 lines
+and 652,833 bytes at md5 6cba1
+53da883f7b76ad69373719b72ac,
+the standing completed shape;
+phases 2 and 3 ran to
+completion by the directory
+evidence, 3,087 of the 3,100
+steps executed, and the
+harness died inside phase 4's
+first cell (p4-get-full2, on
+the rust side) at
+2026-12-02T09:08:43Z with exit
+120, that cell's seed record
+standing at 0 bytes, truncated
+on open with its write
+refused. The mechanism was the
+box's write fault, proven at
+this lane's hand in the same
+hour: writes from Python
+processes on both volumes,
+from dd, and from the stable
+binary's own append were
+refused with Operation not
+permitted while shell
+redirection writes still
+passed, the wave standing
+until a runtime restart at
+about 09:47Z cleared it; the
+interpreter's traceback and
+buffered accounting could not
+be written to the log on the
+faulting volume, so the
+launch's split accounting for
+phases 2 to 4 does not
+survive, and no figure in this
+round rests on it beyond phase
+1's twin equality at the
+standing shape. Two detached
+starts of the third launch
+then died before the harness
+spawned, their supervisors'
+own first writes refused in
+the same wave; those starts
+are not launches in substance
+and are not counted. Launch 3
+began 2026-12-02T09:48:19Z,
+the supervisor's own probe
+recording /dev/full genuine in
+its process tree and the
+harness's output unbuffered,
+and was killed by a runtime
+restart at 2,104 adds in
+flight, its surviving twins
+standing at 2,104 lines on the
+rust side and 2,103 on the
+python side, agreeing at 2,103
+completed adds. The bound of
+three launches in substance is
+exhausted. The realistic's
+3,100 cells stand uncompleted
+and are counted nowhere; the
+completion is charged to Round
+45 first among its family, and
+the run of consecutive
+completions stands ended at
+four (Rounds 39 to 42), Rounds
+43 and 44 both uncompleted.
