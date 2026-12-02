@@ -19152,3 +19152,59 @@ independent; the same course
 carried the realistic launch,
 and it is stated again on the
 pull request body.
+
+OR-269. The verification
+family ran whole. The pin
+suite ran on the pinned
+flighttape tree at afd4d7d1352
+0411e003762548fc79082a1b9cf6e,
+assembled fresh through the
+API at commit 74a83298aeb31c82
+e62b9fb0c613f5bc8600799e with
+modes preserved from the tree
+entries, 50 blobs, its
+computed tree hash equal to
+the pin tree hash before any
+reliance: cargo test --locked
+passed 241 tests over exactly
+19 result lines, the first
+line at 3, the suite's summary
+counting 18 result lines with
+Doc-tests as the nineteenth.
+The golden check stands by the
+digest alone (OR-151): the
+golden fixture at 1,661 bytes
+converted by the pin binary at
+exit 0 to a tape of 1,663
+bytes, the pin binary's digest
+command printing cc9c4e01fca41
+8dcc33114caf75fae1f6bf0d401f29
+7b5d61f6776903fa955a3 and its
+verify command exiting 0
+against that digest, no file
+of 1,663 bytes standing
+anywhere in the pin tree.
+Items 6 and 7 ran whole on the
+installed binary: cargo
+install --locked --path at the
+base assembly installed
+onrecord at 662,632 bytes; the
+README's example record was
+built in a scratch directory,
+its add printing
+claim-2946b699934e0f6b, the
+get view byte-identical to the
+README's printed view at 719
+bytes, and check printing the
+record is sound. The budget
+constants stand verified at
+src/store.rs lines 30 and 31,
+BUDGET_READ holding the pair
+(990, 988) and
+BUDGET_READ_NARROW the pair
+(989, 987), read in the
+verified base assembly.
+Storefront item 3 stands as
+OR-266 records it, passing
+outright at 194 characters at
+all three homes.
