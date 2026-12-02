@@ -19810,3 +19810,78 @@ battery + 241 pin + 0
 realistic, the realistic's
 launches accounted at OR-275
 with no completed cells).
+
+OR-278. Round 45's chain
+stands at four commits on
+refine/or-round45 over base
+2b75c198322a849dd080f4413cba76
+04503b253e:
+70842873b413968cf0bee4c8d53d60
+22134e4ea2, tree 8a568515,
+contract 558,151 bytes
+(OR-274, the settlement);
+1eab7a155de790f0252cc95ba9354e
+637b0e950b, tree 3f41ac66,
+contract 560,557 (OR-275, the
+realistic);
+05dc46e685a50064ab61e0cf00e1ac
+f91abebece, tree 6f422ec3,
+contract 562,218 (OR-276, the
+base gate);
+2a7cb90f7583df1b52b5c9bccf6c79
+b68ca9f305, tree 894d12f4,
+contract 564,823 (OR-277, the
+verification family). Each
+commit carries CONTRACT.md
+alone as an exact byte-prefix
+append with the Signed-off-by
+trailer exactly once, its tree
+asserted before the ref moved
+and read back after. The
+closure gate runs next on the
+closure tree itself, the base
+tree carrying this round's
+five records, on both
+assemblies in the standing
+form, the staged tree and the
+API extraction, and its
+outcome stands in the closure
+record that follows as the
+Status range's last item.
+
+OR-279. Round 45 closes. The
+closure gate ran whole on the
+closure tree itself on both
+assemblies, the staged tree
+and the API extraction,
+CLOSURE_GATE_OK standing on
+each: the closing pairs stand
+equal within each target at
+7c7e90d348cf4e14bb13c79fda2128
+3c on the staged tree and
+49cb3df49b210e163f68a33c2b0cd0
+86 on the API extraction, the
+pair values build-path scoped;
+cargo 70 as 51 store and 19
+streams at exit 0 on each
+assembly; clippy with warnings
+denied and cargo fmt --check
+at exit 0 on each; the battery
+at 55 cells and 0 splits under
+CPython 3.12.14 on each;
+/dev/full probed genuine
+(character device 1,7, writes
+failing with ENOSPC) in each
+gate's own tree before any
+device-dependent figure was
+counted; the codepoint scan of
+the closure contract at 0 em
+dashes and 0 en dashes with
+its planted control counted
+first at 1 and 1. PR 77
+carries the round to the owner
+for the three reviews. The
+Status range stands at
+OR-1..OR-279 with OR-272 and
+OR-273 standing outside it as
+repair records.
