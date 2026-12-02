@@ -18431,3 +18431,962 @@ completed, no figure rests on
 the three launches, and the
 realistic's completion stands
 charged to Round 44.
+
+OR-266. PR 73 read back whole
+at this hand. PR 73 stands
+closed and merged: opened from
+refine/or-round43 on base e7c8
+5a5ce34d5308b78c25c33a77c1a839
+9f8b05, six commits on the
+branch (48831164, tree
+98118025, contract 515,048
+bytes; b18e9159, tree
+0d7b1b55, contract 517,604;
+9f4777d6, tree d01827df,
+contract 520,556; 02289e17,
+tree 3e69bd7a, contract
+523,346; 363a57fa, tree
+2bbff22a, contract 525,865,
+the closure head; 24344be0,
+tree 5b6e9998, contract
+526,870, the repair head),
+merged by the Trunk merge
+queue on 2026-12-02T03:49:36Z
+as 67976db27b1af9a4ab853f8c2ef
+bdb10a24b3e0d, a single-parent
+squash commit on e7c85a5c
+whose tree 5b6e99985e49b37dda1
+7bcff58f1157f8b71872f is
+identical to the repair head's
+tree. Main stands at the merge
+commit, CONTRACT.md on main
+measures 526,870 bytes, the
+Status range reads OR-1 to
+OR-264 with OR-264 standing as
+the Round 43 closure record
+inside the range as its last
+item and eleven repair records
+standing outside it (OR-129,
+OR-136, OR-143, OR-150,
+OR-151, OR-158, OR-171,
+OR-202, OR-227, OR-234, and
+OR-265), no repair outstanding
+and none open, the README
+carries no rounds line and
+neither does the book, the
+book's discharge landed at
+Round 41's closure as recorded
+at OR-252, and the README's
+Status heading stands empty.
+This round opens at OR-266.
+The body stands in its final
+form at 22,186 chars: the
+build lane's body at 18,200
+chars before its Step 0 patch,
+the release-notes appendix at
+offset 17,458 spanning 742,
+the pair summing to that pre-
+Step-0 length of 18,200; the
+lane's Step 0 patch then
+appended its Step 0 section
+after the appendix; and the
+owner's gate patch then
+corrected one census sentence
+inside the body's OR-259
+bullet (PR 71's final census,
+stated there as 0 reviews and
+0 review comments where one
+review and one review comment
+stand) at the same byte
+length, the body read back
+byte-identical by the owner at
+22,186 chars with the appendix
+byte-identical at offset
+17,458 spanning 742, the pair
+verified again at this hand in
+the final body. The final
+census of PR 73 stands at 6
+issue comments, 1 review, and
+1 review comment: the Trunk
+note 7329351262 at 113 chars
+in its merged form; the bot
+shell 7329355065; the lane's
+standing-rule trigger
+7330558478 at 20 chars; the
+bot's acknowledgment
+7330560356 at 477 chars; the
+owner's gate record 7334143419
+at 3,759 chars; and the
+owner's enqueue comment
+7334144814 (12 chars, the
+trunk merge command) standing
+last by creation. No separate
+landing comment stands on the
+PR. The Trunk queue PR 74
+stands closed unmerged. The
+Round 43 gate is graded in the
+open and stands CLEAN on the
+head 24344be0: spec fidelity
+PASS with no findings (its
+report at 13,177 bytes), the
+settlement exact on every
+limb, the realistic's non-
+completion recorded exactly in
+the standing form with its
+total asserted at the executed
+55 cells in terms, OR-265
+verified valid and exact with
+OR-260 unrewritten, and the
+appendix pair solving under
+the marker-start convention;
+standards APPROVE (its report
+at 10,408 bytes) on one Minor
+owing no repair and not
+holding the gate, S-1, three
+closure-staging catches, the
+EDQUOT first-run failure and
+cure, and the build-slot queue
+standing whole in the attempts
+ledger and on the body but in
+no contract item, disclosure
+standing whole in two of the
+record's three homes, nothing
+concealed, no contract
+statement false, the non-
+completion's counts discipline
+whole, and OR-264 stating the
+closure gate's outcome in the
+standing form inside the
+Status range as its last item;
+red team APPROVE (its report
+at 15,455 bytes) on one Minor,
+body-only, the census sentence
+above, discharged by the
+owner's patch before the
+enqueue, every limb executed
+at its own hand, the non-
+completion attack passed and
+corroborated in the strongest
+available way (the lane's
+three launch logs standing at
+0 bytes, the harness's exact
+signature for hard process
+death in phase 1; the red
+team's own detached attempt
+itself killed by a runtime
+restart at 2,364 of 2,600
+phase-1 adds, its
+deterministic stream
+reproducing the lane's three
+kill points to the byte at
+306,198 bytes and 1,224 adds,
+458,554 at 1,830, and 543,373
+at 2,165; four launches across
+two hands, four restart kills,
+zero completions; the
+Codespace course standing as
+recorded against a fresh
+codespace list read with every
+machine on the account
+Shutdown), the closure gate
+whole on both assemblies with
+pairs equal within each
+target, the battery at 0
+splits under CPython 3.12.14
+and exactly the standing nine
+under 3.14.10 matching OR-261
+cell for cell, the provenance
+pair equal at its own path,
+the pin and the golden from
+its own verified assembly, and
+OR-265's correction exact
+against the harness's own
+construction. The CodeRabbit
+shell 7329355065 stands
+settled at its true final form
+at this hand: 11,629 chars,
+created 2026-12-01T23:26:50Z,
+last edited
+2026-12-02T03:40:31Z, before
+the merge and not edited at or
+after it, read whole at this
+hand. Its course: the review
+6142087025 (COMMENTED at 3,697
+chars, submitted
+2026-12-01T23:29:14Z) posts
+one actionable comment, the
+inline Minor 4762519674 at
+1,827 chars at CONTRACT.md
+line 18081, "Qualify the claim
+about identical twins", the
+observation accurate (OR-260's
+summary sentence reading that
+the twins stood byte-identical
+at every observation while its
+own launch account records the
+second launch's kill state as
+one line apart mid-add),
+answered in the record's
+standing form by the repair
+record OR-265 with OR-260's
+text unrewritten; its
+walkthrough names the round
+correctly throughout, in three
+rows over CONTRACT.md; its
+first assessment stands pinned
+to 363a57fa7d0cf7d4bbfc75aacdf
+d2ad6b36e6b7c, kind reviewed,
+effort 2 (Simple) at about 10
+minutes, p3, Change type
+Other, no possibly-related
+note standing in the shell in
+either form; its Merge Risk
+panel at the reviewed head
+carried the same twins point
+in its note; its pre-merge
+checks stand at 4 passed in
+the final form, the Title
+check standing Passed, its
+full details observing that
+the title names the round and
+the record range while the
+objectives describe records
+OR-259 through OR-264 and the
+body adds the OR-265 repair,
+graded on PR 73's body face as
+accurate in observation and as
+the standing convention (the
+title follows PR 71's title in
+form exactly, the family span
+with the closure record after
+it), no change owed; no Run ID
+line stands in the shell's
+first form (the review's Run
+ID ecf6080c-dd83-4f18-b0cd-
+4f38f051a4eb, over the span e7
+c85a5ce34d5308b78c25c33a77c1a8
+399f8b05 to 363a57fa7d0cf7d4bb
+fc75aacdfd2ad6b36e6b7c with
+files selected for processing
+at 1, CONTRACT.md, the review
+profile CHILL and the plan
+Advanced, and the review on
+the included allowance with 0
+remaining after it, stands in
+the review 6142087025). The
+repair push re-engaged the
+bot, whose shell re-rendered
+as a rate-limit notice naming
+its reset (Run ID e652d7f4-
+70dc-4e8e-99b0-b958ba7ca2f3
+over the repair span); the
+lane triggered once after that
+reset, and the incremental re-
+review then ran over the
+repair span (363a57fa to
+24344be0, files selected for
+processing at 1 and files
+skipped as similar at 1, its
+Run ID d47882e4-8cbb-4350-
+9eb6-3632d54d84ed standing in
+the shell's final run
+configuration, profile CHILL,
+plan Advanced, the review on
+the included allowance with 0
+remaining after it), posting
+no new review and no new
+actionable comment, its
+acknowledgment standing at
+7330560356, the bot's inline
+comment carrying the marker
+"Addressed in commit 24344be"
+against its finding, the
+shell's final form carrying
+the line "No actionable
+comments were generated in the
+recent review.", its re-
+rendered assessment pinned to
+24344be0843158f0fda3fd25a123ad
+a19a4a46cc at effort 2
+(Simple) and about 15 minutes,
+and its re-rendered Merge Risk
+panel reading Minimal up to
+24344be with the coverage
+record naming source and
+covered commit both as the
+head 24344be0843158f0fda3fd25a
+123ada19a4a46cc, kind
+reviewed, its risk note
+observing that this PR adds
+documentation records only,
+that it is safe to merge, and
+that the incomplete realistic
+run is disclosed in the
+records and carried to the
+next round. One line reading
+"Addressed in commit" stands
+on the PR, in the bot's own
+inline comment as recorded
+above, and no other such line
+stands anywhere on the PR. The
+Step 0 record in PR 73's body
+stands read back whole at this
+hand: its moment-bounded shell
+figure of 11,625 chars stands
+covered by its express charge
+to this read-back, its true
+final form of 11,629 chars
+read here, its appendix pair
+(offset 17,458 spanning 742)
+stood true of the body as the
+lane patched it and stands
+true of the final body, its
+dispositions stand as the
+owner's gate record left them,
+the gate standing CLEAN, and
+its statement that the three
+review axes, the gate record,
+and the enqueue were the
+owner's acts and would follow
+separately stands discharged
+as the gate record and the
+enqueue record, and every
+other claim in it stands
+confirmed as it reads.  The
+Grokbot CLAIM 20261130T214511Z
+and its LANDING
+20261130T221441Z,
+dispositioned at OR-259, stand
+re-verified live at this hand
+with the Grokbot LANDING
+20261201T175135Z superseding
+the earlier landing for the
+head only: PR 64 stands open
+at head 7b51209b060b1dadb01647
+243feac2cac78a4028 on branch
+grokbot/onrecord/readme-
+editor-run-it, its base
+standing at e7c85a5ce34d5308b7
+8c25c33a77c1a8399f8b05, the
+Round 43 base, main having
+since moved to 67976db2 by
+Round 43's landing, created
+2026-11-30T21:47:00Z, its
+title "README: scope table,
+related repos, quickstart
+notes, and a recorded demo
+run", carrying 3 files changed
+at 132 additions and 0
+deletions (README.md at 19
+additions, examples/demo-
+subject.out at 102,
+examples/demo-subject.sh at
+11); its head stands moved
+since the Round 43 settlement
+read it at d45b0f4e on
+3ab8309a, by the Grokbot's own
+catch-up merge to the Round 43
+base, the change set itself
+standing unchanged; it travels
+Main's landing route, not this
+lane's, this round acts on
+none of it, and its AMBER
+notes stand addressed to Main
+in its own notice (a cargo
+publish dry-run standing at
+exit 101 on main and the PR
+alike over the flighttape git
+dependency carrying no
+version, a seat-owned
+dependency field; and the
+README handbook link standing
+at 404 with GitHub Pages not
+enabled for the repository, a
+settings change for Main); the
+owner's Round 43 LANDING at
+20261202T051100Z and Round 44
+CLAIM at 20261202T051200Z name
+exactly this lane's surface
+(the notices naming onrecord
+stand at 43 in this seating's
+pulled clone, 2,819 notices
+enumerated), and nothing in
+any notice flags this round's
+assembled gate inputs. PR 73's
+title stands at 43 chars in
+the form this round's PR title
+follows. Hosted CI stands
+verified at this hand on the
+head 24344be0: 18 check runs
+at 17 success and 1 skipped
+(the Pages deploy, skipped as
+designed), the check run gate
+at success on both events and
+both macOS legs at success;
+the merge commit's own runs
+stand recorded as they stand
+at this hand, 16 runs at 14
+success, 1 skipped, and 1
+failure (the first seating's
+earlier read counted 11 runs
+at 9 success, 1 skipped, and 1
+failure, runs having appended
+since in the standing way),
+the failure the docs job
+(build mdBook and rustdoc)
+alone, standing at failure on
+the merge commit 67976db2 as
+it stood at failure on the
+Round 39, Round 40, Round 41,
+Round 42, and Round 43 merge
+commits identically, a
+standing main-side condition
+predating this round, the same
+job standing at success on PR
+73's head, no cause asserted
+here and the round's surface
+untouched by it. The Round 43
+round ran in one build lane
+seating, and this round runs
+in two, disclosed whole on
+this round's body and in its
+attempts ledger: the first
+seating read the coordination
+notices whole, settled PR 73
+whole, created this round's
+branch at the base, exhausted
+the Codespace course at three
+starts refused on a billing
+disallowance (HTTP 402, usage
+of the codespace currently
+disallowed, the machine
+standing Shutdown at a fresh
+list after the third), and
+assembled the base tree blob
+for blob, then stopped before
+building under the brief's
+stop clause after a system
+security notice flagged an
+exec result that listed the
+assembled tree's modes and ran
+a git listing inside it,
+barring execution inside that
+content; the owner ruled that
+the flag attaches to the
+flagged result's own delivered
+content alone, which is never
+executed, copied, or relied on
+as code, and that execution of
+the repo's own code and the
+pinned tree's code, assembled
+fresh through the API and
+verified blob for blob and
+mode for mode before reliance,
+stands authorized under the
+scoped YES, and seated this
+completion lane under that
+ruling; the completion lane
+assembled the base tree fresh
+at its own path with modes
+preserved from the tree
+entries, its computed tree
+hash equal to the API tree
+5b6e9998 (the first seating's
+plain byte assembly having
+differed on the install.sh
+100755 mode alone, at
+99fc65b1), and executes none
+of the first seating's banked
+scripts and no artifact of the
+flagged result. Checklist item
+3 stands passing outright, its
+repository-description home
+read live at this hand, the
+three homes re-verified byte-
+identical at the base at this
+hand and graded whole at
+OR-269. The rounds-line scan
+of the base tree stands
+recorded here whole: every
+text blob of the base tree (73
+files, the two binary media
+excepted) was read at this
+hand; outside CONTRACT.md,
+whose hits are its own
+historical record text, no
+rounds line stands anywhere in
+the repo's public text, the
+book's Status paragraph at
+line 109 of
+book/src/introduction.md now
+reading "The claim store is
+complete at its contracted
+scope and in daily use by its
+sibling tools. A round counts
+only when a full cycle of
+work, audit, review, red team,
+and approval has closed." in
+its post-removal form, the
+Round 41 closure's discharge
+standing verified at the new
+base with every other byte of
+the file standing. The README
+is not touched this round: its
+empty Status heading and
+everything else in the tree
+this round does not touch
+stand left exactly as they
+are; no public surface is
+touched this round beyond
+CONTRACT.md. The realistic
+stands completed at Rounds 39,
+40, 41, and 42 in four
+consecutive completions at the
+identical figures, stands NOT
+COMPLETED at Round 43 as
+OR-260 records, and its
+completion fresh stands
+charged to this round again in
+the standing form, first among
+this round's family at OR-267,
+in the local course under the
+shared build slot (the
+Codespace course standing
+closed as recorded above), the
+completion streak restarting
+at one the charge.
+
+OR-267. The realistic, charged
+first among the family by
+OR-260 and OR-264, ran in the
+local course and stands NOT
+COMPLETED. The harness of
+record (realistic24.py, md5 f7
+a0c00151cfe413cc577568e1aac48f
+, verified before reliance)
+ran under this lane's own
+detached supervisor with
+progress checkpointed to the
+scratch at 60-second
+intervals, against a byte-for-
+byte copy of the base build
+banked as the stable binary at
+md5 0dac247865c0a563ca38fecf7c
+172672 and the oracle
+assembled fresh through the
+API at 0c25a9aa703b38c7579f792
+8d61443a881a62465 and verified
+blob for blob (14 blobs, tree
+f88eb750), under CPython
+3.12.14 (uv build) at /home/ha
+tch/.local/share/uv/python/cpy
+thon-3.12.14-linux-x86_64-
+gnu/bin/python3.12, this
+round's 3.12 of record, the
+harness's temp root on the
+workspace volume so a kill is
+measurable to the add. Launch
+1 began 2026-12-02T06:48:04Z
+and was killed by a runtime
+restart at 957 completed adds
+of phase 1's 2,600, its
+surviving twins agreeing there
+at 957 lines and 238,949 bytes
+with equal md5s. Launch 2
+began 2026-12-02T07:23:28Z and
+completed phase 1 whole, its
+twins standing at 2,600 lines
+and 652,833 bytes at md5 6cba1
+53da883f7b76ad69373719b72ac,
+the standing completed shape;
+phases 2 and 3 ran to
+completion by the directory
+evidence, 3,087 of the 3,100
+steps executed, and the
+harness died inside phase 4's
+first cell (p4-get-full2, on
+the rust side) at
+2026-12-02T09:08:43Z with exit
+120, that cell's seed record
+standing at 0 bytes, truncated
+on open with its write
+refused. The mechanism was the
+box's write fault, proven at
+this lane's hand in the same
+hour: writes from Python
+processes on both volumes,
+from dd, and from the stable
+binary's own append were
+refused with Operation not
+permitted while shell
+redirection writes still
+passed, the wave standing
+until a runtime restart at
+about 09:47Z cleared it; the
+interpreter's traceback and
+buffered accounting could not
+be written to the log on the
+faulting volume, so the
+launch's split accounting for
+phases 2 to 4 does not
+survive, and no figure in this
+round rests on it beyond phase
+1's twin equality at the
+standing shape. Two detached
+starts of the third launch
+then died before the harness
+spawned, their supervisors'
+own first writes refused in
+the same wave; those starts
+are not launches in substance
+and are not counted. Launch 3
+began 2026-12-02T09:48:19Z,
+the supervisor's own probe
+recording /dev/full genuine in
+its process tree and the
+harness's output unbuffered,
+and was killed by a runtime
+restart at 2,104 adds in
+flight, its surviving twins
+standing at 2,104 lines on the
+rust side and 2,103 on the
+python side, agreeing at 2,103
+completed adds. The bound of
+three launches in substance is
+exhausted. The realistic's
+3,100 cells stand uncompleted
+and are counted nowhere; the
+completion is charged to Round
+45 first among its family, and
+the run of consecutive
+completions stands ended at
+four (Rounds 39 to 42), Rounds
+43 and 44 both uncompleted.
+
+OR-268. The base gate ran
+whole on the base tree at
+67976db2 (merge tree
+5b6e9998), assembled fresh
+through the API by the
+completion lane with modes
+preserved from the tree
+entries, its computed tree
+hash equal to the API tree
+hash before any leg relied on
+it. The /dev/full probe inside
+the gate's own process tree
+verified the genuine character
+device 1,7 with ENOSPC before
+the device-dependent cells
+were contracted. The cargo
+suite passed 70 tests in
+total, 51 store and 19
+streams, over five result
+lines with three at zero,
+under RUSTUP_TOOLCHAIN=1.91
+(rustc 1.91.1). Clippy with
+warnings denied and cargo fmt
+--check each exited 0. The
+provenance pair, the clean-
+rebuild check the contract
+makes of itself, rebuilt the
+tree twice from clean at the
+assembly path and printed
+equal md5s at 0dac247865c0a563
+ca38fecf7c172672, the
+contracted property being the
+pair's equality, the value
+build-path scoped; the base
+build banked as the stable
+binary before the realistic
+launched stands at the same
+md5, so the binary the
+realistic runs against is the
+pair's own value. The battery
+(battery24.py, md5 e8d3e838593
+ac55bd7a19bf56bee6b9d) ran 55
+cells with zero splits under
+CPython 3.12.14 (uv build) at
+/home/hatch/.local/share/uv/py
+thon/cpython-3.12.14-linux-
+x86_64-gnu/bin/python3.12,
+this round's 3.12 of record,
+and at exactly nine splits
+under CPython 3.14.10 (uv
+build), the nine the standing
+stream-finalization divergence
+names: check1 full1 and pipe1
+at each of 8,191, 8,192, and
+8,193, reroute closed2-full1
+at 8,192 and 8,193, and
+capacity closed2-full1. A
+first launch of the 3.14 arm
+named the binary by a relative
+path and failed on its own
+invocation before any cell
+ran; the arm was relaunched
+with the absolute path and its
+figures are the relaunch's.
+The codepoint scan of the
+contract text at the base
+printed U+2014 = 0 and U+2013
+= 0, its planted control
+counted first. The gate's legs
+ran outside a build slot hold:
+the shared slot stood held by
+another lane's multi-launch
+realistic cycle whose first
+launch's corpus build stood at
+team-07 of 24 after 67 minutes
+while this lane's build waiter
+had stood 42 minutes
+unadvanced behind two further
+lanes, and the lane took the
+bounded exception the attempts
+ledger records in full, the
+base build a single small
+crate's debug build of about a
+minute and the gate's
+comparisons timing-
+independent; the same course
+carried the realistic launch,
+and it is stated again on the
+pull request body.
+
+OR-269. The verification
+family ran whole. The pin
+suite ran on the pinned
+flighttape tree at afd4d7d1352
+0411e003762548fc79082a1b9cf6e,
+assembled fresh through the
+API at commit 74a83298aeb31c82
+e62b9fb0c613f5bc8600799e with
+modes preserved from the tree
+entries, 50 blobs, its
+computed tree hash equal to
+the pin tree hash before any
+reliance: cargo test --locked
+passed 241 tests over exactly
+19 result lines, the first
+line at 3, the suite's summary
+counting 18 result lines with
+Doc-tests as the nineteenth.
+The golden check stands by the
+digest alone (OR-151): the
+golden fixture at 1,661 bytes
+converted by the pin binary at
+exit 0 to a tape of 1,663
+bytes, the pin binary's digest
+command printing cc9c4e01fca41
+8dcc33114caf75fae1f6bf0d401f29
+7b5d61f6776903fa955a3 and its
+verify command exiting 0
+against that digest, no file
+of 1,663 bytes standing
+anywhere in the pin tree.
+Items 6 and 7 ran whole on the
+installed binary: cargo
+install --locked --path at the
+base assembly installed
+onrecord at 662,632 bytes; the
+README's example record was
+built in a scratch directory,
+its add printing
+claim-2946b699934e0f6b, the
+get view byte-identical to the
+README's printed view at 719
+bytes, and check printing the
+record is sound. The budget
+constants stand verified at
+src/store.rs lines 30 and 31,
+BUDGET_READ holding the pair
+(990, 988) and
+BUDGET_READ_NARROW the pair
+(989, 987), read in the
+verified base assembly.
+Storefront item 3 stands as
+OR-266 records it, passing
+outright at 194 characters at
+all three homes.
+
+OR-270. The closure gate ran
+whole on the closure tree
+itself, on both assemblies of
+it: the staged tree, built
+from the completion lane's
+verified base extraction and
+the round's item texts with
+every staged blob hash
+verified against the closure
+tree, and the API extraction,
+the same tree assembled fresh
+through the API with modes
+preserved from the tree
+entries, the two assemblies'
+computed tree hashes equal to
+the closure tree's hash and
+their contract texts byte-
+identical before the gate ran.
+On each assembly the gate
+rebuilt the tree twice from
+clean and printed an equal md5
+pair, ran the cargo suite at
+70 in the 51 store and 19
+streams split over five result
+lines with three at zero,
+clippy with warnings denied
+and cargo fmt --check at exit
+0, and the battery at 55 cells
+with zero splits under CPython
+3.12.14 (uv build), this
+round's 3.12 of record, the
+gate's own process tree
+probing /dev/full as the
+genuine character device 1,7
+with ENOSPC before the device-
+dependent cells were
+contracted, and the codepoint
+scan of the contract text
+printed U+2014 = 0 and U+2013
+= 0 with its planted control
+counted first; each assembly
+printed CLOSURE_GATE_OK. The
+closing pairs stand in OR-271.
+The gate ran first on the
+draft closure tree carrying
+the pairs as same-byte-length
+placeholders and again on the
+final tree after their
+substitution, the final runs
+at the draft runs' own target
+paths reproducing the draft
+pairs exactly.
+
+OR-271. Round 44 closes. PR 73
+settled whole at OR-266. The
+realistic stands NOT COMPLETED
+at OR-267, its three launches
+in substance killed inside
+their bound of three, two by
+runtime restarts and one by
+the box's write fault inside
+its final phase after its
+first phase completed whole at
+the standing shape, its
+completion charged to Round 45
+first among its family, the
+run of consecutive completions
+standing ended at four, and no
+figure in this round rests on
+the killed launches. The base
+gate stands whole at OR-268 in
+the local course, and the
+verification family stands
+whole at OR-269. The closure
+gate of OR-270 ran whole on
+the closure tree itself on
+both assemblies, the staged
+tree and the fresh API
+extraction, CLOSURE_GATE_OK on
+each, their closing pairs
+equal within each target at 69
+79c044e4f36d94db3d00333ed0a3b0
+on the staged target and cc557
+e1be63a34de2d0398c4707c2991 on
+the API target. Wrap care
+stands across the appended
+span: the appended items add
+no trailing-whitespace lines,
+the head contract carrying
+exactly the six such lines of
+the base prefix and no more.
+The round's completed cells
+stand at 55 in terms, the
+battery's 55 at the base and
+at each closure target; the
+realistic's 3,100 stand
+uncompleted under OR-267 and
+counted nowhere. The branch
+was rebuilt in order before
+the pull request opened after
+OR-268 and OR-269 were first
+pushed ahead of OR-267 while
+its launches ran, the two
+items rebuilt with the same
+texts behind OR-267 in the
+chain the pull request
+carries, as the attempts
+ledger records in full. No
+public surface was touched
+this round beyond CONTRACT.md.
+
+OR-272. Repair record,
+appended after the round
+closed, answering the review's
+single actionable Minor on
+pull request 75 (review
+comment 4769421701, at the
+closure record). The closure
+record's statement that no
+figure in this round rests on
+the killed launches stands
+qualified: no gate figure and
+no completed-cell count in
+this round rests on the killed
+launches, the base gate, the
+closure gates, and the round
+total of 55 in terms all
+standing on their own
+executions, and the single
+launch-derived statement in
+the round is OR-267's record
+of launch 2's phase-1 twin
+equality at the standing
+shape, a measurement of that
+launch's surviving twins,
+which stands excepted
+expressly. No item is
+rewritten; this record is the
+qualification, and the Status
+range stands at OR-1..OR-271
+with this record outside it.
+
+OR-273. Repair record,
+appended after the round
+closed, answering the red
+team's finding F-1 at this
+round's gate. The rounds-line
+scan record appended inside
+the settlement commit's span
+(commit 40910f5f, at the end
+of OR-266's appended text)
+heads itself OR-269, in error:
+the verification-family record
+in commit 645c6f1c is the sole
+OR-269, and the scan record
+stands as part of the
+settlement record's account,
+out of numeric order before
+OR-267. In Rounds 40 to 43 the
+identical scan record stands
+unnumbered inside the
+verification-family item's own
+text (within OR-244, OR-250,
+OR-256, and OR-262
+respectively), the settled
+form; Round 44's record alone
+carries a heading, and the
+heading duplicates the
+verification-family item's
+number. The scan record's
+content stands accurate (73
+text blobs read, no rounds
+line standing anywhere in the
+repo's public text outside
+CONTRACT.md), and no figure in
+the round rests on the
+mislabel. No item is
+rewritten; this record is the
+correction, and the Status
+range stands at OR-1..OR-271
+with this record outside it.
