@@ -19650,3 +19650,65 @@ substance stands spent. The
 realistic's completion stands
 charged to Round 46 first
 among its family.
+
+OR-276. The base gate ran
+whole on the base assembly
+staged fresh through the API
+at this hand: 75 blobs, each
+verified by its recomputed git
+blob SHA-1 with its mode
+preserved from the tree
+entries (install.sh at
+100755), and the assembled
+tree's computed hash equal to
+the API tree
+20e5668c428acb11f9f92ec67761f7
+a82f7af0b0. The disclosed
+course: one Codespaces create
+attempt for this repo was
+refused with HTTP 402, the
+account out of monthly free
+usage or over its Codespaces
+budget, and the local course
+under the shared build slot
+stands as the round's course;
+the build runner's bounded
+slot wait of 900 seconds
+expired unacquired against the
+queue ahead of it (the slot
+held in successive lanes'
+work) and the builds proceeded
+outside the hold under the
+disclosed exception, logged
+with the queue state at that
+moment. The provenance pair
+stands equal at
+743fb38ad8a4f14aa320b3952db1b3
+78 at this lane's target path,
+the binary at 10,881,664
+bytes, the value build-path
+scoped and the contracted
+property the pair's equality;
+the stable binary stands
+banked at the same md5. Clippy
+with warnings denied stands at
+exit 0 and cargo fmt --check
+at exit 0. The test leg waited
+on the box's device state
+under the contracted
+discipline: /dev/full stood as
+a regular file at every probe
+from this lane's first, at
+about 16:01Z, until the
+runtime restart at about
+17:51Z, and no
+device-dependent figure was
+counted from a fake tree; in
+the restart's tree the device
+probed genuine (character
+device 1,7, writes failing
+with ENOSPC) in the gate's own
+process tree before the leg
+ran, and cargo test stands at
+exit 0 with 70 passed as 51
+store and 19 streams.
