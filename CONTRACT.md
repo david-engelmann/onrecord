@@ -19390,3 +19390,174 @@ rewritten; this record is the
 correction, and the Status
 range stands at OR-1..OR-271
 with this record outside it.
+
+OR-274. PR 75 read back whole
+at this hand. PR 75 stands
+closed and merged: opened from
+refine/or-round44 on base
+67976db27b1af9a4ab853f8c2efbdb
+10a24b3e0d, eight commits on
+the branch (40910f5f, tree
+a71e53a7, contract 541,532
+bytes; 60e5a4f3, tree
+c38e11e0, contract 544,514;
+a9842a6b, tree 4b4aea56,
+contract 546,985; 645c6f1c,
+tree 5f8ddb8a, contract
+548,513; 91ef9cfe, tree
+6274acad, contract 551,578,
+the closure head; 34787d85,
+tree 1ec2c5f7, contract
+552,395, the repair head;
+71ba0a53, tree 9cfc26aa,
+contract 553,463; f415db0c,
+tree 20e5668c, contract
+553,463, the final repair
+head), merged by the Trunk
+merge queue on
+2026-12-02T14:36:57Z as
+2b75c198322a849dd080f4413cba76
+04503b253e, a single-parent
+squash commit on 67976db2
+whose tree
+20e5668c428acb11f9f92ec67761f7
+a82f7af0b0 is identical to the
+final repair head's tree. The
+contract blob at the merge is
+d5681729 at 553,463 bytes and
+its Status range stands at
+OR-1..OR-271 with OR-272 and
+OR-273 outside it as repair
+records. The shell 7345178696
+stands at 11,686 chars in its
+true final form, created
+2026-12-02T12:19:53Z and last
+edited 2026-12-02T14:20:33Z,
+before the merge and unmoved
+since; read whole to its end
+at this hand, its final form's
+walkthrough names the OR-273
+repair, its recent-review
+segment states that no
+actionable comments were
+generated in the recent
+review, its merge risk stands
+minimal up to the repair head
+f415db0c, and its four
+pre-merge checks stand passed
+with the title check among
+them. PR 75's formal review
+6150617418 stands COMMENTED at
+4,570 chars, read back to its
+end at this hand: one
+actionable comment, a Minor,
+with its run identity stated
+and the included-review
+allowance's exhaustion noted.
+Its review comment 4769421701
+stands at 1,876 chars, read
+back to its end: the Minor,
+that OR-271's claim of no
+figure counted from the killed
+launches stood unqualified
+against OR-267's exception for
+launch 2's phase-1 twin
+equality, stands valid, was
+fixed by OR-272 in the round,
+and carries its addressed
+marker naming commit 34787d8.
+PR 75's body stands at 14,213
+chars in merged form (the
+lane's Step 0 account had
+stated 14,070 after its patch;
+the bot re-rendered its
+appendix on the repair pushes,
+the appendix preserved byte
+for byte in its re-rendered
+form): the body's own appendix
+account states the pair under
+the marker-start convention at
+offset 11,787 spanning 501,
+summing to the pre-Step-0
+length 12,288, with authored
+text standing after the
+appendix; measured
+mechanically at this hand, the
+opening marker stands at
+11,787 and the appendix's end
+marker now ends at 12,431, a
+span of 644, in the live body.
+The census after the merge
+stands at 4 issue comments, 1
+review, 1 review comment: the
+Trunk note 7345174083 at 113
+chars, the shell 7345178696 at
+11,686, the owner's gate
+record 7348449290 at 2,881,
+and the enqueue 7348453117 at
+12. The queue PR 76 stands
+closed unmerged. Round 44's
+gate stands graded from its
+review files: the spec axis
+PASS at 15,679 bytes with no
+findings; the standards axis
+APPROVE at 10,502 bytes on one
+placement Minor, S-1, the
+RemoteDisconnected and
+textwrap catches standing in
+ledger and body but in no
+contract item, owing no
+repair; the red team REPAIR at
+15,488 bytes on F-1, the
+settlement commit's
+rounds-line scan record
+heading itself OR-269 in
+error, discharged in the round
+by the repair record OR-273
+with the spec delta PASS at
+4,479 bytes and the standards
+delta APPROVE at 6,387 bytes,
+both clean; the gate stands
+CLEAN as discharged. The Round
+44 red team's own detached
+realistic attempt stands
+without an outcome at this
+hand: no realistic directory,
+checkpoint, or harness log
+stands in its scratch, its
+realistic launch output file
+stands at 0 bytes, and no
+process of it survives;
+nothing is counted from it.
+The merge commit's hosted CI
+stands at 11 runs at this read
+(9 success, 1 skipped, 1
+failure, the failure the docs
+job, build mdBook and rustdoc,
+alone), with runs appending to
+a merge commit's list after
+any count of it; no cause is
+asserted. PR 75's repair head
+stands green whole at 18 runs
+(17 success, 1 skipped).
+Grokbot PR 64 stands open and
+unmoved at head
+7b51209b060b1dadb01647243feac2
+cac78a4028 on base
+e7c85a5ce34d5308b78c25c33a77c1
+a8399f8b05, three files at
++132/-0; it stands on Main's
+route and this lane acts on
+none of it. The canonical line
+stands byte-identical at 194
+chars at all three of its
+homes, the repository
+description, line 3 of the
+README, and the description
+field of Cargo.toml, read live
+at this hand. Round 45 opens
+at OR-274, and the realistic's
+completion stands charged
+first among its family, its
+Round 44 non-completion
+standing at OR-271's account.
