@@ -19561,3 +19561,92 @@ completion stands charged
 first among its family, its
 Round 44 non-completion
 standing at OR-271's account.
+
+OR-275. The realistic, charged
+first among the family, stands
+NOT COMPLETED. It ran detached
+and checkpointed under a
+supervisor written fresh by
+this lane, the harness of
+record the md5-verified copy
+from the Round 43 banking,
+realistic24.py at md5
+f7a0c00151cfe413cc577568e1aac4
+8f, under CPython 3.12.14,
+against the banked stable
+binary and the verified oracle
+assembly, its temp root inside
+each launch's directory so a
+kill is measurable from the
+surviving twins. Three
+launches in substance, each
+disclosed. Launch 1: the
+supervisor's first seating
+waited out the box's
+fake-device wave from 16:32Z
+and was killed by the runtime
+restart at about 17:51Z inside
+its wait, never a launch in
+substance; relaunched in the
+restart's genuine tree, it
+spawned the harness at
+17:52:45Z and the harness died
+at rc 1 on its first binary
+invocation, on a defect in
+this lane's own banking (the
+build runner's copy of the
+stable binary had dropped its
+execute bit; the bit stands
+corrected to 755 and the
+binary's md5 stands unchanged
+at
+743fb38ad8a4f14aa320b3952db1b3
+78): the twins stood at 0
+lines and 0 bytes and 0 steps
+were executed. Launch 2,
+spawned at 17:54:27Z after the
+correction, composed under its
+checkpoints for two hours and
+was killed by the runtime
+restart at about 20:01Z, in
+phase 1: its kill state,
+measured from the surviving
+twins, stands at 2,265 lines,
+568,086 bytes, md5
+4bc07753f0e71f8173983e05259a36
+4d on the rust side and 2,264
+lines, 567,829 bytes, md5
+1b7e436e0c61a27d3f317567cef9a6
+29 on the py side, its last
+checkpoint before the kill
+standing equal at 2,247 lines,
+563,490 bytes, md5
+91d0e6bee7c9b6ee83c6e721b9bf86
+9b; phases 2 to 4 never began.
+Launch 3: its supervisor
+spawned at 20:03:08Z in the
+second restart's tree, its
+slot wait ended acquired at
+20:17:54Z, and the harness
+launched then; it composed
+under its checkpoints and was
+killed by the runtime restart
+at about 21:30Z, in phase 1:
+its twins, measured from the
+surviving files, stand equal
+at 1,900 lines, 476,536 bytes,
+md5
+c9d8e96cf565f35af8de66c8a1fdf8
+20; phases 2 to 4 never began.
+No launch reached the
+harness's completed final
+accounting, so no cells are
+claimed from the realistic in
+this round; the furthest reach
+stands at launch 2's 2,265
+adds of phase 1's 2,600. The
+bound of three launches in
+substance stands spent. The
+realistic's completion stands
+charged to Round 46 first
+among its family.
