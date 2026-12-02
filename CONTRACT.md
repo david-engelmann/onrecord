@@ -19208,3 +19208,114 @@ Storefront item 3 stands as
 OR-266 records it, passing
 outright at 194 characters at
 all three homes.
+
+OR-270. The closure gate ran
+whole on the closure tree
+itself, on both assemblies of
+it: the staged tree, built
+from the completion lane's
+verified base extraction and
+the round's item texts with
+every staged blob hash
+verified against the closure
+tree, and the API extraction,
+the same tree assembled fresh
+through the API with modes
+preserved from the tree
+entries, the two assemblies'
+computed tree hashes equal to
+the closure tree's hash and
+their contract texts byte-
+identical before the gate ran.
+On each assembly the gate
+rebuilt the tree twice from
+clean and printed an equal md5
+pair, ran the cargo suite at
+70 in the 51 store and 19
+streams split over five result
+lines with three at zero,
+clippy with warnings denied
+and cargo fmt --check at exit
+0, and the battery at 55 cells
+with zero splits under CPython
+3.12.14 (uv build), this
+round's 3.12 of record, the
+gate's own process tree
+probing /dev/full as the
+genuine character device 1,7
+with ENOSPC before the device-
+dependent cells were
+contracted, and the codepoint
+scan of the contract text
+printed U+2014 = 0 and U+2013
+= 0 with its planted control
+counted first; each assembly
+printed CLOSURE_GATE_OK. The
+closing pairs stand in OR-271.
+The gate ran first on the
+draft closure tree carrying
+the pairs as same-byte-length
+placeholders and again on the
+final tree after their
+substitution, the final runs
+at the draft runs' own target
+paths reproducing the draft
+pairs exactly.
+
+OR-271. Round 44 closes. PR 73
+settled whole at OR-266. The
+realistic stands NOT COMPLETED
+at OR-267, its three launches
+in substance killed inside
+their bound of three, two by
+runtime restarts and one by
+the box's write fault inside
+its final phase after its
+first phase completed whole at
+the standing shape, its
+completion charged to Round 45
+first among its family, the
+run of consecutive completions
+standing ended at four, and no
+figure in this round rests on
+the killed launches. The base
+gate stands whole at OR-268 in
+the local course, and the
+verification family stands
+whole at OR-269. The closure
+gate of OR-270 ran whole on
+the closure tree itself on
+both assemblies, the staged
+tree and the fresh API
+extraction, CLOSURE_GATE_OK on
+each, their closing pairs
+equal within each target at 69
+79c044e4f36d94db3d00333ed0a3b0
+on the staged target and cc557
+e1be63a34de2d0398c4707c2991 on
+the API target. Wrap care
+stands across the appended
+span: the appended items add
+no trailing-whitespace lines,
+the head contract carrying
+exactly the six such lines of
+the base prefix and no more.
+The round's completed cells
+stand at 55 in terms, the
+battery's 55 at the base and
+at each closure target; the
+realistic's 3,100 stand
+uncompleted under OR-267 and
+counted nowhere. The branch
+was rebuilt in order before
+the pull request opened after
+OR-268 and OR-269 were first
+pushed ahead of OR-267 while
+its launches ran, the two
+items rebuilt with the same
+texts behind OR-267 in the
+chain the pull request
+carries, as the attempts
+ledger records in full. No
+public surface was touched
+this round beyond CONTRACT.md.
