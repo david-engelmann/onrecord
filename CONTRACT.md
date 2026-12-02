@@ -19319,3 +19319,34 @@ carries, as the attempts
 ledger records in full. No
 public surface was touched
 this round beyond CONTRACT.md.
+
+OR-272. Repair record,
+appended after the round
+closed, answering the review's
+single actionable Minor on
+pull request 75 (review
+comment 4769421701, at the
+closure record). The closure
+record's statement that no
+figure in this round rests on
+the killed launches stands
+qualified: no gate figure and
+no completed-cell count in
+this round rests on the killed
+launches, the base gate, the
+closure gates, and the round
+total of 55 in terms all
+standing on their own
+executions, and the single
+launch-derived statement in
+the round is OR-267's record
+of launch 2's phase-1 twin
+equality at the standing
+shape, a measurement of that
+launch's surviving twins,
+which stands excepted
+expressly. No item is
+rewritten; this record is the
+qualification, and the Status
+range stands at OR-1..OR-271
+with this record outside it.
