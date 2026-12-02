@@ -19062,3 +19062,93 @@ the run of consecutive
 completions stands ended at
 four (Rounds 39 to 42), Rounds
 43 and 44 both uncompleted.
+
+OR-268. The base gate ran
+whole on the base tree at
+67976db2 (merge tree
+5b6e9998), assembled fresh
+through the API by the
+completion lane with modes
+preserved from the tree
+entries, its computed tree
+hash equal to the API tree
+hash before any leg relied on
+it. The /dev/full probe inside
+the gate's own process tree
+verified the genuine character
+device 1,7 with ENOSPC before
+the device-dependent cells
+were contracted. The cargo
+suite passed 70 tests in
+total, 51 store and 19
+streams, over five result
+lines with three at zero,
+under RUSTUP_TOOLCHAIN=1.91
+(rustc 1.91.1). Clippy with
+warnings denied and cargo fmt
+--check each exited 0. The
+provenance pair, the clean-
+rebuild check the contract
+makes of itself, rebuilt the
+tree twice from clean at the
+assembly path and printed
+equal md5s at 0dac247865c0a563
+ca38fecf7c172672, the
+contracted property being the
+pair's equality, the value
+build-path scoped; the base
+build banked as the stable
+binary before the realistic
+launched stands at the same
+md5, so the binary the
+realistic runs against is the
+pair's own value. The battery
+(battery24.py, md5 e8d3e838593
+ac55bd7a19bf56bee6b9d) ran 55
+cells with zero splits under
+CPython 3.12.14 (uv build) at
+/home/hatch/.local/share/uv/py
+thon/cpython-3.12.14-linux-
+x86_64-gnu/bin/python3.12,
+this round's 3.12 of record,
+and at exactly nine splits
+under CPython 3.14.10 (uv
+build), the nine the standing
+stream-finalization divergence
+names: check1 full1 and pipe1
+at each of 8,191, 8,192, and
+8,193, reroute closed2-full1
+at 8,192 and 8,193, and
+capacity closed2-full1. A
+first launch of the 3.14 arm
+named the binary by a relative
+path and failed on its own
+invocation before any cell
+ran; the arm was relaunched
+with the absolute path and its
+figures are the relaunch's.
+The codepoint scan of the
+contract text at the base
+printed U+2014 = 0 and U+2013
+= 0, its planted control
+counted first. The gate's legs
+ran outside a build slot hold:
+the shared slot stood held by
+another lane's multi-launch
+realistic cycle whose first
+launch's corpus build stood at
+team-07 of 24 after 67 minutes
+while this lane's build waiter
+had stood 42 minutes
+unadvanced behind two further
+lanes, and the lane took the
+bounded exception the attempts
+ledger records in full, the
+base build a single small
+crate's debug build of about a
+minute and the gate's
+comparisons timing-
+independent; the same course
+carried the realistic launch,
+and it is stated again on the
+pull request body.
