@@ -19350,3 +19350,43 @@ rewritten; this record is the
 qualification, and the Status
 range stands at OR-1..OR-271
 with this record outside it.
+
+OR-273. Repair record,
+appended after the round
+closed, answering the red
+team's finding F-1 at this
+round's gate. The rounds-line
+scan record appended inside
+the settlement commit's span
+(commit 40910f5f, at the end
+of OR-266's appended text)
+heads itself OR-269, in error:
+the verification-family record
+in commit 645c6f1c is the sole
+OR-269, and the scan record
+stands as part of the
+settlement record's account,
+out of numeric order before
+OR-267. In Rounds 40 to 43 the
+identical scan record stands
+unnumbered inside the
+verification-family item's own
+text (within OR-244, OR-250,
+OR-256, and OR-262
+respectively), the settled
+form; Round 44's record alone
+carries a heading, and the
+heading duplicates the
+verification-family item's
+number. The scan record's
+content stands accurate (73
+text blobs read, no rounds
+line standing anywhere in the
+repo's public text outside
+CONTRACT.md), and no figure in
+the round rests on the
+mislabel. No item is
+rewritten; this record is the
+correction, and the Status
+range stands at OR-1..OR-271
+with this record outside it.
