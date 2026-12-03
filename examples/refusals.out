@@ -1,0 +1,18 @@
+$ onrecord add record.jsonl --text "The user prefers tea" --asserter agent-a --at 2026-01-01T09:00:00Z --evidence message:m-1 --subject drink
+claim-1f7636b951a13adf
+$ onrecord add record.jsonl --text "The user prefers coffee" --asserter agent-a --at 2026-01-05T09:00:00Z --evidence message:m-4 --supersedes claim-1f7636b951a13adf --subject drink
+claim-e2da73debc7329cb
+$ onrecord add record.jsonl --text "The user prefers water" --asserter agent-b --at 2026-01-06T09:00:00Z --evidence message:m-5 --supersedes claim-1f7636b951a13adf --subject drink
+error, claim claim-1f7636b951a13adf has already been superseded
+exit 1
+$ onrecord add record.jsonl --text "The user is in Berlin" --asserter agent-b --at 2026-01-06T09:00:00Z
+error, evidence must hold at least one entry
+exit 1
+$ onrecord add record.jsonl --text "The user is in Berlin" --asserter agent-b --at yesterday --evidence message:m-6
+error, asserted_at is not an ISO timestamp
+exit 1
+$ wc -l < record.jsonl
+2
+$ onrecord check record.jsonl
+the record is sound
+exit 0

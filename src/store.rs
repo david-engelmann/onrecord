@@ -27,9 +27,13 @@ use crate::digest::{self, Budget};
 use crate::emit::{self, Mode};
 use crate::util::{self, Msg};
 
+/// Render budget for `claim_defects` at read time when `check` and `due` call the loader directly.
 pub const BUDGET_READ: Budget = (990, 988);
+/// Render budget for `claim_defects` at read time when `get`, `subject` and `add` load through the soundness gate.
 pub const BUDGET_READ_NARROW: Budget = (989, 987);
+/// Render budget for `claim_defects` inside `add`.
 pub const BUDGET_ADD_CHECK: Budget = (993, 991);
+/// Render budget for the `derive_id` call that `add` makes for the new claim.
 pub const BUDGET_ADD_DERIVE: Budget = (994, 992);
 const LINE_DEPTH_CAP: usize = 9994;
 const LINE_OBJECT_DEPTH_CAP: usize = 9991;
@@ -54,10 +58,12 @@ pub enum StoreError {
 }
 
 impl StoreError {
+    /// A named refusal carrying `text` as its message.
     pub fn named(text: &str) -> StoreError {
         StoreError::Named(Msg::str(text))
     }
 
+    /// The message as it is written to stderr. A crash renders as the empty string.
     pub fn text(&self) -> String {
         match self {
             StoreError::Named(msg) => msg.render_stderr(),
@@ -65,6 +71,7 @@ impl StoreError {
         }
     }
 
+    /// Whether this is the crash class, which exits 1 without a message.
     pub fn is_crash(&self) -> bool {
         matches!(self, StoreError::Crash)
     }
@@ -102,6 +109,7 @@ pub struct RecPath {
 }
 
 impl RecPath {
+    /// Build a record path from UTF-16 code units, normalizing the display spelling and deriving the OS path from it.
     pub fn from_units(units: &[u16]) -> RecPath {
         let normalized = util::normalize_path_display(units);
         RecPath {
@@ -110,11 +118,13 @@ impl RecPath {
         }
     }
 
+    /// Build a record path from a string, decoded the way a command line argument is decoded.
     pub fn new(text: &str) -> RecPath {
         RecPath::from_units(&util::fsdecode_units(text.as_bytes()))
     }
 }
 
+/// The value stored under the key `name` when `value` is an object, or `None` when it is not an object or has no such key.
 pub fn field<'a>(value: &'a Value, name: &str) -> Option<&'a Value> {
     if let Value::Object(entries) = value {
         entries
@@ -126,6 +136,7 @@ pub fn field<'a>(value: &'a Value, name: &str) -> Option<&'a Value> {
     }
 }
 
+/// Whether `text` holds exactly the UTF-16 code units of `name`.
 pub fn text_is(text: &Text, name: &str) -> bool {
     text.units() == Text::from_str(name).units()
 }
@@ -1123,6 +1134,9 @@ fn acquire_add_lock(path: &std::path::Path) -> AddLockGuard {
     }
 }
 
+/// A claim to append with [`Store::add`]. The store derives the claim id from these fields and the claim's position in the record.
+///
+/// `evidence` must hold at least one entry and `asserted_at` must be an ISO timestamp. `supersedes` names the claim this one replaces, which must not already be superseded. `subject` and `due` are optional, and `extra` carries any further properties a downstream tool adds.
 pub struct AddClaim {
     pub text: Text,
     pub asserter: Text,
@@ -1134,11 +1148,13 @@ pub struct AddClaim {
     pub extra: Vec<(Text, Value)>,
 }
 
+/// An append only claim store backed by one JSONL record file.
 pub struct Store {
     pub path: RecPath,
 }
 
 impl Store {
+    /// A store over the record at `path`. Nothing is read or created until a method is called.
     pub fn new(path: RecPath) -> Store {
         Store { path }
     }
@@ -1310,6 +1326,7 @@ impl Store {
         named(message)
     }
 
+    /// The claim with id `claim_id` and its supersession chain, as the `get` view. Refuses by name when no claim has that id.
     pub fn get(&self, claim_id: &Text) -> Result<Value, StoreError> {
         let claims = self.load()?;
         let by_id = index_by_id(&claims);
@@ -1321,6 +1338,7 @@ impl Store {
         Ok(retrieval(claim, chain))
     }
 
+    /// Every live claim whose chain answers to the subject `key`, as the `subject` view. Superseded claims appear only inside the chains of the claims that replaced them.
     pub fn subject(&self, key: &Text) -> Result<Value, StoreError> {
         let claims = self.load()?;
         let by_id = index_by_id(&claims);
@@ -1359,6 +1377,7 @@ impl Store {
         }
     }
 
+    /// The live claims whose `due` date is on or before `as_of`, sorted by due date and then by position, as the `due` view. Refuses by name when `as_of` is not an ISO date. A claim that has been superseded is no longer due.
     pub fn due(&self, as_of: &Text) -> Result<Value, StoreError> {
         if !is_iso_date_text(as_of) {
             return Err(named(msg_with(
@@ -1427,6 +1446,9 @@ impl Store {
         Ok(Value::Object(document))
     }
 
+    /// Audit the whole record and return every defect found. An empty list means the record is sound. Refuses by name when the record does not exist.
+    ///
+    /// Most defects name the line they were found on. Two concern the record as a whole and carry no line number. One is a record that cannot be read. The other is a record that is not valid UTF-8.
     pub fn check(&self) -> Result<Vec<Msg>, StoreError> {
         if !self.exists()? {
             let mut message = Msg::str("no such record, ");

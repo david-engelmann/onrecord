@@ -65,6 +65,8 @@ the record is sound
 
 The demo ledger holds two live claims on `deploy` that disagree, so the subject call answers with `"conflict": true` and both claims, each with its supersession chain. The full output of both commands is in [examples/demo-subject.out](examples/demo-subject.out), recorded by [examples/demo-subject.sh](examples/demo-subject.sh).
 
+For the whole loop in one run, [examples/append-readback.sh](examples/append-readback.sh) adds a claim, supersedes it, reads the chain of two back, runs the self audit, then edits one line by hand and shows the audit naming that line and exiting 1. Its recorded output is in [examples/append-readback.out](examples/append-readback.out).
+
 Add a claim and read it back. The add prints the claim id, which the store derives from the claim content and its position in the record.
 
 Run the rest of this section and Usage in a new, empty directory. Because the id depends on position, the same add on a record that already holds a claim prints a different id from the ones shown here.
