@@ -1447,8 +1447,8 @@ impl Store {
     }
 
     /// Audit the whole record and return every defect found. An empty list means the record is sound. Refuses by name when the record does not exist.
-///
-/// Most defects name the line they were found on. Two concern the record as a whole and carry no line number. One is a record that cannot be read. The other is a record that is not valid UTF-8.
+    ///
+    /// Most defects name the line they were found on. Two concern the record as a whole and carry no line number. One is a record that cannot be read. The other is a record that is not valid UTF-8.
     pub fn check(&self) -> Result<Vec<Msg>, StoreError> {
         if !self.exists()? {
             let mut message = Msg::str("no such record, ");
