@@ -63,7 +63,11 @@ $ onrecord check examples/demo_record.jsonl
 the record is sound
 ```
 
+The demo ledger holds two live claims on `deploy` that disagree, so the subject call answers with `"conflict": true` and both claims, each with its supersession chain. The full output of both commands is in [examples/demo-subject.out](examples/demo-subject.out), recorded by [examples/demo-subject.sh](examples/demo-subject.sh).
+
 Add a claim and read it back. The add prints the claim id, which the store derives from the claim content and its position in the record.
+
+Run the rest of this section and Usage in a new, empty directory. Because the id depends on position, the same add on a record that already holds a claim prints a different id from the ones shown here.
 
 ```console
 $ onrecord add record.jsonl --text "The staging deploy is broken" --asserter agent-a --at 2026-01-01T09:00:00Z --evidence trace:run-17 --subject deploy --due 2026-02-01
@@ -106,6 +110,21 @@ $ onrecord get record.jsonl claim-2946b699934e0f6b
 ```
 
 The get view returns the claim with its supersession chain, oldest first. A claim that nothing has superseded is its own chain of one.
+
+## Scope and boundaries
+
+| onrecord does | onrecord does not |
+| --- | --- |
+| Append claims with asserter, time, evidence and an optional subject and due date | Edit or delete a claim: a change is a new claim that supersedes the old one |
+| Keep the whole supersession chain and return it with every claim | Allow a fork: superseding a missing or already superseded claim is refused by name |
+| Answer a subject with its live claims, and report a conflict with both receipts | Pick a winner between conflicting claims |
+| Recompute every claim id and name each defect by line | Invent a time: every timestamp is one the caller supplied |
+| List live claims due by a date | Run as a server: it is a library and a command line over a JSON lines file |
+
+## Related repos
+
+- [flighttape](https://github.com/david-engelmann/flighttape) supplies the timestamp grammar and the canonical digest behind every claim id. Flighttape records the run; onrecord remembers across runs.
+- [tetlock](https://github.com/david-engelmann/tetlock) consumes onrecord as a library.
 
 ## Architecture
 
