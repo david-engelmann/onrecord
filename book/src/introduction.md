@@ -80,13 +80,13 @@ $ onrecord get record.jsonl claim-2946b699934e0f6b
   <img src="media/benchmark-chart.svg" alt="benchmark profile" width="900">
 </p>
 
-Measured on hosted `ubuntu-latest` runners (`--release`, `590.6 KiB` binary; details in [docs/PERFORMANCE.md](performance.md)):
+Measured on hosted `ubuntu-latest` runners (`--release`, `599.9 KiB` binary; details in [docs/PERFORMANCE.md](performance.md)):
 
 | Claims in `record.jsonl` | Ledger Size | `onrecord check` | `onrecord subject` | `onrecord due` | `check` Throughput |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| `500` | `129.4 KiB` | `10.46 ms` | `12.44 ms` | `12.76 ms` | `47,801 claims/s` |
-| `2,000` | `520.1 KiB` | `41.57 ms` | `60.79 ms` | `62.50 ms` | `48,112 claims/s` |
-| `5,000` | `1303.5 KiB` | `127.21 ms` | `218.51 ms` | `216.86 ms` | `39,305 claims/s` |
+| `500` | `129.4 KiB` | `9.92 ms` | `11.70 ms` | `11.98 ms` | `50,403 claims/s` |
+| `2,000` | `520.1 KiB` | `41.13 ms` | `47.76 ms` | `47.94 ms` | `48,626 claims/s` |
+| `5,000` | `1303.5 KiB` | `120.92 ms` | `141.45 ms` | `141.13 ms` | `41,350 claims/s` |
 
 ## Where `onrecord` Fits in the Retrospective Line
 

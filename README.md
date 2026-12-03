@@ -1,8 +1,9 @@
-# onrecord
-
-Cross-session memory where nothing is stored as a bare fact: every memory is a claim on the record, carrying who asserted it, when, the evidence behind it, and the chain of claims it superseded.
-
-Onrecord is an append-only claim store for agent memory. Every memory is stored as a claim with its receipts, who asserted it, when, and the evidence behind it, entry by entry. Claims are never edited, only superseded, and the record keeps the whole chain, so a later session can inspect or argue with what an earlier one believed. The store is a Rust library with a thin command line over a JSON lines file, and its own check recomputes every claim id and names any line that does not belong.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lockup-dark.svg">
+    <img src="docs/media/lockup-light.svg" alt="onrecord" width="780">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/david-engelmann/onrecord/actions/workflows/ci.yml"><img src="https://github.com/david-engelmann/onrecord/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
@@ -11,19 +12,18 @@ Onrecord is an append-only claim store for agent memory. Every memory is stored 
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blueviolet.svg" alt="MIT License"></a>
 </p>
 
+# onrecord
+
+Cross-session memory where nothing is stored as a bare fact: every memory is a claim on the record, carrying who asserted it, when, the evidence behind it, and the chain of claims it superseded.
+
+Onrecord is an append-only claim store for agent memory. Every memory is stored as a claim with its receipts, who asserted it, when, and the evidence behind it, entry by entry. Claims are never edited, only superseded, and the record keeps the whole chain, so a later session can inspect or argue with what an earlier one believed. The store is a Rust library with a thin command line over a JSON lines file, and its own check recomputes every claim id and names any line that does not belong.
+
 ```console
 $ onrecord add record.jsonl --text "The staging deploy is broken" --asserter agent-a --at 2026-01-01T09:00:00Z --evidence trace:run-17 --subject deploy --due 2026-02-01
 claim-2946b699934e0f6b
 $ onrecord check record.jsonl
 the record is sound
 ```
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lockup-dark.svg">
-    <img src="docs/media/lockup-light.svg" alt="onrecord" width="780">
-  </picture>
-</p>
 
 <p align="center">
   <img src="docs/media/money-shot.gif" alt="onrecord subject conflict and self-audit CLI showcase" width="880">
@@ -123,8 +123,15 @@ The get view returns the claim with its supersession chain, oldest first. A clai
 
 ## Related repos
 
-- [flighttape](https://github.com/david-engelmann/flighttape) supplies the timestamp grammar and the canonical digest behind every claim id. Flighttape records the run; onrecord remembers across runs.
-- [tetlock](https://github.com/david-engelmann/tetlock) consumes onrecord as a library.
+- [flighttape](https://github.com/david-engelmann/flighttape) supplies the timestamp grammar and the canonical value model behind every claim id. Flighttape records the run; onrecord remembers across runs.
+- [tetlock](https://github.com/david-engelmann/tetlock) consumes `onrecord` directly as a Rust library to record pre-action confessions and grade them later.
+- [unheard](https://github.com/david-engelmann/unheard) scores standing instructions by observed obedience across runs.
+- [bluepencil](https://github.com/david-engelmann/bluepencil) proposes evidence-backed edits to rules files from observed obedience.
+- [retroforge](https://github.com/david-engelmann/retroforge) turns multi-session flight tapes into proposed setup hunks.
+- [secondtake](https://github.com/david-engelmann/secondtake) compares matched before and after tapes around a setup change.
+- [touchstone](https://github.com/david-engelmann/touchstone) tracks proposed setup changes as registered experiments with keep, kill, or rerun verdicts.
+- [muda](https://github.com/david-engelmann/muda) meters monthly Git rework back to the commit that caused it.
+- [impatient-programming](https://github.com/david-engelmann/impatient-programming) states the ten engineering principles and executable document guard governing the line.
 
 ## Architecture
 
@@ -207,13 +214,13 @@ The store never invents a time. Every timestamp in a claim is one the caller sup
   <img src="docs/media/benchmark-chart.svg" alt="benchmark profile" width="900">
 </p>
 
-Measured on hosted `ubuntu-latest` runners with a `--release` build (`590.6 KiB` binary). Details in [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
+Measured on hosted `ubuntu-latest` runners (`AMD EPYC 9V74`, `--release`, `599.9 KiB` stripped thin-LTO binary). Details in [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
 
 | Claims in `record.jsonl` | Ledger Size | `onrecord check` | `onrecord subject` | `onrecord due` | `check` Throughput |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| `500` | `129.4 KiB` | `10.46 ms` | `12.44 ms` | `12.76 ms` | `47,801 claims/s` |
-| `2,000` | `520.1 KiB` | `41.57 ms` | `60.79 ms` | `62.50 ms` | `48,112 claims/s` |
-| `5,000` | `1303.5 KiB` | `127.21 ms` | `218.51 ms` | `216.86 ms` | `39,305 claims/s` |
+| `500` | `129.4 KiB` | `9.92 ms` | `11.70 ms` | `11.98 ms` | `50,403 claims/s` |
+| `2,000` | `520.1 KiB` | `41.13 ms` | `47.76 ms` | `47.94 ms` | `48,626 claims/s` |
+| `5,000` | `1303.5 KiB` | `120.92 ms` | `141.45 ms` | `141.13 ms` | `41,350 claims/s` |
 
 ## Where `onrecord` Fits in the Retrospective Line
 
@@ -229,10 +236,12 @@ Measured on hosted `ubuntu-latest` runners with a `--release` build (`590.6 KiB`
 - [Wire Formats & JSON Schemas](docs/FORMATS.md)
 - [Ecosystem Comparison](docs/COMPARISON.md)
 - [Performance Benchmarks](docs/PERFORMANCE.md)
+- [Examples](examples/README.md)
 - [FAQ](docs/FAQ.md)
 
 ## Status
 
+The store library and all five CLI commands (`add`, `get`, `subject`, `due`, and `check`) are complete at their contracted scope in Rust and verified against the Python reference implementation by a differential test harness. No GitHub Release or `crates.io` package has been published yet; `onrecord` publishes after `flighttape` `1.0.0`.
 
 ## License
 
