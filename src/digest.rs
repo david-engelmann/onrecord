@@ -35,6 +35,7 @@ use crate::emit::{escape_string, py_float, Mode};
 /// render may reach.
 pub type Budget = (usize, usize);
 
+/// A value the Canonical Form 1 renderer cannot render within its budget.
 #[derive(Debug)]
 pub struct DigestError;
 
