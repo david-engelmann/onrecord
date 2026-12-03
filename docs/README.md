@@ -17,7 +17,7 @@ Welcome to the documentation suite for `onrecord`, the append-only JSONL claim s
 | [Technical Architecture](ARCHITECTURE.md) | Systems engineers & contributors | Position-bound Canonical Form 1 claim IDs, linear supersession vs subject conflict, closed-FD pre-init |
 | [Wire Formats & Schemas](FORMATS.md) | Integrators & schema authors | Stored JSONL claim record (`schema/claim.schema.json`), `get`/`subject`/`due` view schemas |
 | [Ecosystem Comparison](COMPARISON.md) | Architects & researchers | How `onrecord` differs from vector RAG memory (Mem0/Zep), mutable KV stores, and `flighttape` |
-| [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `5,000` claims (hosted `ubuntu-latest`, `check` throughput `47,801` to `48,112` claims/sec at `500` to `2,000` claims) |
+| [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `5,000` claims (hosted `ubuntu-latest`, `check` throughput `48,626` to `50,403` claims/sec at `500` to `2,000` claims, `41,350` claims/sec at `5,000` claims) |
 | [Frequently Asked Questions](FAQ.md) | All users | Why forks in supersession are refused, how conflicts work, multi-writer locking note, timestamp rules |
 
 ## Machine-Readable Contracts
