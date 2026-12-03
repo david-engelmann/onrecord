@@ -1,0 +1,107 @@
+$ onrecord add record.jsonl --text "The staging deploy is broken" --asserter agent-a --at 2026-01-01T09:00:00Z --evidence trace:run-17 --subject deploy
+claim-a25f777611234a8f
+$ onrecord add record.jsonl --text "The staging deploy is fixed" --asserter agent-b --at 2026-01-02T09:00:00Z --evidence trace:run-19 --supersedes claim-a25f777611234a8f --subject deploy
+claim-dd7a86f4a24862ec
+$ onrecord get record.jsonl claim-dd7a86f4a24862ec
+{
+  "claim": {
+    "id": "claim-dd7a86f4a24862ec",
+    "text": "The staging deploy is fixed",
+    "asserter": "agent-b",
+    "asserted_at": "2026-01-02T09:00:00Z",
+    "evidence": [
+      {
+        "source": "trace",
+        "reference": "run-19"
+      }
+    ],
+    "supersedes": "claim-a25f777611234a8f",
+    "subject": "deploy"
+  },
+  "chain": [
+    {
+      "id": "claim-a25f777611234a8f",
+      "text": "The staging deploy is broken",
+      "asserter": "agent-a",
+      "asserted_at": "2026-01-01T09:00:00Z",
+      "evidence": [
+        {
+          "source": "trace",
+          "reference": "run-17"
+        }
+      ],
+      "supersedes": null,
+      "subject": "deploy"
+    },
+    {
+      "id": "claim-dd7a86f4a24862ec",
+      "text": "The staging deploy is fixed",
+      "asserter": "agent-b",
+      "asserted_at": "2026-01-02T09:00:00Z",
+      "evidence": [
+        {
+          "source": "trace",
+          "reference": "run-19"
+        }
+      ],
+      "supersedes": "claim-a25f777611234a8f",
+      "subject": "deploy"
+    }
+  ]
+}
+exit 0
+$ onrecord subject record.jsonl deploy
+{
+  "claim": {
+    "id": "claim-dd7a86f4a24862ec",
+    "text": "The staging deploy is fixed",
+    "asserter": "agent-b",
+    "asserted_at": "2026-01-02T09:00:00Z",
+    "evidence": [
+      {
+        "source": "trace",
+        "reference": "run-19"
+      }
+    ],
+    "supersedes": "claim-a25f777611234a8f",
+    "subject": "deploy"
+  },
+  "chain": [
+    {
+      "id": "claim-a25f777611234a8f",
+      "text": "The staging deploy is broken",
+      "asserter": "agent-a",
+      "asserted_at": "2026-01-01T09:00:00Z",
+      "evidence": [
+        {
+          "source": "trace",
+          "reference": "run-17"
+        }
+      ],
+      "supersedes": null,
+      "subject": "deploy"
+    },
+    {
+      "id": "claim-dd7a86f4a24862ec",
+      "text": "The staging deploy is fixed",
+      "asserter": "agent-b",
+      "asserted_at": "2026-01-02T09:00:00Z",
+      "evidence": [
+        {
+          "source": "trace",
+          "reference": "run-19"
+        }
+      ],
+      "supersedes": "claim-a25f777611234a8f",
+      "subject": "deploy"
+    }
+  ]
+}
+exit 0
+$ onrecord check record.jsonl
+the record is sound
+exit 0
+$ sed -i.bak 's/is broken/was fine/' record.jsonl
+$ onrecord check record.jsonl
+line 1: id does not match its derivation
+exit 1
