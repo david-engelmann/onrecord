@@ -259,17 +259,20 @@ onrecord completions zsh > ~/.zfunc/_onrecord
 ### Prebuilt binaries, Homebrew & Crates.io
 
 ```sh
-# POSIX prebuilt binary (verified against SHA256SUMS, once v0.1.0 is tagged)
-curl -fsSL https://raw.githubusercontent.com/david-engelmann/onrecord/main/install.sh | sh
+# Crates.io
+cargo install onrecord --locked
+
+# POSIX prebuilt binary (verified against v0.1.0 SHA256SUMS)
+curl -fsSL https://raw.githubusercontent.com/david-engelmann/onrecord/v0.1.0/install.sh | sh
 
 # Windows PowerShell
-irm https://raw.githubusercontent.com/david-engelmann/onrecord/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/david-engelmann/onrecord/v0.1.0/install.ps1 | iex
 
 # Homebrew formula (see packaging/homebrew/onrecord.rb)
 brew install --formula packaging/homebrew/onrecord.rb
 ```
 
-No GitHub Release or `crates.io` package has been published yet; `v0.1.0` publishes directly from `.github/workflows/release.yml` with `SHA256SUMS` and build provenance attestation.
+Published on [`crates.io`](https://crates.io/crates/onrecord) (`v0.1.0`, OIDC Trusted Publishing enforced) and as [`v0.1.0` GitHub Release](https://github.com/david-engelmann/onrecord/releases/tag/v0.1.0) with `SHA256SUMS` and build provenance attestation. API docs are also hosted on [GitHub Pages](https://david-engelmann.github.io/onrecord/api/onrecord/) and [`docs.rs`](https://docs.rs/crate/onrecord/0.1.0).
 
 ## Docs
 
@@ -284,7 +287,7 @@ No GitHub Release or `crates.io` package has been published yet; `v0.1.0` publis
 
 ## Status
 
-The standalone Rust library (`sha2` as sole runtime dependency), CLI (`add`, `get`, `subject`, `due`, `check`, `completions`, `mcp`, `mcp-config`, `--version`, `--fail-on-conflict`), stdio MCP server, multi-client AI plugin bundles, zero-server WASM Claim Lab, and 11-chapter handbook are complete and verified across Linux, macOS, and Windows. Ready for `v0.1.0` tag, GitHub Release, and `crates.io` publication.
+The standalone Rust library (`sha2` as sole runtime dependency), CLI (`add`, `get`, `subject`, `due`, `check`, `completions`, `mcp`, `mcp-config`, `--version`, `--fail-on-conflict`), stdio MCP server, multi-client AI plugin bundles, zero-server WASM Claim Lab, and 12-page handbook are shipped and live at [`v0.1.0`](https://github.com/david-engelmann/onrecord/releases/tag/v0.1.0) and [`crates.io`](https://crates.io/crates/onrecord).
 
 ## License
 
