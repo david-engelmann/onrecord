@@ -25,7 +25,7 @@ While `flighttape` records what happened inside a single session, `onrecord` pre
 
 ### Prebuilt Release Binary (`install.sh`)
 
-On Linux and macOS, install a prebuilt binary verified against `SHA256SUMS`. The installer resolves the latest release tag, downloads the archive plus `SHA256SUMS`, and verifies the archive's SHA-256 before installing. No release has been published yet; the first follows the launch release sequence, and until then the source build below is the install route:
+On Linux and macOS, install a prebuilt binary verified against `SHA256SUMS`. The installer resolves the latest release tag, downloads the archive plus `SHA256SUMS`, and verifies the archive's SHA-256 before installing. Prebuilt archives for `v0.1.0` are published on GitHub Releases (or install via `cargo install onrecord --locked`):
 
 ```console
 $ ./install.sh
