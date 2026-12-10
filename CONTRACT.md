@@ -19885,3 +19885,82 @@ Status range stands at
 OR-1..OR-279 with OR-272 and
 OR-273 standing outside it as
 repair records.
+
+
+OR-280. Launch perfection slice
+decouples onrecord from the
+upstream flighttape git
+dependency by embedding
+standalone value, json, and
+timeparse modules in src/ with
+identical Canonical Form 1
+semantics and ISO 8601 grammar.
+Cargo.toml carries sha2 = "0.10"
+as its sole runtime dependency,
+and deny.toml denies unknown git
+sources so crates.io publication
+is unblocked directly.
+
+OR-281. Store hardening and
+pure in-memory seam:
+load_record_bytes and
+due_from_claims replace quadratic
+scans with HashMap-backed O(N)
+indexes while preserving defect
+and sort order; acquire_add_lock
+propagates real OS lock errors
+and resolves symlink targets
+consistently; pure string helpers
+(check_str, get_from_str,
+subject_from_str, due_from_str,
+add_to_str, inspect_str) share
+implementation with Store and
+compile cleanly for
+wasm32-unknown-unknown.
+
+OR-282. CLI launch features and
+MCP server: adds -V/--version,
+--fail-on-conflict on subject and
+due (printing JSON and exiting 1
+when conflicts exist),
+completions <bash|zsh|fish|powershell>,
+zero-dependency stdio MCP server
+onrecord mcp (check_record,
+get_claim, query_subject,
+list_due, add_claim with explicit
+MCP annotations), and onrecord
+mcp-config <client> while keeping
+argparse and closed-FD stream
+parity intact.
+
+OR-283. Multi-client AI plugin
+manifests (.claude-plugin/,
+.codex-plugin/, .cursor-plugin/,
+gemini-extension.json,
+gemini-extension.md,
+skills/onrecord/SKILL.md),
+CODE_OF_CONDUCT.md, and Homebrew
+packaging (packaging/homebrew/).
+
+OR-284. Zero-server WebAssembly
+Claim Ledger & Tamper Lab
+(playground/, onrecord-playground)
+compiling onrecord to
+wasm32-unknown-unknown with five
+scenarios, live claim/conflict
+cards, one-click line tamper, and
+fork-refusal testing, deployed
+under /playground/ on GitHub
+Pages.
+
+OR-285. Deterministic editorial
+visual assets
+(scripts/media/render_assets.py)
+producing brand icon, dual-theme
+hero and architectural diagrams,
+1280x640 social-card.png, and
+real-binary-captured demo.gif,
+paired with storefront README,
+12-chapter mdBook handbook, and
+cargo-deny/wasm32/macOS/OIDC CI
+workflows.

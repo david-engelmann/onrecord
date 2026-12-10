@@ -1,0 +1,21 @@
+{
+  "name": "onrecord",
+  "version": "0.1.0",
+  "description": "Append-only JSONL claim ledger for cross-session agent memory with position-bound SHA-256 IDs, linear supersession chains, explicit conflict detection, and full-file self-auditing.",
+  "author": {
+    "name": "david-engelmann",
+    "url": "https://github.com/david-engelmann"
+  },
+  "homepage": "https://david-engelmann.github.io/onrecord/",
+  "repository": "https://github.com/david-engelmann/onrecord",
+  "documentationUrl": "https://david-engelmann.github.io/onrecord/",
+  "license": "MIT",
+  "keywords": ["agents", "memory", "provenance", "audit", "jsonl", "mcp"],
+  "icon": "./docs/media/icon.png",
+  "mcpServers": {
+    "onrecord": {
+      "command": "onrecord",
+      "args": ["mcp"]
+    }
+  }
+}

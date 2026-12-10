@@ -1,4 +1,4 @@
-.TH ONRECORD 1 "2026-11-27" "onrecord 0.1.0" "Retrospective Line"
+.TH ONRECORD 1 "2026-12-09" "onrecord 0.1.0" "Retrospective Line"
 .SH NAME
 onrecord \- append-only self-verifying claim store for agent memory
 .SH SYNOPSIS
@@ -19,6 +19,22 @@ onrecord \- append-only self-verifying claim store for agent memory
 .BR get | subject | due | check
 .I record.jsonl
 .RI [ arg ]
+.RI [ \-\-fail\-on\-conflict ]
+.br
+.B onrecord
+.BR completions
+.IR bash | zsh | fish | powershell
+.br
+.B onrecord
+.B mcp
+.br
+.B onrecord
+.B mcp-config
+.IR claude-code | codex | cursor | gemini
+.br
+.B onrecord
+.RB [ \-h | \-\-help ]
+.RB [ \-V | \-\-version ]
 .SH DESCRIPTION
 .B onrecord
 maintains an append-only JSONL ledger of attributed, timestamped,
@@ -41,21 +57,55 @@ optional
 .BI "get " "record.jsonl claim_id"
 Return one claim and its full supersession chain as JSON.
 .TP
-.BI "subject " "record.jsonl subject_name"
+.BI "subject " "[--fail-on-conflict] record.jsonl subject_name"
 Return the live head claim and chain, or a conflict object.
+With
+.BR \-\-fail\-on\-conflict ,
+exit 1 when multiple live claims conflict on the subject.
 .TP
-.BI "due " "record.jsonl YYYY-MM-DD"
+.BI "due " "[--fail-on-conflict] record.jsonl YYYY-MM-DD"
 List live claims whose due date is on or before the given date.
+With
+.BR \-\-fail\-on\-conflict ,
+exit 1 when due claims conflict on any subject.
 .TP
 .BI "check " "record.jsonl"
 Recompute every claim ID and verify linear chain soundness from line 0.
+.TP
+.BI "completions " "shell"
+Print shell completions for
+.BR bash ,
+.BR zsh ,
+.BR fish ,
+or
+.BR powershell .
+.TP
+.B mcp
+Start a local JSON-RPC 2.0 Model Context Protocol stdio server exposing
+.BR check_record ,
+.BR get_claim ,
+.BR query_subject ,
+.BR list_due ,
+and
+.BR add_claim .
+.TP
+.BI "mcp-config " "client"
+Print MCP configuration snippet for
+.BR claude-code ,
+.BR codex ,
+.BR cursor ,
+or
+.BR gemini .
 .SH EXIT STATUS
 .TP
 .B 0
 Command succeeded and record is sound.
 .TP
 .B 1
-Validation defect, unknown ID/subject, supersession fork, or I/O refusal.
+Validation defect, unknown ID/subject, supersession fork,
+conflict under
+.BR \-\-fail\-on\-conflict ,
+or I/O refusal.
 .TP
 .B 2
 Command-line usage error.
@@ -66,7 +116,9 @@ Standard output or standard error stream flush failure.
 .nf
 onrecord check examples/demo_record.jsonl
 onrecord subject examples/demo_record.jsonl deploy
+onrecord subject --fail-on-conflict examples/demo_record.jsonl deploy
 onrecord due examples/demo_record.jsonl 2026-06-01
+onrecord completions zsh > ~/.zfunc/_onrecord
 .fi
 .SH SEE ALSO
 https://github.com/david-engelmann/onrecord

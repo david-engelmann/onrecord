@@ -60,7 +60,7 @@ An `onrecord` store is a UTF-8 newline-delimited JSON (`.jsonl`) file with one c
 | `id` | yes | `string` | Derived `claim-<16 lowercase hex>` digest |
 | `text` | yes | `string` | Non-empty claim statement |
 | `asserter` | yes | `string` | Non-empty agent, tool, or human identifier |
-| `asserted_at` | yes | `string` | Caller-supplied ISO 8601 timestamp (`flighttape::timeparse`) |
+| `asserted_at` | yes | `string` | Caller-supplied ISO 8601 timestamp (`onrecord::timeparse`) |
 | `evidence` | yes | `array` | Non-empty list of `{"source": "...", "reference": "..."}` objects with non-empty strings |
 | `supersedes` | yes | `string \| null` | Replaced `claim-...` ID in the same record, or `null` |
 | `subject` | optional | `string \| null` | Subject key for live-state lookup and conflict detection |
@@ -91,9 +91,15 @@ Because `position` is inside the hashed envelope, copying a valid line to anothe
 
 ---
 
-## 3. CLI Reference (All Five Subcommands)
+## 3. CLI Reference
 
-The repository includes a ready-to-inspect three-line store at `examples/demo_record.jsonl`.
+The repository includes a ready-to-inspect three-line store at `examples/demo_record.jsonl`. Top-level options `-h`/`--help` and `-V`/`--version` print help or the package version (`onrecord 0.1.0`). Additional subcommands:
+
+- `onrecord completions <bash|zsh|fish|powershell>` prints shell completion scripts.
+- `onrecord mcp` launches the local JSON-RPC 2.0 stdio MCP server.
+- `onrecord mcp-config <claude-code|codex|cursor|gemini>` prints ready-to-paste client MCP configurations.
+
+Pass `--fail-on-conflict` to `subject` or `due` to exit `1` whenever competing live claims disagree while still printing the JSON view to stdout.
 
 ### 3.1 `onrecord add`
 
@@ -388,8 +394,7 @@ Every claim ID binds to its 0-based line `position` in `record.jsonl`. `Store::a
 ### Library Example (with `AddClaim.extra`)
 
 ```rust,ignore
-use flighttape::value::{Text, Value};
-use onrecord::store::{AddClaim, RecPath, Store};
+use onrecord::{AddClaim, RecPath, Store, Text, Value};
 
 fn append_confession() -> Result<String, onrecord::StoreError> {
     let store = Store::new(RecPath::new("memory/record.jsonl"));
@@ -431,6 +436,7 @@ fn append_confession() -> Result<String, onrecord::StoreError> {
 
 ```sh
 # Shell completions (bash, zsh, fish, PowerShell)
-source completions/onrecord.bash
+onrecord completions bash > ~/.local/share/bash-completion/completions/onrecord
+onrecord completions zsh > ~/.zfunc/_onrecord
 ```
 

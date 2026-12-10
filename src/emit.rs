@@ -10,7 +10,7 @@
 //! other lone surrogate fails; a file write encodes
 //! strict UTF-8, so every lone surrogate fails.
 
-use flighttape::value::{Text, Value};
+use crate::value::{Text, Value};
 
 /// A document carrying text the destination cannot
 /// write: the CLI reports the cannot-write error for

@@ -13,11 +13,11 @@ use std::process::Command;
 use std::process::Stdio;
 
 #[cfg(target_os = "linux")]
-use flighttape::value::{Text, Value};
-#[cfg(target_os = "linux")]
 use onrecord::emit::{dumps_line, Mode};
 #[cfg(target_os = "linux")]
 use onrecord::store::BUDGET_READ;
+#[cfg(target_os = "linux")]
+use onrecord::value::{Text, Value};
 
 const BIN: &str = env!("CARGO_BIN_EXE_onrecord");
 #[cfg(target_os = "linux")]

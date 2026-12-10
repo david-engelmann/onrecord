@@ -3,22 +3,28 @@
 _onrecord() {
     local -a subcommands
     subcommands=(
-        'add:onrecord add subcommand'
-        'get:onrecord get subcommand'
-        'subject:onrecord subject subcommand'
-        'due:onrecord due subcommand'
-        'check:onrecord check subcommand'
+        'add:append a claim'
+        'get:retrieve a claim by id'
+        'subject:retrieve a subject'
+        'due:list the live claims due by a date'
+        'check:name every defect'
+        'completions:print shell completion script'
+        'mcp:run local stdio MCP server'
+        'mcp-config:print client MCP config snippet'
     )
     if (( CURRENT == 2 )); then
         _describe -t commands 'onrecord subcommand' subcommands
         return
     fi
     case "${words[2]}" in
-        add) _arguments -s '--text=[value]:value:' '--asserter=[value]:value:' '--at=[value]:value:' '*--evidence=[evidence source:ref]:receipt:' '--supersedes=[value]:value:' '--subject=[value]:value:' '--due=[value]:value:' '-h[show help]' '--help[show help]' '*:file:_files' ;;
+        add) _arguments -s '--text=[claim text]:text:' '--asserter=[asserter id]:asserter:' '--at=[ISO 8601 timestamp]:timestamp:' '*--evidence=[evidence source:ref]:receipt:' '--supersedes=[replaced claim id]:claim_id:' '--subject=[subject key]:subject:' '--due=[due date YYYY-MM-DD]:date:' '-h[show help]' '--help[show help]' '*:file:_files' ;;
         get) _arguments -s '-h[show help]' '--help[show help]' '*:file:_files' ;;
-        subject) _arguments -s '-h[show help]' '--help[show help]' '*:file:_files' ;;
-        due) _arguments -s '-h[show help]' '--help[show help]' '*:file:_files' ;;
+        subject) _arguments -s '--fail-on-conflict[exit 1 on subject conflict]' '-h[show help]' '--help[show help]' '*:file:_files' ;;
+        due) _arguments -s '--fail-on-conflict[exit 1 on due conflict]' '-h[show help]' '--help[show help]' '*:file:_files' ;;
         check) _arguments -s '-h[show help]' '--help[show help]' '*:file:_files' ;;
+        completions) _arguments -s '-h[show help]' '--help[show help]' '1:shell:(bash zsh fish powershell)' ;;
+        mcp) _arguments -s '-h[show help]' '--help[show help]' ;;
+        mcp-config) _arguments -s '-h[show help]' '--help[show help]' '1:client:(claude-code codex cursor gemini)' ;;
         *) _files ;;
     esac
 }

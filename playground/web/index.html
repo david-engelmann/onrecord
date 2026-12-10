@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>onrecord Claim Ledger &amp; Tamper Lab (WASM)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-2: #eef2f7;
+      --border: #d0d7e2;
+      --text: #161d29;
+      --muted: #556275;
+      --accent: #6d28d9;
+      --accent-soft: rgba(109, 40, 217, 0.12);
+      --sound: #0f766e;
+      --sound-bg: rgba(15, 118, 110, 0.13);
+      --conflict: #b45309;
+      --conflict-bg: rgba(180, 83, 9, 0.14);
+      --defect: #b91c1c;
+      --defect-bg: rgba(185, 28, 28, 0.14);
+      --superseded: #475569;
+      --superseded-bg: rgba(71, 85, 105, 0.13);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html[data-theme="auto"] {
+        --bg: #0b0f17;
+        --surface: #111827;
+        --surface-2: #172133;
+        --border: #243247;
+        --text: #e8eef7;
+        --muted: #94a3b8;
+        --accent: #a78bfa;
+        --accent-soft: rgba(167, 139, 250, 0.15);
+        --sound: #34d399;
+        --sound-bg: rgba(52, 211, 153, 0.14);
+        --conflict: #fbbf24;
+        --conflict-bg: rgba(251, 191, 36, 0.14);
+        --defect: #f87171;
+        --defect-bg: rgba(248, 113, 113, 0.15);
+        --superseded: #94a3b8;
+        --superseded-bg: rgba(148, 163, 184, 0.13);
+      }
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0b0f17;
+      --surface: #111827;
+      --surface-2: #172133;
+      --border: #243247;
+      --text: #e8eef7;
+      --muted: #94a3b8;
+      --accent: #a78bfa;
+      --accent-soft: rgba(167, 139, 250, 0.15);
+      --sound: #34d399;
+      --sound-bg: rgba(52, 211, 153, 0.14);
+      --conflict: #fbbf24;
+      --conflict-bg: rgba(251, 191, 36, 0.14);
+      --defect: #f87171;
+      --defect-bg: rgba(248, 113, 113, 0.15);
+      --superseded: #94a3b8;
+      --superseded-bg: rgba(148, 163, 184, 0.13);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      padding: 14px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn, select, input, textarea {
+      font: inherit;
+      font-size: 0.84rem;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    .btn, select {
+      padding: 6px 11px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0b0f17;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-danger {
+      border-color: var(--defect);
+      color: var(--defect);
+      background: var(--defect-bg);
+    }
+
+    .btn-warn {
+      border-color: var(--conflict);
+      color: var(--conflict);
+      background: var(--conflict-bg);
+    }
+
+    main {
+      max-width: 1420px;
+      margin: 0 auto;
+      padding: 18px 20px 44px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 18px;
+    }
+
+    @media (max-width: 1020px) {
+      main { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .panel-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .preset-btn {
+      font-size: 0.78rem;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .preset-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .status-banner {
+      border-radius: 9px;
+      padding: 11px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .status-sound { background: var(--sound-bg); color: var(--sound); border: 1px solid var(--sound); }
+    .status-conflict { background: var(--conflict-bg); color: var(--conflict); border: 1px solid var(--conflict); }
+    .status-defect { background: var(--defect-bg); color: var(--defect); border: 1px solid var(--defect); }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      font-family: var(--mono);
+      letter-spacing: 0.02em;
+    }
+
+    .badge-live { background: var(--sound-bg); color: var(--sound); }
+    .badge-superseded { background: var(--superseded-bg); color: var(--superseded); }
+    .badge-conflict { background: var(--conflict-bg); color: var(--conflict); }
+    .badge-defect { background: var(--defect-bg); color: var(--defect); }
+
+    textarea.jsonl-editor {
+      width: 100%;
+      min-height: 210px;
+      padding: 11px;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      line-height: 1.5;
+      resize: vertical;
+    }
+
+    .claim-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .claim-card {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      border-radius: 9px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .claim-card.is-conflict { border-color: var(--conflict); }
+    .claim-card.is-superseded { opacity: 0.78; }
+
+    .claim-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .claim-id {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .claim-meta {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .claim-text {
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .chip {
+      font-family: var(--mono);
+      font-size: 0.71rem;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .form-grid .full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 6px 9px;
+      font-size: 0.8rem;
+      font-family: var(--mono);
+    }
+
+    .tab-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      font-size: 0.8rem;
+      padding: 5px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    pre.json-out {
+      margin: 0;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      overflow-x: auto;
+      max-height: 360px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .defects-box {
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--defect);
+      background: var(--defect-bg);
+      color: var(--defect);
+      font-family: var(--mono);
+      font-size: 0.78rem;
+    }
+
+    .hint {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="60" height="60" rx="14" fill="#17112b" stroke="#a78bfa" stroke-width="3"/>
+        <circle cx="19" cy="40" r="4.5" fill="#34d399"/>
+        <circle cx="32" cy="28" r="4.5" fill="#a78bfa"/>
+        <circle cx="46" cy="20" r="4.5" fill="#fbbf24"/>
+        <path d="M22.5 36.5L28.5 31.5M35.5 25.5L42.5 22" stroke="#e2e8f0" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="14" y1="50" x2="50" y2="50" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="brand-title">onrecord Claim Ledger &amp; Tamper Lab</div>
+        <div class="brand-sub">Zero-server WebAssembly execution of the production Rust store (Canonical Form 1 SHA-256)</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-warn" id="tamper-btn" title="Modify 1 word in line 1 without updating its position-bound SHA-256">Tamper Line 1</button>
+      <button class="btn btn-danger" id="fork-btn" title="Attempt to supersede an already-superseded claim">Attempt Fork</button>
+      <button class="btn" id="reset-btn">Reset Preset</button>
+      <button class="btn" id="theme-btn">Theme: Auto</button>
+      <a class="btn" href="../">Handbook</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="panel-head">
+        <div class="panel-title">1. Ledger Scenarios &amp; Raw JSONL</div>
+        <span class="hint">100% browser memory, zero network</span>
+      </div>
+
+      <div class="preset-row" id="presets"></div>
+
+      <div id="status-banner" class="status-banner status-sound">
+        <span>Loading WebAssembly core...</span>
+      </div>
+
+      <div id="defects-box" class="defects-box" hidden></div>
+
+      <textarea id="jsonl-editor" class="jsonl-editor" spellcheck="false" aria-label="Raw JSONL claim ledger"></textarea>
+
+      <div class="panel-head">
+        <div class="panel-title">2. Append or Supersede a Claim</div>
+        <span class="hint">Position-bound ID computed on append</span>
+      </div>
+
+      <form id="add-form" class="form-grid">
+        <div class="field full">
+          <label for="add-text">Claim text</label>
+          <input id="add-text" value="Rollback verified across all us-east-1 canary pods" required>
+        </div>
+        <div class="field">
+          <label for="add-asserter">Asserter</label>
+          <input id="add-asserter" value="agent-verifier" required>
+        </div>
+        <div class="field">
+          <label for="add-at">Asserted at (ISO 8601)</label>
+          <input id="add-at" value="2026-01-12T10:15:00Z" required>
+        </div>
+        <div class="field">
+          <label for="add-evidence">Evidence (source:reference)</label>
+          <input id="add-evidence" value="trace:run-204, metric:canary-0" required>
+        </div>
+        <div class="field">
+          <label for="add-supersedes">Supersedes ID (optional)</label>
+          <input id="add-supersedes" placeholder="claim-...">
+        </div>
+        <div class="field">
+          <label for="add-subject">Subject (optional)</label>
+          <input id="add-subject" value="deploy">
+        </div>
+        <div class="field">
+          <label for="add-due">Due date YYYY-MM-DD (optional)</label>
+          <input id="add-due" placeholder="2026-02-01">
+        </div>
+        <div class="full" style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <button type="submit" class="btn btn-primary">Append Claim</button>
+          <span id="add-feedback" class="hint"></span>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div class="panel-title">3. Live Claim Graph &amp; Supersession Chains</div>
+        <span id="graph-summary" class="hint"></span>
+      </div>
+
+      <div id="claim-cards" class="claim-cards"></div>
+
+      <div class="panel-head" style="margin-top:4px;">
+        <div class="panel-title">4. Query Views (`subject`, `due`, `get`, `check`)</div>
+        <div class="tab-row">
+          <button type="button" class="tab-btn active" data-tab="subject">subject</button>
+          <button type="button" class="tab-btn" data-tab="due">due</button>
+          <button type="button" class="tab-btn" data-tab="get">get</button>
+          <button type="button" class="tab-btn" data-tab="check">check</button>
+        </div>
+      </div>
+
+      <div class="form-grid" id="query-controls">
+        <div class="field" id="q-subject-wrap">
+          <label for="q-subject">Subject key</label>
+          <input id="q-subject" value="deploy">
+        </div>
+        <div class="field" id="q-due-wrap" hidden>
+          <label for="q-due">As-of date (YYYY-MM-DD)</label>
+          <input id="q-due" value="2026-02-01">
+        </div>
+        <div class="field" id="q-id-wrap" hidden>
+          <label for="q-id">Claim ID</label>
+          <input id="q-id" value="claim-f649cbd377931778">
+        </div>
+      </div>
+
+      <pre id="query-output" class="json-out">Initializing WASM...</pre>
+    </section>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

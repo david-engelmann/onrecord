@@ -4,7 +4,7 @@
 //! table the OS error phrases read, and the Unicode
 //! decimal digit table the argument matcher uses.
 
-use flighttape::value::Text;
+use crate::value::Text;
 
 /// Decode OS bytes the way CPython decodes file system
 /// and argument strings: valid UTF-8 decodes normally,

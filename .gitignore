@@ -14,3 +14,5 @@ target/
 *.log
 /book/book/
 /book/src/media/
+/playground/target/
+/playground/web/pkg/
