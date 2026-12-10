@@ -1235,6 +1235,8 @@ fn os_error_text(err: &std::io::Error) -> String {
     }
 }
 
+/// Run the command line on the process arguments and return the exit status, 0 on success, 1 on a refusal or a defect, and 2 on a usage error.
+/// The status is 120 when output fails at shutdown, that is when flushing stdout or stderr fails or stderr was lost during the run.
 pub fn run_cli() -> i32 {
     let mut streams = Streams::new();
     let tokens: Vec<Token> = std::env::args_os()

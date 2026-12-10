@@ -1,0 +1,97 @@
+$ onrecord add record.jsonl --text "Renew the TLS certificate" --asserter agent-ops --at 2026-01-01T09:00:00Z --evidence ticket:OPS-12 --subject tls --due 2026-02-01
+claim-8681f40b43607954
+$ onrecord add record.jsonl --text "Rotate the API key" --asserter agent-ops --at 2026-01-01T09:05:00Z --evidence ticket:OPS-13 --subject keys --due 2026-03-01
+claim-8946eb1d7069ba8f
+$ onrecord due record.jsonl 2026-02-15
+{
+  "as_of": "2026-02-15",
+  "due": [
+    {
+      "claim": {
+        "id": "claim-8681f40b43607954",
+        "text": "Renew the TLS certificate",
+        "asserter": "agent-ops",
+        "asserted_at": "2026-01-01T09:00:00Z",
+        "evidence": [
+          {
+            "source": "ticket",
+            "reference": "OPS-12"
+          }
+        ],
+        "supersedes": null,
+        "subject": "tls",
+        "due": "2026-02-01"
+      },
+      "chain": [
+        {
+          "id": "claim-8681f40b43607954",
+          "text": "Renew the TLS certificate",
+          "asserter": "agent-ops",
+          "asserted_at": "2026-01-01T09:00:00Z",
+          "evidence": [
+            {
+              "source": "ticket",
+              "reference": "OPS-12"
+            }
+          ],
+          "supersedes": null,
+          "subject": "tls",
+          "due": "2026-02-01"
+        }
+      ]
+    }
+  ]
+}
+exit 0
+$ onrecord add record.jsonl --text "TLS certificate renewed" --asserter agent-ops --at 2026-01-20T09:00:00Z --evidence ticket:OPS-12 --supersedes claim-8681f40b43607954 --subject tls
+claim-87f516498535e654
+$ onrecord due record.jsonl 2026-02-15
+{
+  "as_of": "2026-02-15",
+  "due": []
+}
+exit 0
+$ onrecord due record.jsonl 2026-03-01
+{
+  "as_of": "2026-03-01",
+  "due": [
+    {
+      "claim": {
+        "id": "claim-8946eb1d7069ba8f",
+        "text": "Rotate the API key",
+        "asserter": "agent-ops",
+        "asserted_at": "2026-01-01T09:05:00Z",
+        "evidence": [
+          {
+            "source": "ticket",
+            "reference": "OPS-13"
+          }
+        ],
+        "supersedes": null,
+        "subject": "keys",
+        "due": "2026-03-01"
+      },
+      "chain": [
+        {
+          "id": "claim-8946eb1d7069ba8f",
+          "text": "Rotate the API key",
+          "asserter": "agent-ops",
+          "asserted_at": "2026-01-01T09:05:00Z",
+          "evidence": [
+            {
+              "source": "ticket",
+              "reference": "OPS-13"
+            }
+          ],
+          "supersedes": null,
+          "subject": "keys",
+          "due": "2026-03-01"
+        }
+      ]
+    }
+  ]
+}
+exit 0
+$ onrecord check record.jsonl
+the record is sound
+exit 0

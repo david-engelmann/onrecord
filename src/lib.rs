@@ -14,8 +14,11 @@
 //! assert!(defects.is_empty());
 //! ```
 
+/// The command line front end, `add`, `get`, `subject`, `due` and `check`, over a [`Store`].
 pub mod cli;
+/// Canonical Form 1 digests, the rendering a claim id is derived from.
 pub mod digest;
+/// JSON rendering of the record lines and of the `get`, `subject` and `due` views.
 pub mod emit;
 #[doc(hidden)]
 pub mod helptext;
@@ -23,7 +26,9 @@ pub mod helptext;
 pub mod pyrepr;
 #[doc(hidden)]
 pub mod repr_table;
+/// The append only claim store, its record loader and its self audit.
 pub mod store;
+/// Shared text, path and message helpers used by the store and the command line.
 pub mod util;
 
 pub use flighttape;

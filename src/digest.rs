@@ -35,6 +35,9 @@ use crate::emit::{escape_string, py_float, Mode};
 /// render may reach.
 pub type Budget = (usize, usize);
 
+/// A value the Canonical Form 1 renderer cannot render.
+///
+/// The cause is either a value nested deeper than the render budget allows, or a value the form cannot express at any depth. That second group covers a float that is not finite, an integer whose digit string is longer than 4300 digits, and a string or object key that holds a lone surrogate.
 #[derive(Debug)]
 pub struct DigestError;
 

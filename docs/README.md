@@ -13,6 +13,7 @@ Welcome to the documentation suite for `onrecord`, the append-only JSONL claim s
 
 | Document | Audience | Contents |
 | :--- | :--- | :--- |
+| [Why onrecord](WHY-ONRECORD.md) | Interviewers, evaluators & new readers | The problem, why it matters now, the mechanism, and measured results with the commands that reproduce them |
 | [Operator & Integrator Guide](GUIDE.md) | Agent & platform engineers | Installation, all 5 CLI commands (`add`, `get`, `subject`, `due`, `check`), Rust library embedding |
 | [Technical Architecture](ARCHITECTURE.md) | Systems engineers & contributors | Position-bound Canonical Form 1 claim IDs, linear supersession vs subject conflict, closed-FD pre-init |
 | [Wire Formats & Schemas](FORMATS.md) | Integrators & schema authors | Stored JSONL claim record (`schema/claim.schema.json`), `get`/`subject`/`due` view schemas |
