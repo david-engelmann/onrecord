@@ -47,14 +47,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "flighttape"
-version = "1.0.0"
-source = "git+https://github.com/david-engelmann/flighttape?rev=74a83298aeb31c82e62b9fb0c613f5bc8600799e#74a83298aeb31c82e62b9fb0c613f5bc8600799e"
-dependencies = [
- "sha2",
-]
-
-[[package]]
 name = "generic-array"
 version = "0.14.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -74,7 +66,6 @@ checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 name = "onrecord"
 version = "0.1.0"
 dependencies = [
- "flighttape",
  "sha2",
 ]
 

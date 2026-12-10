@@ -7,10 +7,10 @@
 use std::path::{Path, PathBuf};
 use std::process::Command;
 
-use flighttape::value::{Text, Value};
 use onrecord::digest::{canonical_bytes, digest_of};
 use onrecord::emit::{dumps_line, Mode};
 use onrecord::store::{AddClaim, RecPath, Store, StoreError, BUDGET_ADD_DERIVE, BUDGET_READ};
+use onrecord::value::{Text, Value};
 use onrecord::{claim_defects, derive_id, load_record};
 
 const GOLDEN: &str = "cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3";
@@ -112,7 +112,7 @@ fn the_digest_is_pinned_to_the_family_golden() {
         Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures/tape_synthetic.json"),
     )
     .expect("fixture");
-    let tape = flighttape::json::parse(&tape_text).expect("tape parses");
+    let tape = onrecord::json::parse(&tape_text).expect("tape parses");
     assert_eq!(digest_of(&tape, BUDGET_READ).expect("digest"), GOLDEN);
 }
 
@@ -357,7 +357,7 @@ fn the_cli_round_trip() {
     let cid = out.trim().to_string();
     let (code, out, _) = run_cli(&["get", path, &cid]);
     assert_eq!(code, 0);
-    let document = flighttape::json::parse(&out).expect("document parses");
+    let document = onrecord::json::parse(&out).expect("document parses");
     assert_eq!(as_str(field(field(&document, "claim"), "id")), cid);
     assert_eq!(run_cli(&["subject", path, "deploy"]).0, 0);
     assert_eq!(run_cli(&["check", path]).0, 0);
@@ -755,7 +755,7 @@ fn the_due_command_prints_the_document() {
     let record = record.to_str().expect("utf8");
     let (code, out, _) = run_cli(&["due", record, "2026-02-15"]);
     assert_eq!(code, 0);
-    let document = flighttape::json::parse(&out).expect("document");
+    let document = onrecord::json::parse(&out).expect("document");
     assert_eq!(as_str(field(&document, "as_of")), "2026-02-15");
     let due = match field(&document, "due") {
         Value::Array(items) => items,

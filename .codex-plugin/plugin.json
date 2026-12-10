@@ -1,0 +1,39 @@
+{
+  "name": "onrecord",
+  "version": "0.1.0",
+  "description": "Append-only JSONL claim ledger for cross-session agent memory with position-bound SHA-256 IDs, linear supersession chains, explicit conflict detection, and full-file self-auditing.",
+  "author": {
+    "name": "david-engelmann",
+    "url": "https://github.com/david-engelmann"
+  },
+  "homepage": "https://david-engelmann.github.io/onrecord/",
+  "repository": "https://github.com/david-engelmann/onrecord",
+  "license": "MIT",
+  "keywords": ["agents", "memory", "provenance", "audit", "jsonl", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": {
+    "onrecord": {
+      "command": "onrecord",
+      "args": ["mcp"]
+    }
+  },
+  "interface": {
+    "displayName": "onrecord",
+    "shortDescription": "Append-only claim ledger with receipts, linear supersession, and conflict views",
+    "longDescription": "Append-only JSONL claim ledger for cross-session agent memory with position-bound Canonical Form 1 SHA-256 IDs, linear supersession chains, explicit conflict detection, due tracking, and full-file self-auditing.",
+    "developerName": "david-engelmann",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://david-engelmann.github.io/onrecord/",
+    "privacyPolicyURL": "https://david-engelmann.github.io/onrecord/security.html#privacy-notice",
+    "termsOfServiceURL": "https://david-engelmann.github.io/onrecord/security.html#terms-of-use",
+    "defaultPrompt": [
+      "Audit examples/demo_record.jsonl with check_record for tamper or fork defects",
+      "Query subject deploy in examples/demo_record.jsonl to inspect competing live claims",
+      "Record a new evidence-backed claim or supersede an existing live head"
+    ],
+    "composerIcon": "./docs/media/icon.png",
+    "logo": "./docs/media/icon.png",
+    "screenshots": ["./docs/assets/social-card.png"]
+  }
+}

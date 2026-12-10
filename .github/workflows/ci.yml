@@ -27,6 +27,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: rustfmt, clippy
+          targets: wasm32-unknown-unknown
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -36,25 +37,50 @@ jobs:
       - name: Codepoint scan (Windows)
         if: runner.os == 'Windows'
         run: python scripts/codepoint_scan.py
+      - name: Verify visual assets (Ubuntu)
+        if: runner.os == 'Ubuntu' || runner.os == 'Linux'
+        run: python3 scripts/media/render_assets.py --check
       - name: Format
         run: cargo fmt --check
       - name: Clippy
         run: cargo clippy --all-targets -- -D warnings
+      - name: Check wasm32 library target
+        run: cargo check --target wasm32-unknown-unknown --lib --locked
+      - name: Rustdoc check (Unix)
+        if: runner.os != 'Windows'
+        env:
+          RUSTDOCFLAGS: "-D warnings"
+        run: cargo doc --no-deps --locked
       - name: Tests
-        run: cargo test
+        run: cargo test --locked
+      - name: Playground crate tests
+        run: cargo test --manifest-path playground/Cargo.toml --locked
+
+  deny:
+    name: cargo-deny
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: EmbarkStudios/cargo-deny-action@v2
+        with:
+          command: check
 
   gate-required:
     name: gate
     permissions:
       contents: read
-    needs: gate
+    needs: [gate, deny]
     if: always()
     runs-on: ubuntu-latest
     steps:
-      - name: Require the matrix gate on all three operating systems
+      - name: Require matrix gate and cargo-deny
         run: |
-          if [ "${{ needs.gate.result }}" != "success" ]; then
-            echo "matrix gate result: ${{ needs.gate.result }}"
+          if [ "${{ needs.gate.result }}" != "success" ] || [ "${{ needs.deny.result }}" != "success" ]; then
+            echo "gate=${{ needs.gate.result }} deny=${{ needs.deny.result }}"
             exit 1
           fi
-          echo "matrix gate passed on all three operating systems"
+          echo "matrix gate and cargo-deny passed"

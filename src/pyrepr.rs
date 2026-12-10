@@ -14,7 +14,7 @@
 //! keeps its table, with emit's exact float
 //! rendering.
 
-use flighttape::value::{Text, Value};
+use crate::value::{Text, Value};
 
 use crate::emit::py_float;
 use crate::repr_table::NON_PRINTABLE;

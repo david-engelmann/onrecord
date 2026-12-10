@@ -11,7 +11,7 @@ documentation = "https://docs.rs/onrecord"
 keywords = ["agents", "memory", "provenance", "audit", "jsonl"]
 categories = ["command-line-utilities", "database-implementations"]
 rust-version = "1.78"
-exclude = ["CONTRACT.md", "scripts/**", ".github/**", "tests/**", "book/**", "docs/media/*.gif", "docs/media/*.png"]
+exclude = ["CONTRACT.md", "scripts/**", ".github/**", "tests/**", "book/**", "playground/**", "docs/media/*.gif", "docs/media/*.png", "docs/assets/*.png"]
 
 [lib]
 name = "onrecord"
@@ -22,7 +22,6 @@ name = "onrecord"
 path = "src/main.rs"
 
 [dependencies]
-flighttape = { git = "https://github.com/david-engelmann/flighttape", rev = "74a83298aeb31c82e62b9fb0c613f5bc8600799e" }
 sha2 = "0.10"
 
 [package.metadata.binstall]

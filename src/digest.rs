@@ -26,7 +26,7 @@
 //! probed for its own stack (the store module owns
 //! the three shipped sites).
 
-use flighttape::value::{Text, Value};
+use crate::value::{Text, Value};
 use sha2::{Digest, Sha256};
 
 use crate::emit::{escape_string, py_float, Mode};
@@ -41,7 +41,7 @@ pub type Budget = (usize, usize);
 #[derive(Debug)]
 pub struct DigestError;
 
-fn render_number(value: f64) -> String {
+pub(crate) fn render_number(value: f64) -> String {
     // The Python digest's renderer: repr gives the
     // shortest digits that round trip; from them,
     // point is the count of digits before the decimal

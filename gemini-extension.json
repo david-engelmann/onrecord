@@ -1,0 +1,12 @@
+{
+  "name": "onrecord",
+  "description": "Append-only JSONL claim ledger for cross-session agent memory with position-bound SHA-256 IDs, linear supersession, and conflict views.",
+  "version": "0.1.0",
+  "mcpServers": {
+    "onrecord": {
+      "command": "onrecord",
+      "args": ["mcp"]
+    }
+  },
+  "contextFileName": "gemini-extension.md"
+}

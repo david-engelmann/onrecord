@@ -19390,3 +19390,577 @@ rewritten; this record is the
 correction, and the Status
 range stands at OR-1..OR-271
 with this record outside it.
+
+OR-274. PR 75 read back whole
+at this hand. PR 75 stands
+closed and merged: opened from
+refine/or-round44 on base
+67976db27b1af9a4ab853f8c2efbdb
+10a24b3e0d, eight commits on
+the branch (40910f5f, tree
+a71e53a7, contract 541,532
+bytes; 60e5a4f3, tree
+c38e11e0, contract 544,514;
+a9842a6b, tree 4b4aea56,
+contract 546,985; 645c6f1c,
+tree 5f8ddb8a, contract
+548,513; 91ef9cfe, tree
+6274acad, contract 551,578,
+the closure head; 34787d85,
+tree 1ec2c5f7, contract
+552,395, the repair head;
+71ba0a53, tree 9cfc26aa,
+contract 553,463; f415db0c,
+tree 20e5668c, contract
+553,463, the final repair
+head), merged by the Trunk
+merge queue on
+2026-12-02T14:36:57Z as
+2b75c198322a849dd080f4413cba76
+04503b253e, a single-parent
+squash commit on 67976db2
+whose tree
+20e5668c428acb11f9f92ec67761f7
+a82f7af0b0 is identical to the
+final repair head's tree. The
+contract blob at the merge is
+d5681729 at 553,463 bytes and
+its Status range stands at
+OR-1..OR-271 with OR-272 and
+OR-273 outside it as repair
+records. The shell 7345178696
+stands at 11,686 chars in its
+true final form, created
+2026-12-02T12:19:53Z and last
+edited 2026-12-02T14:20:33Z,
+before the merge and unmoved
+since; read whole to its end
+at this hand, its final form's
+walkthrough names the OR-273
+repair, its recent-review
+segment states that no
+actionable comments were
+generated in the recent
+review, its merge risk stands
+minimal up to the repair head
+f415db0c, and its four
+pre-merge checks stand passed
+with the title check among
+them. PR 75's formal review
+6150617418 stands COMMENTED at
+4,570 chars, read back to its
+end at this hand: one
+actionable comment, a Minor,
+with its run identity stated
+and the included-review
+allowance's exhaustion noted.
+Its review comment 4769421701
+stands at 1,876 chars, read
+back to its end: the Minor,
+that OR-271's claim of no
+figure counted from the killed
+launches stood unqualified
+against OR-267's exception for
+launch 2's phase-1 twin
+equality, stands valid, was
+fixed by OR-272 in the round,
+and carries its addressed
+marker naming commit 34787d8.
+PR 75's body stands at 14,213
+chars in merged form (the
+lane's Step 0 account had
+stated 14,070 after its patch;
+the bot re-rendered its
+appendix on the repair pushes,
+the appendix preserved byte
+for byte in its re-rendered
+form): the body's own appendix
+account states the pair under
+the marker-start convention at
+offset 11,787 spanning 501,
+summing to the pre-Step-0
+length 12,288, with authored
+text standing after the
+appendix; measured
+mechanically at this hand, the
+opening marker stands at
+11,787 and the appendix's end
+marker now ends at 12,431, a
+span of 644, in the live body.
+The census after the merge
+stands at 4 issue comments, 1
+review, 1 review comment: the
+Trunk note 7345174083 at 113
+chars, the shell 7345178696 at
+11,686, the owner's gate
+record 7348449290 at 2,881,
+and the enqueue 7348453117 at
+12. The queue PR 76 stands
+closed unmerged. Round 44's
+gate stands graded from its
+review files: the spec axis
+PASS at 15,679 bytes with no
+findings; the standards axis
+APPROVE at 10,502 bytes on one
+placement Minor, S-1, the
+RemoteDisconnected and
+textwrap catches standing in
+ledger and body but in no
+contract item, owing no
+repair; the red team REPAIR at
+15,488 bytes on F-1, the
+settlement commit's
+rounds-line scan record
+heading itself OR-269 in
+error, discharged in the round
+by the repair record OR-273
+with the spec delta PASS at
+4,479 bytes and the standards
+delta APPROVE at 6,387 bytes,
+both clean; the gate stands
+CLEAN as discharged. The Round
+44 red team's own detached
+realistic attempt stands
+without an outcome at this
+hand: no realistic directory,
+checkpoint, or harness log
+stands in its scratch, its
+realistic launch output file
+stands at 0 bytes, and no
+process of it survives;
+nothing is counted from it.
+The merge commit's hosted CI
+stands at 11 runs at this read
+(9 success, 1 skipped, 1
+failure, the failure the docs
+job, build mdBook and rustdoc,
+alone), with runs appending to
+a merge commit's list after
+any count of it; no cause is
+asserted. PR 75's repair head
+stands green whole at 18 runs
+(17 success, 1 skipped).
+Grokbot PR 64 stands open and
+unmoved at head
+7b51209b060b1dadb01647243feac2
+cac78a4028 on base
+e7c85a5ce34d5308b78c25c33a77c1
+a8399f8b05, three files at
++132/-0; it stands on Main's
+route and this lane acts on
+none of it. The canonical line
+stands byte-identical at 194
+chars at all three of its
+homes, the repository
+description, line 3 of the
+README, and the description
+field of Cargo.toml, read live
+at this hand. Round 45 opens
+at OR-274, and the realistic's
+completion stands charged
+first among its family, its
+Round 44 non-completion
+standing at OR-271's account.
+
+OR-275. The realistic, charged
+first among the family, stands
+NOT COMPLETED. It ran detached
+and checkpointed under a
+supervisor written fresh by
+this lane, the harness of
+record the md5-verified copy
+from the Round 43 banking,
+realistic24.py at md5
+f7a0c00151cfe413cc577568e1aac4
+8f, under CPython 3.12.14,
+against the banked stable
+binary and the verified oracle
+assembly, its temp root inside
+each launch's directory so a
+kill is measurable from the
+surviving twins. Three
+launches in substance, each
+disclosed. Launch 1: the
+supervisor's first seating
+waited out the box's
+fake-device wave from 16:32Z
+and was killed by the runtime
+restart at about 17:51Z inside
+its wait, never a launch in
+substance; relaunched in the
+restart's genuine tree, it
+spawned the harness at
+17:52:45Z and the harness died
+at rc 1 on its first binary
+invocation, on a defect in
+this lane's own banking (the
+build runner's copy of the
+stable binary had dropped its
+execute bit; the bit stands
+corrected to 755 and the
+binary's md5 stands unchanged
+at
+743fb38ad8a4f14aa320b3952db1b3
+78): the twins stood at 0
+lines and 0 bytes and 0 steps
+were executed. Launch 2,
+spawned at 17:54:27Z after the
+correction, composed under its
+checkpoints for two hours and
+was killed by the runtime
+restart at about 20:01Z, in
+phase 1: its kill state,
+measured from the surviving
+twins, stands at 2,265 lines,
+568,086 bytes, md5
+4bc07753f0e71f8173983e05259a36
+4d on the rust side and 2,264
+lines, 567,829 bytes, md5
+1b7e436e0c61a27d3f317567cef9a6
+29 on the py side, its last
+checkpoint before the kill
+standing equal at 2,247 lines,
+563,490 bytes, md5
+91d0e6bee7c9b6ee83c6e721b9bf86
+9b; phases 2 to 4 never began.
+Launch 3: its supervisor
+spawned at 20:03:08Z in the
+second restart's tree, its
+slot wait ended acquired at
+20:17:54Z, and the harness
+launched then; it composed
+under its checkpoints and was
+killed by the runtime restart
+at about 21:30Z, in phase 1:
+its twins, measured from the
+surviving files, stand equal
+at 1,900 lines, 476,536 bytes,
+md5
+c9d8e96cf565f35af8de66c8a1fdf8
+20; phases 2 to 4 never began.
+No launch reached the
+harness's completed final
+accounting, so no cells are
+claimed from the realistic in
+this round; the furthest reach
+stands at launch 2's 2,265
+adds of phase 1's 2,600. The
+bound of three launches in
+substance stands spent. The
+realistic's completion stands
+charged to Round 46 first
+among its family.
+
+OR-276. The base gate ran
+whole on the base assembly
+staged fresh through the API
+at this hand: 75 blobs, each
+verified by its recomputed git
+blob SHA-1 with its mode
+preserved from the tree
+entries (install.sh at
+100755), and the assembled
+tree's computed hash equal to
+the API tree
+20e5668c428acb11f9f92ec67761f7
+a82f7af0b0. The disclosed
+course: one Codespaces create
+attempt for this repo was
+refused with HTTP 402, the
+account out of monthly free
+usage or over its Codespaces
+budget, and the local course
+under the shared build slot
+stands as the round's course;
+the build runner's bounded
+slot wait of 900 seconds
+expired unacquired against the
+queue ahead of it (the slot
+held in successive lanes'
+work) and the builds proceeded
+outside the hold under the
+disclosed exception, logged
+with the queue state at that
+moment. The provenance pair
+stands equal at
+743fb38ad8a4f14aa320b3952db1b3
+78 at this lane's target path,
+the binary at 10,881,664
+bytes, the value build-path
+scoped and the contracted
+property the pair's equality;
+the stable binary stands
+banked at the same md5. Clippy
+with warnings denied stands at
+exit 0 and cargo fmt --check
+at exit 0. The test leg waited
+on the box's device state
+under the contracted
+discipline: /dev/full stood as
+a regular file at every probe
+from this lane's first, at
+about 16:01Z, until the
+runtime restart at about
+17:51Z, and no
+device-dependent figure was
+counted from a fake tree; in
+the restart's tree the device
+probed genuine (character
+device 1,7, writes failing
+with ENOSPC) in the gate's own
+process tree before the leg
+ran, and cargo test stands at
+exit 0 with 70 passed as 51
+store and 19 streams.
+
+OR-277. The verification
+family ran whole on the
+verified assemblies. The
+battery of record,
+battery24.py at md5
+e8d3e838593ac55bd7a19bf56bee6b
+9d, ran in the Round 44 run
+form (its temp root at a
+scratch directory, its output
+captured, the device probed
+genuine in the runner's own
+tree): 55 cells at 0 splits
+under CPython 3.12.14, and 55
+cells at exactly the standing
+nine stream-finalization
+splits under CPython 3.14.10
+(check1-8191-full1,
+check1-8191-pipe1,
+check1-8192-full1,
+check1-8192-pipe1,
+check1-8193-full1,
+check1-8193-pipe1,
+reroute-8192-closed2-full1,
+reroute-8193-closed2-full1,
+capacity-closed2-full1). The
+battery stands sensitive to
+its run form, disclosed here:
+this lane's earlier launches
+in another form (its temp root
+under /tmp, its output to a
+log file) split the same 11
+cells under both interpreters
+twice running, the Rust side
+at exit 120 against the
+oracle's 1 on the full-device
+cells, and no figure is
+counted from those runs; the
+first arms in any form died at
+their first cells on the
+dropped execute bit of
+OR-275's account, before any
+cell counted. The pin suite
+ran on the verified pin
+assembly (the pinned
+flighttape commit
+74a83298aeb31c82e62b9fb0c613f5
+bc8600799e, 50 blobs, computed
+tree hash equal to
+afd4d7d13520411e003762548fc790
+82a1b9cf6e): 241 passed, 0
+failed, over exactly 19 result
+lines, the first line at 3, at
+exit 0. The golden stands by
+the digest alone (OR-151): the
+pin tree's fixture
+tests/fixtures/claude_session_
+synthetic.jsonl at 1,661 bytes
+converted at exit 0 to a tape
+of 1,663 bytes, the digest
+command printed
+cc9c4e01fca418dcc33114caf75fae
+1f6bf0d401f297b5d61f6776903fa9
+55a3, and verify against it
+exited 0 with the digest
+matching; no file of 1,663
+bytes stands in the pin tree,
+whose only 1,661-byte blob is
+the fixture itself. Items 6
+and 7 ran whole: the installed
+binary at 662,632 bytes; the
+README example's add printed
+claim-2946b699934e0f6b, its
+get view at 719 bytes
+byte-identical to the README's
+printed view, and check
+printed the record is sound.
+The budget constants stand at
+src/store.rs lines 30 and 31
+as BUDGET_READ (990, 988) and
+BUDGET_READ_NARROW (989, 987),
+read from the verified base
+assembly. The rounds-line scan
+ran in the standing form over
+the base assembly: 73 text
+blobs read, 2 binary media
+excepted
+(docs/media/money-shot.gif,
+docs/media/social-card.png),
+and no rounds line stands
+anywhere in the repo's public
+text outside CONTRACT.md. The
+family's total stands at 366
+in terms (70 cargo + 55
+battery + 241 pin + 0
+realistic, the realistic's
+launches accounted at OR-275
+with no completed cells).
+
+OR-278. Round 45's chain
+stands at four commits on
+refine/or-round45 over base
+2b75c198322a849dd080f4413cba76
+04503b253e:
+70842873b413968cf0bee4c8d53d60
+22134e4ea2, tree 8a568515,
+contract 558,151 bytes
+(OR-274, the settlement);
+1eab7a155de790f0252cc95ba9354e
+637b0e950b, tree 3f41ac66,
+contract 560,557 (OR-275, the
+realistic);
+05dc46e685a50064ab61e0cf00e1ac
+f91abebece, tree 6f422ec3,
+contract 562,218 (OR-276, the
+base gate);
+2a7cb90f7583df1b52b5c9bccf6c79
+b68ca9f305, tree 894d12f4,
+contract 564,823 (OR-277, the
+verification family). Each
+commit carries CONTRACT.md
+alone as an exact byte-prefix
+append with the Signed-off-by
+trailer exactly once, its tree
+asserted before the ref moved
+and read back after. The
+closure gate runs next on the
+closure tree itself, the base
+tree carrying this round's
+five records, on both
+assemblies in the standing
+form, the staged tree and the
+API extraction, and its
+outcome stands in the closure
+record that follows as the
+Status range's last item.
+
+OR-279. Round 45 closes. The
+closure gate ran whole on the
+closure tree itself on both
+assemblies, the staged tree
+and the API extraction,
+CLOSURE_GATE_OK standing on
+each: the closing pairs stand
+equal within each target at
+7c7e90d348cf4e14bb13c79fda2128
+3c on the staged tree and
+49cb3df49b210e163f68a33c2b0cd0
+86 on the API extraction, the
+pair values build-path scoped;
+cargo 70 as 51 store and 19
+streams at exit 0 on each
+assembly; clippy with warnings
+denied and cargo fmt --check
+at exit 0 on each; the battery
+at 55 cells and 0 splits under
+CPython 3.12.14 on each;
+/dev/full probed genuine
+(character device 1,7, writes
+failing with ENOSPC) in each
+gate's own tree before any
+device-dependent figure was
+counted; the codepoint scan of
+the closure contract at 0 em
+dashes and 0 en dashes with
+its planted control counted
+first at 1 and 1. PR 77
+carries the round to the owner
+for the three reviews. The
+Status range stands at
+OR-1..OR-279 with OR-272 and
+OR-273 standing outside it as
+repair records.
+
+
+OR-280. Launch perfection slice
+decouples onrecord from the
+upstream flighttape git
+dependency by embedding
+standalone value, json, and
+timeparse modules in src/ with
+identical Canonical Form 1
+semantics and ISO 8601 grammar.
+Cargo.toml carries sha2 = "0.10"
+as its sole runtime dependency,
+and deny.toml denies unknown git
+sources so crates.io publication
+is unblocked directly.
+
+OR-281. Store hardening and
+pure in-memory seam:
+load_record_bytes and
+due_from_claims replace quadratic
+scans with HashMap-backed O(N)
+indexes while preserving defect
+and sort order; acquire_add_lock
+propagates real OS lock errors
+and resolves symlink targets
+consistently; pure string helpers
+(check_str, get_from_str,
+subject_from_str, due_from_str,
+add_to_str, inspect_str) share
+implementation with Store and
+compile cleanly for
+wasm32-unknown-unknown.
+
+OR-282. CLI launch features and
+MCP server: adds -V/--version,
+--fail-on-conflict on subject and
+due (printing JSON and exiting 1
+when conflicts exist),
+completions <bash|zsh|fish|powershell>,
+zero-dependency stdio MCP server
+onrecord mcp (check_record,
+get_claim, query_subject,
+list_due, add_claim with explicit
+MCP annotations), and onrecord
+mcp-config <client> while keeping
+argparse and closed-FD stream
+parity intact.
+
+OR-283. Multi-client AI plugin
+manifests (.claude-plugin/,
+.codex-plugin/, .cursor-plugin/,
+gemini-extension.json,
+gemini-extension.md,
+skills/onrecord/SKILL.md),
+CODE_OF_CONDUCT.md, and Homebrew
+packaging (packaging/homebrew/).
+
+OR-284. Zero-server WebAssembly
+Claim Ledger & Tamper Lab
+(playground/, onrecord-playground)
+compiling onrecord to
+wasm32-unknown-unknown with five
+scenarios, live claim/conflict
+cards, one-click line tamper, and
+fork-refusal testing, deployed
+under /playground/ on GitHub
+Pages.
+
+OR-285. Deterministic editorial
+visual assets
+(scripts/media/render_assets.py)
+producing brand icon, dual-theme
+hero and architectural diagrams,
+1280x640 social-card.png, and
+real-binary-captured demo.gif,
+paired with storefront README,
+12-chapter mdBook handbook, and
+cargo-deny/wasm32/macOS/OIDC CI
+workflows.

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="onrecord five-stage ledger architecture">
+  <defs>
+    <linearGradient id="or-hw-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <pattern id="or-hw-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect x="4" y="4" width="1192" height="332" rx="18" fill="url(#or-hw-bg-dark)" stroke="#243247" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1192" height="332" rx="18" fill="url(#or-hw-grid-dark)"/>
+  <text x="34" y="44" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#f8fafc">How Onrecord Stores and Audits Claims</text>
+  <text x="34" y="68" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14" fill="#94a3b8">Every claim binds content and 0-based JSONL position under Canonical Form 1 with O(N) chain resolution.</text>
+  <rect x="32" y="94" width="210" height="214" rx="14" fill="#151f32" stroke="#60a5fa" stroke-width="1.4"/>
+  <rect x="46" y="112" width="182" height="30" rx="8" fill="#0d2538"/>
+  <text x="137" y="131" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" fill="#7dd3fc">1. CLAIM &amp; EVIDENCE</text>
+  <text x="137" y="178" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="600" fill="#e2e8f0">Asserter + ISO + receipts</text>
+  <rect x="50" y="246" width="174" height="34" rx="17" fill="#131c2e" stroke="#334155" stroke-width="1"/>
+  <text x="137" y="267" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#cbd5e1">Never invents wall time</text>
+  <line x1="244" y1="201" x2="260" y2="201" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <rect x="262" y="94" width="210" height="214" rx="14" fill="#151f32" stroke="#a78bfa" stroke-width="1.4"/>
+  <rect x="276" y="112" width="182" height="30" rx="8" fill="#1e1538"/>
+  <text x="367" y="131" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" fill="#ddd6fe">2. ADVISORY LOCK</text>
+  <text x="367" y="178" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="600" fill="#e2e8f0">OS flock / LockFileEx</text>
+  <rect x="280" y="246" width="174" height="34" rx="17" fill="#131c2e" stroke="#334155" stroke-width="1"/>
+  <text x="367" y="267" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#cbd5e1">Serializes position index</text>
+  <line x1="474" y1="201" x2="490" y2="201" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <rect x="492" y="94" width="210" height="214" rx="14" fill="#151f32" stroke="#86efac" stroke-width="1.4"/>
+  <rect x="506" y="112" width="182" height="30" rx="8" fill="#0c291a"/>
+  <text x="597" y="131" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" fill="#86efac">3. POSITION HASH</text>
+  <text x="597" y="178" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="600" fill="#e2e8f0">Canonical Form 1 SHA-256</text>
+  <rect x="510" y="246" width="174" height="34" rx="17" fill="#131c2e" stroke="#334155" stroke-width="1"/>
+  <text x="597" y="267" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#cbd5e1">claim-&lt;16hex&gt; over pos</text>
+  <line x1="704" y1="201" x2="720" y2="201" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <rect x="722" y="94" width="210" height="214" rx="14" fill="#151f32" stroke="#fde68a" stroke-width="1.4"/>
+  <rect x="736" y="112" width="182" height="30" rx="8" fill="#2a2009"/>
+  <text x="827" y="131" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" fill="#fde68a">4. LINEAR CHAIN</text>
+  <text x="827" y="178" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="600" fill="#e2e8f0">Supersedes or refuses fork</text>
+  <rect x="740" y="246" width="174" height="34" rx="17" fill="#131c2e" stroke="#334155" stroke-width="1"/>
+  <text x="827" y="267" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#cbd5e1">OR-8b subject inheritance</text>
+  <line x1="934" y1="201" x2="950" y2="201" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <rect x="952" y="94" width="210" height="214" rx="14" fill="#151f32" stroke="#fca5a5" stroke-width="1.4"/>
+  <rect x="966" y="112" width="182" height="30" rx="8" fill="#311217"/>
+  <text x="1057" y="131" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" fill="#fca5a5">5. FULL AUDIT</text>
+  <text x="1057" y="178" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" font-weight="600" fill="#e2e8f0">Check every line from 0</text>
+  <rect x="970" y="246" width="174" height="34" rx="17" fill="#131c2e" stroke="#334155" stroke-width="1"/>
+  <text x="1057" y="267" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" fill="#cbd5e1">Catches edit / shift / fork</text>
+</svg>

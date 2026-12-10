@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="onrecord v0.1.0 overview">
+  <defs>
+    <linearGradient id="or-hr-bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="or-hr-acc-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <pattern id="or-hr-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#475569" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect x="4" y="4" width="1192" height="352" rx="18" fill="url(#or-hr-bg-light)" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1192" height="352" rx="18" fill="url(#or-hr-grid-light)"/>
+  <path d="M 22 4.75 L 1178 4.75" stroke="url(#or-hr-acc-light)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <rect x="46" y="46" width="54" height="54" rx="14" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.6"/>
+  <line x1="56" y1="88" x2="90" y2="88" stroke="#475569" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 60 77 L 73 66 L 86 58" fill="none" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="60" cy="77" r="3.8" fill="#15803d"/>
+  <circle cx="73" cy="66" r="3.8" fill="#6d28d9"/>
+  <circle cx="86" cy="58" r="3.8" fill="#b45309"/>
+
+  <text x="116" y="84" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="38" font-weight="800" fill="#0f172a" letter-spacing="-0.8">onrecord</text>
+  <rect x="292" y="58" width="72" height="24" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1"/>
+  <text x="328" y="74" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700" fill="#5b21b6">v0.1.0</text>
+
+  <text x="46" y="134" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="20" font-weight="600" fill="#1e293b">Cross-session memory where nothing is stored as a bare fact</text>
+  <text x="46" y="166" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14" fill="#475569">Every entry carries asserter, caller timestamp, evidence, and supersession chain.</text>
+  <text x="46" y="188" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14" fill="#475569">Position-bound Canonical Form 1 SHA-256 IDs catch any line edit or reorder.</text>
+
+  <rect x="46" y="224" width="184" height="28" rx="14" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1"/>
+  <text x="138" y="242" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#5b21b6">Rust + CLI + MCP</text>
+  <rect x="242" y="224" width="176" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="330" y="242" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#334155">Canonical Form 1</text>
+  <rect x="430" y="224" width="168" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="514" y="242" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#334155">No silent forks</text>
+
+  <rect x="46" y="264" width="184" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="138" y="282" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#334155">Explicit conflicts</text>
+  <rect x="242" y="264" width="176" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="330" y="282" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#334155">WASM Claim Lab</text>
+  <rect x="430" y="264" width="168" height="28" rx="14" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="514" y="282" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#334155">Single dep (sha2)</text>
+
+  <rect x="618" y="34" width="550" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <rect x="636" y="54" width="514" height="52" rx="9" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="652" y="74" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#475569">POS 0  |  agent-ops</text>
+  <text x="652" y="93" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#1e293b">Staging deploy v2.4.0 failed check</text>
+  <text x="1136" y="74" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700" fill="#475569">SUPERSEDED</text>
+  <text x="1136" y="93" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" fill="#475569">claim-32f4daa576031420</text>
+
+  <rect x="636" y="118" width="514" height="52" rx="9" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2"/>
+  <text x="652" y="138" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#5b21b6">POS 1  |  agent-ops</text>
+  <text x="652" y="157" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#1e293b">Rollback passed health check</text>
+  <text x="1136" y="138" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700" fill="#5b21b6">LIVE HEAD</text>
+  <text x="1136" y="157" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" fill="#5b21b6">supersedes pos 0</text>
+
+  <rect x="636" y="182" width="514" height="52" rx="9" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+  <text x="652" y="202" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#b45309">POS 2  |  agent-canary</text>
+  <text x="652" y="221" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#1e293b">Synthetic probe reports 502 rate</text>
+  <text x="1136" y="202" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700" fill="#b45309">CONFLICT</text>
+  <text x="1136" y="221" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" fill="#b45309">subject: deploy (2 heads)</text>
+
+  <rect x="636" y="246" width="514" height="52" rx="9" fill="#f0fdf4" stroke="#15803d" stroke-width="1.2"/>
+  <text x="652" y="266" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="700" fill="#15803d">AUDIT  |  onrecord check</text>
+  <text x="652" y="285" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" fill="#1e293b">Recompute all SHA-256 digests</text>
+  <text x="1136" y="266" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700" fill="#15803d">SOUND</text>
+  <text x="1136" y="285" text-anchor="end" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" fill="#15803d">3/3 lines verified</text>
+</svg>

@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: ["ubuntu-latest"]
+        os: ["ubuntu-latest", "macos-latest"]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -58,6 +58,8 @@ jobs:
           ONRECORD_BASE_URL="file://$DIST" sh ./install.sh --bin-dir "$BIN_DIR" --man-dir "$MAN_DIR"
           test -x "$BIN_DIR/onrecord"
           test -f "$MAN_DIR/onrecord.1"
+          "$BIN_DIR/onrecord" --version
+          "$BIN_DIR/onrecord" completions bash >/dev/null
           "$BIN_DIR/onrecord" check examples/demo_record.jsonl && "$BIN_DIR/onrecord" subject examples/demo_record.jsonl deploy
           # Negative tamper check: flip checksum and assert install.sh refuses
           printf '0000000000000000000000000000000000000000000000000000000000000000  %s\n' "onrecord-${target}.tar.gz" > "$DIST/SHA256SUMS"
@@ -68,6 +70,7 @@ jobs:
           bash -n "completions/onrecord.bash"
           rm -rf "$WORK_DIR"
       - name: Validate Windows install.ps1 and PowerShell completion AST via pwsh
+        if: runner.os == 'Linux'
         shell: pwsh
         run: |
           $ErrorActionPreference = "Stop"

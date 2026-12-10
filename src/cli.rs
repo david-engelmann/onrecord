@@ -17,7 +17,7 @@ use std::io::Write;
 #[cfg(unix)]
 use std::os::unix::io::FromRawFd;
 
-use flighttape::value::{Text, Value};
+use crate::value::{Text, Value};
 
 use crate::emit::{dumps_view, Mode};
 use crate::helptext::*;
@@ -601,11 +601,16 @@ impl SubParsed {
             .map(|(_, value)| value.clone())
             .collect()
     }
+
+    fn has_flag(&self, canonical: &str) -> bool {
+        self.values.iter().any(|(name, _)| *name == canonical)
+    }
 }
 
 #[derive(Clone, Copy, PartialEq)]
 enum OptKind {
     Help,
+    Flag,
     Value,
     Append,
 }
@@ -631,6 +636,12 @@ const HELP_OPT: OptSpec = OptSpec {
     canonical: "--help",
     label: "-h/--help",
     kind: OptKind::Help,
+};
+
+const FAIL_ON_CONFLICT_OPT: OptSpec = OptSpec {
+    canonical: "--fail-on-conflict",
+    label: "--fail-on-conflict",
+    kind: OptKind::Flag,
 };
 
 const fn value_opt(canonical: &'static str) -> OptSpec {
@@ -682,7 +693,7 @@ const SUBJECT_SPEC: SubSpec = SubSpec {
     prog: "onrecord subject",
     help: SUBJECT_HELP,
     positionals: &["record", "key"],
-    options: &[HELP_OPT],
+    options: &[HELP_OPT, FAIL_ON_CONFLICT_OPT],
     required: &[("record", true), ("key", true)],
 };
 
@@ -691,7 +702,7 @@ const DUE_SPEC: SubSpec = SubSpec {
     prog: "onrecord due",
     help: DUE_HELP,
     positionals: &["record", "date"],
-    options: &[HELP_OPT],
+    options: &[HELP_OPT, FAIL_ON_CONFLICT_OPT],
     required: &[("record", true), ("date", true)],
 };
 
@@ -704,12 +715,42 @@ const CHECK_SPEC: SubSpec = SubSpec {
     required: &[("record", true)],
 };
 
+const COMPLETIONS_SPEC: SubSpec = SubSpec {
+    usage: COMPLETIONS_USAGE,
+    prog: "onrecord completions",
+    help: COMPLETIONS_HELP,
+    positionals: &["shell"],
+    options: &[HELP_OPT],
+    required: &[("shell", true)],
+};
+
+const MCP_SPEC: SubSpec = SubSpec {
+    usage: MCP_USAGE,
+    prog: "onrecord mcp",
+    help: MCP_HELP,
+    positionals: &[],
+    options: &[HELP_OPT],
+    required: &[],
+};
+
+const MCP_CONFIG_SPEC: SubSpec = SubSpec {
+    usage: MCP_CONFIG_USAGE,
+    prog: "onrecord mcp-config",
+    help: MCP_CONFIG_HELP,
+    positionals: &["client"],
+    options: &[HELP_OPT],
+    required: &[("client", true)],
+};
+
 fn spec_for(command: &str) -> &'static SubSpec {
     match command {
         "add" => &ADD_SPEC,
         "get" => &GET_SPEC,
         "subject" => &SUBJECT_SPEC,
         "due" => &DUE_SPEC,
+        "completions" => &COMPLETIONS_SPEC,
+        "mcp" => &MCP_SPEC,
+        "mcp-config" => &MCP_CONFIG_SPEC,
         _ => &CHECK_SPEC,
     }
 }
@@ -883,6 +924,23 @@ fn parse_sub(
                 }
                 return print_help(streams, spec.help);
             }
+            if opt.kind == OptKind::Flag {
+                if let Some(value) = glued {
+                    return parse_error(
+                        streams,
+                        spec.usage,
+                        spec.prog,
+                        &format!(
+                            "argument {}: ignored explicit argument {}",
+                            opt.label,
+                            repr_text(&value)
+                        ),
+                    );
+                }
+                values.push((opt.canonical, Text::from_str("true")));
+                index += 1;
+                continue;
+            }
             match take_value(streams, spec, tokens, &mut index, glued, opt) {
                 Ok(value) => values.push((opt.canonical, value)),
                 Err(outcome) => return outcome,
@@ -952,10 +1010,23 @@ fn parse_sub(
     )
 }
 
-const COMMANDS: [&str; 5] = ["add", "get", "subject", "due", "check"];
+const COMMANDS: [&str; 8] = [
+    "add",
+    "get",
+    "subject",
+    "due",
+    "check",
+    "completions",
+    "mcp",
+    "mcp-config",
+];
 
-/// Parse the top level: help, the command word, and
-/// the held extras an unknown token becomes.
+fn version_line() -> String {
+    format!("onrecord {}\n", env!("CARGO_PKG_VERSION"))
+}
+
+/// Parse the top level: help, version, the command word,
+/// and the held extras an unknown token becomes.
 fn parse_top(streams: &mut Streams, tokens: &[Token]) -> ParseOutcome {
     let mut extras: Vec<Text> = Vec::new();
     let mut index = 0usize;
@@ -967,7 +1038,7 @@ fn parse_top(streams: &mut Streams, tokens: &[Token]) -> ParseOutcome {
             && token.scalars != scalars_of("--")
         {
             let (name, glued) = split_long(token);
-            match match_long(name, &["--help"]) {
+            match match_long(name, &["--help", "--version"]) {
                 LongMatch::Exact("--help") | LongMatch::Unique("--help") => {
                     if let Some(value) = glued {
                         return parse_error(
@@ -981,6 +1052,20 @@ fn parse_top(streams: &mut Streams, tokens: &[Token]) -> ParseOutcome {
                         );
                     }
                     return print_help(streams, TOP_HELP);
+                }
+                LongMatch::Exact("--version") | LongMatch::Unique("--version") => {
+                    if let Some(value) = glued {
+                        return parse_error(
+                            streams,
+                            TOP_USAGE,
+                            "onrecord",
+                            &format!(
+                                "argument -V/--version: ignored explicit argument {}",
+                                repr_text(&value)
+                            ),
+                        );
+                    }
+                    return print_help(streams, &version_line());
                 }
                 _ => {
                     extras.push(token.text.clone());
@@ -1007,13 +1092,28 @@ fn parse_top(streams: &mut Streams, tokens: &[Token]) -> ParseOutcome {
                 TOP_USAGE,
                 "onrecord",
                 &format!(
-                    "argument command: invalid choice: {} (choose from 'add', 'get', 'subject', 'due', 'check')",
+                    "argument command: invalid choice: {} (choose from 'add', 'get', 'subject', 'due', 'check', 'completions', 'mcp', 'mcp-config')",
                     repr_text(&token.text)
                 ),
             );
         }
         if token.scalars[1] == 'h' as u32 {
             return print_help(streams, TOP_HELP);
+        }
+        if token.scalars[1] == 'V' as u32 {
+            if token.scalars.get(2) == Some(&('=' as u32)) {
+                let value = text_from_scalar(token, 3);
+                return parse_error(
+                    streams,
+                    TOP_USAGE,
+                    "onrecord",
+                    &format!(
+                        "argument -V/--version: ignored explicit argument {}",
+                        repr_text(&value)
+                    ),
+                );
+            }
+            return print_help(streams, &version_line());
         }
         extras.push(token.text.clone());
         index += 1;
@@ -1132,7 +1232,56 @@ fn parse_evidence(items: &[Text]) -> Result<Value, StoreError> {
     Ok(Value::Array(evidence))
 }
 
+fn completion_script(shell: &str) -> Option<&'static str> {
+    match shell {
+        "bash" => Some(include_str!("../completions/onrecord.bash")),
+        "zsh" => Some(include_str!("../completions/_onrecord")),
+        "fish" => Some(include_str!("../completions/onrecord.fish")),
+        "powershell" => Some(include_str!("../completions/onrecord.ps1")),
+        _ => None,
+    }
+}
+
+fn mcp_config_snippet(client: &str) -> Option<&'static str> {
+    match client {
+        "claude-code" | "cursor" => Some(
+            "{\n  \"mcpServers\": {\n    \"onrecord\": {\n      \"command\": \"onrecord\",\n      \"args\": [\"mcp\"]\n    }\n  }\n}\n",
+        ),
+        "codex" => Some(
+            "[mcp_servers.onrecord]\ncommand = \"onrecord\"\nargs = [\"mcp\"]\n",
+        ),
+        "gemini" => Some(
+            "{\n  \"mcpServers\": {\n    \"onrecord\": {\n      \"command\": \"onrecord\",\n      \"args\": [\"mcp\"]\n    }\n  }\n}\n",
+        ),
+        _ => None,
+    }
+}
+
 fn execute(streams: &mut Streams, command: &str, parsed: &SubParsed) -> i32 {
+    if command == "completions" {
+        let shell = parsed.positionals[0].as_str().unwrap_or_default();
+        return match completion_script(&shell) {
+            Some(script) => emit_text(streams, script.as_bytes()),
+            None => report(
+                streams,
+                Err(StoreError::named(&format!(
+                    "unsupported shell {shell} (expected bash, zsh, fish, or powershell)"
+                ))),
+            ),
+        };
+    }
+    if command == "mcp-config" {
+        let client = parsed.positionals[0].as_str().unwrap_or_default();
+        return match mcp_config_snippet(&client) {
+            Some(snippet) => emit_text(streams, snippet.as_bytes()),
+            None => report(
+                streams,
+                Err(StoreError::named(&format!(
+                    "unsupported client {client} (expected claude-code, codex, cursor, or gemini)"
+                ))),
+            ),
+        };
+    }
     let store = Store::new(RecPath::from_units(parsed.positionals[0].units()));
     match command {
         "add" => {
@@ -1164,14 +1313,34 @@ fn execute(streams: &mut Streams, command: &str, parsed: &SubParsed) -> i32 {
         "subject" => {
             let result = (|| {
                 let document = store.subject(&parsed.positionals[1])?;
-                Ok(emit_document(streams, &document))
+                let fail_on_conflict = parsed.has_flag("--fail-on-conflict");
+                let is_conflict = matches!(
+                    crate::store::field(&document, "conflict"),
+                    Some(Value::Bool(true))
+                );
+                let code = emit_document(streams, &document);
+                if code == 0 && fail_on_conflict && is_conflict {
+                    Ok(1)
+                } else {
+                    Ok(code)
+                }
             })();
             report(streams, result)
         }
         "due" => {
             let result = (|| {
                 let document = store.due(&parsed.positionals[1])?;
-                Ok(emit_document(streams, &document))
+                let fail_on_conflict = parsed.has_flag("--fail-on-conflict");
+                let has_conflicts = matches!(
+                    crate::store::field(&document, "conflicts"),
+                    Some(Value::Array(items)) if !items.is_empty()
+                );
+                let code = emit_document(streams, &document);
+                if code == 0 && fail_on_conflict && has_conflicts {
+                    Ok(1)
+                } else {
+                    Ok(code)
+                }
             })();
             report(streams, result)
         }
@@ -1250,6 +1419,7 @@ pub fn run_cli() -> i32 {
         })
         .collect();
     let code = match parse_top(&mut streams, &tokens) {
+        ParseOutcome::Run("mcp", _) => return crate::mcp::run_mcp_stdio(),
         ParseOutcome::Run(command, parsed) => execute(&mut streams, command, &parsed),
         ParseOutcome::Exit(code) => code,
     };
