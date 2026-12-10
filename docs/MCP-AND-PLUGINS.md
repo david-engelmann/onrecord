@@ -26,7 +26,7 @@ onrecord mcp-config gemini
 The repository includes ready-to-install client manifests and skills:
 
 - **Claude Code**: `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`
-  - Install with `/plugin install onrecord --marketplace david-engelmann/onrecord`
+  - Register and install with `/plugin marketplace add david-engelmann/onrecord` then `/plugin install onrecord@onrecord`
 - **Codex**: `.codex-plugin/plugin.json`
 - **Cursor**: `.cursor-plugin/plugin.json`
 - **Gemini CLI**: `gemini-extension.json` and `gemini-extension.md`

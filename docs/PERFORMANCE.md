@@ -20,4 +20,4 @@ Measured by `.github/workflows/bench.yml` from a thin-LTO symbol-stripped `--rel
 
 ## Ledger Rotation Guidance
 
-`check` audits the whole record in one pass (`O(N)`), verifying `5,000` claims in `80.68 ms` at the scale above. Chain resolution (`get`, `subject`, `due`) and fork/conflict detection build `HashMap` indexes in `O(N)` (`index_by_id`, `superseded_index`, and subject conflict counts) rather than quadratic scans. When archiving historical ledgers into a fresh file, rotate only independent subject histories so active supersession chains remain resolvable inside one ledger.
+`check` audits the whole record in one pass (`O(N)`), verifying `5,000` claims in `80.68 ms` at the scale above. Chain resolution (`get`, `subject`, `due`) and fork/conflict detection build `HashMap` indexes in `O(N)` (`index_by_id`, `superseded_index`, and subject conflict counts) rather than quadratic scans. Because every `claim-<16hex>` ID hashes its 0-based `position` (`line`), archiving old records means keeping historical lines at their existing positions or starting a fresh ledger cleanly rather than shifting moved claims to new line indices.

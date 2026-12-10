@@ -1232,6 +1232,9 @@ fn build_claim_for_add(claims: &[Value], request: AddClaim) -> Result<(String, V
         entries.push((key.clone(), value.clone()));
     }
     let claim = Value::Object(entries);
+    if let Some(dup) = first_duplicate_object_key(&claim) {
+        return Err(named(msg_with("duplicate key ", dup, " in claim")));
+    }
     // Position is the count of lines in the record;
     // a sound record holds one claim per line, so
     // the loaded claims are that count (the
@@ -1249,6 +1252,25 @@ fn build_claim_for_add(claims: &[Value], request: AddClaim) -> Result<(String, V
         return Err(StoreError::Named(strip_line_prefix(&first)));
     }
     Ok((claim_id, stored))
+}
+
+fn first_duplicate_object_key(value: &Value) -> Option<&Text> {
+    match value {
+        Value::Object(entries) => {
+            let mut seen = HashSet::new();
+            for (k, v) in entries {
+                if !seen.insert(k.units()) {
+                    return Some(k);
+                }
+                if let Some(dup) = first_duplicate_object_key(v) {
+                    return Some(dup);
+                }
+            }
+            None
+        }
+        Value::Array(items) => items.iter().find_map(first_duplicate_object_key),
+        _ => None,
+    }
 }
 
 fn get_from_claims(claims: &[Value], claim_id: &Text) -> Result<Value, StoreError> {

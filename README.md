@@ -173,7 +173,7 @@ Pass `--fail-on-conflict` to `subject` or `due` in CI or agent hooks to exit `1`
 $ onrecord subject --fail-on-conflict examples/demo_record.jsonl deploy
 ```
 
-`check` audits every line from index `0` and names every tamper, parse, or fork defect:
+`check` audits every line from index `0` against its recorded position-bound ID and names any un-recomputed edit, shifted line, parse error, or fork (use external git signatures or checkpoints when adversarial writers control the storage):
 
 ```console
 $ onrecord check record.jsonl
@@ -200,7 +200,8 @@ onrecord mcp-config gemini
 ```
 
 ```text
-/plugin install onrecord --marketplace david-engelmann/onrecord
+/plugin marketplace add david-engelmann/onrecord
+/plugin install onrecord@onrecord
 ```
 
 ## Measured throughput

@@ -188,6 +188,23 @@ fn mcp_stdio_round_trip_all_tools_and_annotations() {
         Some(&Value::Int("-32700".into()))
     );
 
+    // 10. lone-surrogate id is rejected cleanly without dropping the stdio session
+    let bad_id = send_recv(
+        &mut stdin,
+        &mut reader,
+        r#"{"jsonrpc":"2.0","id":"\ud800","method":"ping"}"#,
+    );
+    assert_eq!(
+        bad_id.get("error").unwrap().get("code"),
+        Some(&Value::Int("-32600".into()))
+    );
+    let alive = send_recv(
+        &mut stdin,
+        &mut reader,
+        r#"{"jsonrpc":"2.0","id":10,"method":"ping"}"#,
+    );
+    assert!(alive.get("result").is_some());
+
     drop(stdin);
     let status = child.wait().unwrap();
     assert_eq!(status.code(), Some(0));

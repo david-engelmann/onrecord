@@ -59,7 +59,8 @@ fn ok_response(id: Value, result: Value) -> Value {
 
 fn valid_id(id: &Value) -> bool {
     match id {
-        Value::Str(_) | Value::Int(_) => true,
+        Value::Str(s) => s.as_str().is_some(),
+        Value::Int(_) => true,
         Value::Float(n) => n.is_finite(),
         _ => false,
     }

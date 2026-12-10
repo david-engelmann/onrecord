@@ -279,7 +279,7 @@ fn in_memory_api_matches_store_and_preserves_fork_order() {
             text: Text::from_str("Forking second head"),
             asserter: Text::from_str("agent-b"),
             asserted_at: Text::from_str("2026-01-03T00:00:00Z"),
-            evidence: ev,
+            evidence: ev.clone(),
             supersedes: Some(Text::from_str(&id1)),
             subject: Some(Text::from_str("alpha")),
             due: None,
@@ -293,4 +293,27 @@ fn in_memory_api_matches_store_and_preserves_fork_order() {
     forked_jsonl.push('\n');
     let defects = check_str(&forked_jsonl);
     assert!(defects.iter().any(|d| d.contains("a fork")));
+
+    // Nested duplicate keys inside AddClaim.extra are refused cleanly before appending
+    let err_dup = add_to_str(
+        "",
+        AddClaim {
+            text: Text::from_str("Nested dup check"),
+            asserter: Text::from_str("agent-a"),
+            asserted_at: Text::from_str("2026-01-01T00:00:00Z"),
+            evidence: ev,
+            supersedes: None,
+            subject: None,
+            due: None,
+            extra: vec![(
+                Text::from_str("meta"),
+                Value::Object(vec![
+                    (Text::from_str("k"), Value::Int("1".into())),
+                    (Text::from_str("k"), Value::Int("2".into())),
+                ]),
+            )],
+        },
+    )
+    .unwrap_err();
+    assert!(err_dup.text().contains("duplicate key"));
 }
