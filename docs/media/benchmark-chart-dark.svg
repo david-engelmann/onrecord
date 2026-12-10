@@ -12,17 +12,17 @@
   <rect x="4" y="4" width="1192" height="292" rx="18" fill="url(#or-bm-bg-dark)" stroke="#243247" stroke-width="1.5"/>
   <rect x="4" y="4" width="1192" height="292" rx="18" fill="url(#or-bm-grid-dark)"/>
   <text x="34" y="44" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="22" font-weight="700" fill="#f8fafc">Ledger Audit &amp; Chain Resolution Latency</text>
-  <text x="34" y="68" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" fill="#94a3b8">Hosted ubuntu-latest (AMD EPYC 9V74, 4 CPUs, --release) | O(N) indexed resolution | scripts/bench.py</text>
+  <text x="34" y="68" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" fill="#94a3b8">Hosted ubuntu-latest (Intel Xeon 6975P-C, 4 CPUs, --release) | O(N) indexed resolution | scripts/bench.py</text>
   <text x="34" y="122" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="13" font-weight="700" fill="#e2e8f0">500 claims (129.4 KiB)</text>
   <rect x="278" y="102" width="420" height="28" rx="7" fill="#131c2e" stroke="#334155" stroke-width="1"/>
-  <rect x="278" y="102" width="29" height="28" rx="7" fill="#a78bfa"/>
-  <text x="716" y="122" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700" fill="#ddd6fe">9.92 ms check | 11.70 ms subject | 50,403 claims/s</text>
+  <rect x="278" y="102" width="37" height="28" rx="7" fill="#a78bfa"/>
+  <text x="716" y="122" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700" fill="#ddd6fe">8.71 ms check | 10.24 ms subject | 57,405 claims/s</text>
   <text x="34" y="184" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="13" font-weight="700" fill="#e2e8f0">2,000 claims (520.1 KiB)</text>
   <rect x="278" y="164" width="420" height="28" rx="7" fill="#131c2e" stroke="#334155" stroke-width="1"/>
-  <rect x="278" y="164" width="122" height="28" rx="7" fill="#a78bfa"/>
-  <text x="716" y="184" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700" fill="#ddd6fe">41.13 ms check | 47.76 ms subject | 48,626 claims/s</text>
+  <rect x="278" y="164" width="140" height="28" rx="7" fill="#a78bfa"/>
+  <text x="716" y="184" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700" fill="#ddd6fe">32.93 ms check | 39.37 ms subject | 60,735 claims/s</text>
   <text x="34" y="246" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="13" font-weight="700" fill="#e2e8f0">5,000 claims (1303.5 KiB)</text>
   <rect x="278" y="226" width="420" height="28" rx="7" fill="#131c2e" stroke="#334155" stroke-width="1"/>
-  <rect x="278" y="226" width="359" height="28" rx="7" fill="#a78bfa"/>
-  <text x="716" y="246" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700" fill="#ddd6fe">120.92 ms check | 141.45 ms subject | 41,350 claims/s</text>
+  <rect x="278" y="226" width="343" height="28" rx="7" fill="#a78bfa"/>
+  <text x="716" y="246" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700" fill="#ddd6fe">80.68 ms check | 98.75 ms subject | 61,973 claims/s</text>
 </svg>

@@ -47,7 +47,7 @@ fn send_recv(stdin: &mut impl Write, reader: &mut impl BufRead, line: &str) -> V
 fn mcp_stdio_round_trip_all_tools_and_annotations() {
     let tmp = TmpDir::new("roundtrip");
     let rec = tmp.path("mcp_record.jsonl");
-    let rec_str = rec.to_str().unwrap();
+    let rec_str = rec.to_str().unwrap().replace('\\', "\\\\");
 
     let mut child = Command::new(bin_path())
         .arg("mcp")

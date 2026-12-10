@@ -76,9 +76,9 @@ FONT_SANS = 'ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helve
 FONT_MONO = 'ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace'
 
 BENCH_ROWS = [
-    ("500 claims", "129.4 KiB", 9.92, 11.70, 11.98, "50,403 claims/s"),
-    ("2,000 claims", "520.1 KiB", 41.13, 47.76, 47.94, "48,626 claims/s"),
-    ("5,000 claims", "1303.5 KiB", 120.92, 141.45, 141.13, "41,350 claims/s"),
+    ("500 claims", "129.4 KiB", 8.71, 10.24, 10.06, "57,405 claims/s"),
+    ("2,000 claims", "520.1 KiB", 32.93, 39.37, 38.88, "60,735 claims/s"),
+    ("5,000 claims", "1303.5 KiB", 80.68, 98.75, 98.72, "61,973 claims/s"),
 ]
 
 
@@ -142,7 +142,7 @@ def render_lockup_svg(mode: str) -> str:
   <text x="142" y="114" font-family='{FONT_SANS}' font-size="17" font-weight="500" fill="{p['muted']}">Append-only claim ledger for cross-session agent memory.</text>
 
   <rect x="640" y="42" width="286" height="32" rx="10" fill="{p['green_bg']}" stroke="{p['green_ink']}" stroke-width="1"/>
-  <text x="783" y="62" text-anchor="middle" font-family='{FONT_MONO}' font-size="12.5" font-weight="700" fill="{p['green_ink']}">50,403 claims/s check | O(N) chains</text>
+  <text x="783" y="62" text-anchor="middle" font-family='{FONT_MONO}' font-size="12.5" font-weight="700" fill="{p['green_ink']}">61,973 claims/s check | O(N) chains</text>
   <rect x="640" y="88" width="286" height="32" rx="10" fill="{p['purple_bg']}" stroke="{p['accent']}" stroke-width="1"/>
   <text x="783" y="108" text-anchor="middle" font-family='{FONT_MONO}' font-size="12.5" font-weight="700" fill="{p['purple_ink']}">Single-dep Rust (sha2) | Zero server</text>
 </svg>
@@ -352,7 +352,7 @@ def render_benchmark_chart_svg(mode: str) -> str:
   <rect x="4" y="4" width="1192" height="292" rx="18" fill="url(#or-bm-bg-{mode})" stroke="{p['frame']}" stroke-width="1.5"/>
   <rect x="4" y="4" width="1192" height="292" rx="18" fill="url(#or-bm-grid-{mode})"/>
   <text x="34" y="44" font-family='{FONT_SANS}' font-size="22" font-weight="700" fill="{p['title']}">Ledger Audit &amp; Chain Resolution Latency</text>
-  <text x="34" y="68" font-family='{FONT_SANS}' font-size="13.5" fill="{p['muted']}">Hosted ubuntu-latest (AMD EPYC 9V74, 4 CPUs, --release) | O(N) indexed resolution | scripts/bench.py</text>
+  <text x="34" y="68" font-family='{FONT_SANS}' font-size="13.5" fill="{p['muted']}">Hosted ubuntu-latest (Intel Xeon 6975P-C, 4 CPUs, --release) | O(N) indexed resolution | scripts/bench.py</text>
 {joined}
 </svg>
 """

@@ -22,7 +22,7 @@ Welcome to the documentation suite for `onrecord`, the standalone append-only JS
 | [Rust Library Embedding](LIBRARY.md) | Rust developers | `onrecord::Store`, `AddClaim.extra` (`tetlock`), and pure in-memory/`wasm32` functions |
 | [MCP Server & AI Plugins](MCP-AND-PLUGINS.md) | Agent & IDE operators | `onrecord mcp` stdio tools, `mcp-config`, Claude Code/Codex/Cursor/Gemini plugins |
 | [Ecosystem Comparison](COMPARISON.md) | Architects & researchers | How `onrecord` differs from vector RAG memory, mutable KV stores, and `flighttape` |
-| [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `5,000` claims (`50,403` claims/s at 500 claims, `41,350` at 5,000) |
+| [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `5,000` claims (`57,405` claims/s at 500 claims, `61,973` at 5,000) |
 | [Security, Privacy & Terms](SECURITY.md) | Security teams | Parser bounds, locking model, zero-telemetry guarantee, private reporting |
 | [Frequently Asked Questions](FAQ.md) | All users | Why forks are refused, how conflicts work, multi-writer locking, timestamp rules |
 

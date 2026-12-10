@@ -211,13 +211,13 @@ onrecord mcp-config gemini
   <img alt="onrecord hosted benchmark profile" src="docs/media/benchmark-chart-dark.svg" width="100%">
 </picture>
 
-Measured on hosted `ubuntu-latest` (`AMD EPYC 9V74`, `--release`), reproducible via `python3 scripts/bench.py`. Details in [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
+Measured on hosted `ubuntu-latest` (`Intel Xeon 6975P-C`, `--release`), reproducible via `python3 scripts/bench.py`. Details in [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
 
 | Claims in `record.jsonl` | Ledger Size | `onrecord check` | `onrecord subject` | `onrecord due` | `check` Throughput |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| `500` | `129.4 KiB` | `9.92 ms` | `11.70 ms` | `11.98 ms` | `50,403 claims/s` |
-| `2,000` | `520.1 KiB` | `41.13 ms` | `47.76 ms` | `47.94 ms` | `48,626 claims/s` |
-| `5,000` | `1303.5 KiB` | `120.92 ms` | `141.45 ms` | `141.13 ms` | `41,350 claims/s` |
+| `500` | `129.4 KiB` | `8.71 ms` | `10.24 ms` | `10.06 ms` | `57,405 claims/s` |
+| `2,000` | `520.1 KiB` | `32.93 ms` | `39.37 ms` | `38.88 ms` | `60,735 claims/s` |
+| `5,000` | `1303.5 KiB` | `80.68 ms` | `98.75 ms` | `98.72 ms` | `61,973 claims/s` |
 
 ## Where `onrecord` fits in the Retrospective Line
 
