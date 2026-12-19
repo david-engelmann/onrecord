@@ -20195,3 +20195,81 @@ Round 47 first among its
 family; the run of uncompleted
 rounds stands at three, Rounds
 44, 45, and 46.
+
+OR-288. The base gate ran
+whole on current main, on the
+assembly staged fresh through
+the API at the second
+seating's hand and used at
+this hand: 137 blobs, each
+verified by its recomputed git
+blob SHA-1 with its mode
+preserved from the tree
+entries, and the assembled
+tree's computed hash equal to
+the API tree
+a407e273e18b0c6402de96a59a53b6
+f087ef273d at main
+5fb3193d38ad8903fdc48bd36024af
+6f5c317ff2. The disclosed
+course: three Codespaces
+create attempts for this repo
+at this hand were each refused
+with HTTP 402, the account out
+of monthly free usage or over
+its Codespaces budget, the
+bound of three exhausted, and
+the local course under the
+shared build slot stands as
+the round's course; the build
+runner's bounded slot wait of
+900 seconds expired unacquired
+against the queue ahead of it
+and the builds proceeded
+outside the hold under the
+disclosed exception. The
+provenance pair stands equal
+at
+dcfc0c0f0f595bbfad77e2f8527cef
+0a at this lane's target path,
+the binary at 8,836,248 bytes,
+the value build-path scoped
+and the contracted property
+the pair's equality; the
+stable binary stands banked at
+the same md5 with mode 755.
+Clippy with warnings denied
+stands at exit 0 and cargo fmt
+--check at exit 0. The test
+leg's first run, at the second
+seating, died at its RUN line
+in the daemon restart that
+ended that seating and left no
+outcome; the leg ran whole
+again at this hand in a runner
+copying the gate runner's own
+test-leg block, its bounded
+slot wait likewise expired
+unacquired, /dev/full probed
+genuine (character device 1,7,
+writes failing with ENOSPC) in
+the runner's own process tree
+before the leg ran, and cargo
+test stands at exit 0 with 75
+passed and 0 failed, as 51
+store and 19 streams and 4
+cli-extras and 1 mcp with the
+lib, bin, and doc suites at 0,
+over seven result lines, the
+counts counted from the run's
+full output at this hand (the
+gate runner's own counting
+pass carries a latent
+single-group defect, recorded
+in the lane's attempts ledger,
+and no figure rests on it).
+The two added suites are the
+feat pull request 79 landing's
+own test growth, and the gate
+states current main's figures
+exactly as they stand.
