@@ -21102,3 +21102,108 @@ verified and the computed tree
 hash equal, its sources the
 battery's and the realistic's
 Python arm.
+
+OR-297. The verification
+family stands whole on current
+main at this hand, every
+figure at this lane's own hand
+on the assemblies verified at
+OR-296, the battery run in the
+Round 44 run form (the harness
+in a temporary root at a
+scratch directory, its output
+captured, the device probed
+genuine in the runner's own
+tree). The battery of record
+(battery24.py, md5
+e8d3e838593ac55bd7a19bf56bee6b
+9d, 39 stream cells and 16
+budget cells) ran against the
+banked stable binary of OR-296
+and the verified oracle
+sources under CPython 3.12.14,
+the interpreter of record: 55
+cells, 0 splits, the battery
+exiting 0. The same battery
+under CPython 3.14.10 splits
+exactly the standing nine
+cells and no others:
+check1-8191-full1,
+check1-8191-pipe1,
+check1-8192-full1,
+check1-8192-pipe1,
+check1-8193-full1,
+check1-8193-pipe1,
+reroute-8192-closed2-full1,
+reroute-8193-closed2-full1,
+and capacity-closed2-full1,
+the interpreter divergence
+standing disclosed in the
+standing form (OR-277), the
+battery's sensitivity to its
+run form standing disclosed at
+OR-277 in the same form. The
+pin suite stands re-run on the
+pin assembly (the flighttape
+tree at commit
+74a83298aeb31c82e62b9fb0c613f5
+bc8600799e, tree
+afd4d7d13520411e003762548fc790
+82a1b9cf6e, assembled fresh
+through the API at this lane's
+own path, 50 blobs, every blob
+hash verified and the computed
+tree hash equal): 241 passed
+over exactly 19 result lines,
+the first line standing at 3,
+the suite exiting 0. The
+golden stands verified by its
+digest alone under OR-151: the
+pin tree's binary converted
+the synthetic fixture
+(tests/fixtures/claude_session
+_synthetic.jsonl, 1,661 bytes)
+at exit 0 to a tape of 1,663
+bytes whose digest prints
+cc9c4e01fca418dcc33114caf75fae
+1f6bf0d401f297b5d61f6776903fa9
+55a3, and verify against that
+digest exits 0. Items 6 and 7
+stand re-verified whole
+against an installed build of
+the current tree (cargo
+install from the verified
+assembly, exit 0, the
+installed binary at 732,824
+bytes): the README's example
+exercised whole in a temporary
+directory, add printing
+claim-2946b699934e0f6b, get
+printing a view of 719 bytes
+byte-identical to the view the
+README prints for the same
+record, and check printing the
+record is sound. The
+rounds-line scan stands re-run
+over the main assembly in the
+standing form: 130 text blobs
+scanned with 7 binary media
+blobs excepted, no rounds
+sentence standing anywhere in
+the tree, the README's Status
+section carrying the docs
+landing's shipped paragraph
+and no rounds sentence, and
+the harness of record for the
+realistic verified by md5 at
+this hand (realistic24.py, md5
+f7a0c00151cfe413cc577568e1aac4
+8f), the realistic's own
+account standing at OR-295.
+The family's terms stand at
+371 (75 cargo tests at OR-296,
+55 battery cells here, and 241
+pin tests here), the
+realistic's 3,100 cells
+standing apart at OR-295 under
+its own accounting.
