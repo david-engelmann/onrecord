@@ -19964,3 +19964,126 @@ paired with storefront README,
 12-chapter mdBook handbook, and
 cargo-deny/wasm32/macOS/OIDC CI
 workflows.
+
+OR-286. Settlement and
+reconciliation. Round 45's
+items OR-274 to OR-279 never
+reached main through a pull
+request of their own. The
+original lane drafted them on
+refine/or-round45 in four
+commits
+(70842873b413968cf0bee4c8d532d
+6022134e4ea,
+1eab7a155de790f0252cc95ba9354e
+637b0e950b,
+05dc46e685a50064ab61e0cf00e1ac
+f91abebece,
+2a7cb90f7583df1b52b5c9bccf6c79
+b68ca9f305, now unreachable
+objects on no ref) and its
+pull request was never opened.
+On 2026-12-10 the feat pull
+request 79
+(antigravity/launch-v0.1.0,
+head 9bd4527cb783 on base
+c248f2014e7d) merged as the
+single-parent squash
+de54ecb66b5aee3c0d92874d548a50
+7302840d59, and its contract
+span carried the round's
+drafted items into main ahead
+of its own feature items
+OR-280 to OR-285. The landing
+stands verified byte for byte
+at this hand: the Round 44
+contract at 553,463 bytes
+(blob d5681729e181) is an
+exact byte prefix of main's
+contract at 568,915 bytes
+(blob
+156acbdbd76dd41fbb59277ac11757
+cbece3733e, tree
+a407e273e18b0c6402de96a59a53b6
+f087ef273d at main
+5fb3193d38ad8903fdc48bd36024af
+6f5c317ff2), main's appended
+span of 15,452 bytes opens
+with the round's drafted span
+of 13,362 bytes identical to
+the banked closure draft, and
+the feature span of 2,090
+bytes stands behind it. No
+gate stood in that course: no
+round pull request, no reviews
+seated, no gate record, until
+the owner read the merged pull
+requests 77 and 79 as the
+round's own, posted a
+disclosure on PR 77 (comment
+7862740565, 788 chars), and
+the error surfaced. PR 77 is
+the docs pull request
+(antigravity/launch-perfection
+, merged 2026-12-03 as
+49673fcf1ccd164dafbdbc3e8877cc
+880cbf733f), not the round's;
+the owner's corrections stand
+on it (comments 7862888260 at
+654 chars and 7863245003 at
+580 chars) and the owner's
+gate record for Round 45 as it
+landed stands on PR 79
+(comment 7863244674, 1,714
+chars). The three reviews then
+ran as the owner's post-hoc
+re-audit of the landed round,
+reports at or45-reviews: spec
+fidelity REPAIR (12,724 bytes)
+on one Critical against the
+audit's premise and one Major
+on the numbering collision;
+standards REPAIR (7,681 bytes)
+on two Majors of process and
+identification and one Minor;
+red team REPAIR (12,723 bytes)
+on two Majors of process and
+identification, no Critical,
+with every substantive limb of
+the round executed or verified
+at its own hand and passing.
+OR-279 stands unrewritten and
+this record corrects its one
+false sentence: PR 77 does not
+carry the round to the owner;
+the round landed inside PR
+79's squash and its reviews
+are the re-audit named above.
+OR-275's account stands true
+as landed: the realistic
+stands NOT COMPLETED in Round
+45, no launch of its three
+completed, 0 cells claimed,
+and its completion stands
+charged to this round first,
+taken up at OR-287. The last
+range statement on main is
+OR-279's (OR-1 to OR-279, with
+OR-272 and OR-273 standing
+outside it as repair records);
+OR-280 to OR-285 stand
+appended behind it carrying no
+range statement of their own.
+This round, Round 46 in the
+owner's counting, builds on
+branch refine/or-round45 based
+at current main
+5fb3193d38ad8903fdc48bd36024af
+6f5c317ff2: OR-286 this
+settlement, OR-287 the
+realistic, OR-288 the base
+gate on current main, OR-289
+the verification family on
+current main, OR-290 the
+chain, OR-291 the closure on
+the closure tree itself.
