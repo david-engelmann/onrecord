@@ -20465,3 +20465,61 @@ Status range stands at
 OR-1..OR-291 with OR-272 and
 OR-273 standing outside it as
 repair records.
+
+OR-292. Repair record,
+appended after the round
+closed, answering CodeRabbit's
+Minor finding at this pull
+request's Step 0, its review
+comment on OR-287's launch
+accounting. OR-287 states
+three launches in substance
+inside the bound of three and
+the bound of three spent. The
+statement does not survive the
+rule standing at OR-275, where
+Round 45's own two detached
+starts of its third launch
+died before the harness
+spawned and stand recorded in
+the words "those starts are
+not launches in substance and
+are not counted". The fourth
+seating's start of
+2026-12-19T12:16:52Z died with
+its supervisor in the device
+wait, the harness never
+spawned, exactly the case the
+rule governs; OR-287's own
+account of that start says it
+"is never a launch in
+substance" while its bound
+sentences count it, and this
+record applies the rule
+throughout, OR-287 itself
+unrewritten. The true
+accounting: two launches in
+substance stand spent of the
+bound of three, launch 1 and
+launch 2, each killed by a
+runtime restart in phase 1 at
+its measured twin state as
+OR-287 records; one launch
+remains within the bound. The
+fourth seating's charge
+allowed it one fresh launch
+and no more, so the seating
+spends no second fresh start;
+the remaining launch passes to
+Round 47 with the completion
+charge, which stands
+unchanged: the realistic NOT
+COMPLETED in Round 46, 0 cells
+claimed from it, the
+uncompleted run at three
+rounds, the round's completed
+cells at 371 in terms. Nothing
+else in OR-287 or OR-291 is
+corrected; their kill states,
+figures, and charges stand as
+written.
