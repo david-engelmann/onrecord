@@ -20087,3 +20087,111 @@ the verification family on
 current main, OR-290 the
 chain, OR-291 the closure on
 the closure tree itself.
+
+OR-287. The realistic, charged
+first among the family by
+OR-286, stands NOT COMPLETED.
+It ran detached and
+checkpointed under the
+supervisor form written fresh
+by the completion lane's first
+seating (realistic_sup45c.py),
+the harness of record the
+md5-verified copy from the
+Round 43 banking,
+realistic24.py at md5
+f7a0c00151cfe413cc577568e1aac4
+8f, under CPython 3.12.14,
+against the banked stable-main
+binary (md5
+dcfc0c0f0f595bbfad77e2f8527cef
+0a, the base gate's pair value
+at OR-288) and the verified
+oracle assembly, its temp root
+inside each launch's directory
+so a kill is measurable from
+the surviving twins. The audit
+red team's detached run,
+launched against its base-tree
+binary in the re-audit's
+course, stands without an
+outcome: its log at 0 bytes
+and no twins surviving in its
+scratch, no figure resting on
+it. This lane's launches, each
+disclosed. Launch 1, spawned
+2026-12-19T08:16:07Z under the
+supervisor's disclosed slot
+exception (its bounded wait of
+900 seconds expired against
+the queue), composed under its
+checkpoints and died with its
+supervisor at about 10:12Z in
+the daemon restart pattern
+that ended the lane's first
+two seatings: its kill state,
+measured from the surviving
+twins, stands equal on both
+sides at 1,234 lines, 308,645
+bytes, md5
+4d54c7c81eca7384ddbf43b480257e
+ae, in phase 1; phases 2 to 4
+never began. Launch 2, spawned
+at 10:39:11Z under the same
+supervisor form after its own
+slot wait expired and the
+device probed genuine in its
+tree, composed under its
+60-second checkpoints across
+the seating boundary (the
+third seating ended while it
+composed; the fourth seating
+adopted it undisturbed) and
+died with its supervisor at
+about 12:15Z in the same
+restart pattern: its kill
+state, measured from the
+surviving twins in its
+retained temp root
+or24-real-rtyc5uf8, stands
+equal on both sides at 1,063
+lines, 265,830 bytes, md5
+0f120852f5976407c094c915b32ba9
+a0, in phase 1; its harness
+log at 0 bytes; phases 2 to 4
+never began. Launch 3, the
+fourth seating's one fresh
+launch under the same form:
+its supervisor started at
+12:16:52Z with the device
+genuine in its tree, its
+bounded slot wait expired at
+12:31:52Z against the queue
+and it proceeded outside the
+hold under the disclosed
+exception, the device then
+probed not genuine in its tree
+from that minute, and the
+runtime restart at about
+14:15Z killed the supervisor
+inside the device wait; the
+harness never spawned, and the
+genuine device stands returned
+in the restart's own tree
+after the supervisor was
+already dead, so launch 3 is
+never a launch in substance.
+No launch reached the
+harness's completed final
+accounting, so no cells are
+claimed from the realistic in
+this round; the furthest reach
+stands at launch 1's 1,234
+lines of phase 1's 2,600. The
+bound of three launches stands
+spent. The realistic's
+completion stands charged to
+Round 47 first among its
+family; the run of uncompleted
+rounds stands at three, Rounds
+44, 45, and 46.
