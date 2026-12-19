@@ -20900,3 +20900,103 @@ reliance, stands authorized,
 and that content delivered
 inside a flagged exec result
 is never executed as code.
+
+OR-295. The realistic stands
+NOT COMPLETED in Round 47, its
+account standing here in the
+family's standing order,
+before the base gate and the
+family, as the charge to this
+round directs. The completion
+stood charged first to this
+round with one launch
+remaining in the bound as
+OR-292 settled the accounting
+and OR-293 left it standing,
+the contracted shape unchanged
+(3,100 cells, 0 splits, the
+twins composing to 2,600 lines
+and 652,833 bytes at md5
+6cba153da883f7b76ad69373719b72
+ac, harness realistic24.py at
+md5
+f7a0c00151cfe413cc577568e1aac4
+8f, verified at this hand at
+OR-297). The round's single
+launch in substance ran: the
+supervisor
+(realistic_sup47.py) started
+at 2026-12-19T21:02:10Z with
+/dev/full verified genuine in
+its own process tree
+(character device 1,7, a write
+failing ENOSPC), its bounded
+wait on the shared build slot
+expired unacquired at 900
+seconds at 21:17:10Z and it
+proceeded outside the hold
+under the disclosed exception,
+the device standing genuine
+again at the launch moment,
+and the harness spawned at
+21:17:10Z under CPython
+3.12.14 against the banked
+stable binary of OR-296 (md5
+daf17aa5317d34515eba0380f33db8
+1b) and the verified oracle
+sources, the supervisor
+checkpointing the twins'
+lines, bytes, and md5 every 60
+seconds to its checkpoint
+file. The twins composed in
+lockstep through the
+checkpoint at
+2026-12-19T22:15:14Z, each
+standing at 1,012 lines and
+253,320 bytes with md5s equal
+at
+2f43e6a703a7e8c8401f4166d22721
+70, no failure recorded and no
+split standing anywhere in the
+composed prefix; a runtime
+restart then killed the
+supervisor and the harness
+together between that
+checkpoint and the next, the
+processes standing absent at
+this hand's probe at 22:16Z,
+and the launch died
+mid-composition with phase 1
+unfinished, the twins' files
+standing as the checkpoint
+last recorded them. The launch
+counts as a launch in
+substance under the contract's
+own rule (it spawned the
+harness and composed for 58
+minutes; the pre-spawn deaths
+the rule excepts are not this
+case), and with it the bound's
+one remaining launch stands
+spent: no second launch stands
+within the bound, and none was
+attempted. 0 of the
+realistic's 3,100 cells are
+claimed for Round 47, the
+family's terms standing at 371
+as OR-297 states them, and the
+completion stands charged
+first to Round 48 in the same
+form, the uncompleted run now
+standing at four rounds (44,
+45, 46, and 47), each
+disclosed in its own record in
+this same form. No cause is
+asserted for the restart
+beyond its standing pattern on
+this box, recorded in the
+attempts ledger; the
+checkpoint file and the twins'
+partial files stand banked in
+the lane's scratch as the
+launch's evidence.
