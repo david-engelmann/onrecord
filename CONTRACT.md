@@ -20569,3 +20569,334 @@ completion charge. Nothing
 else in OR-292 is corrected,
 and OR-292 itself stands as
 written.
+
+OR-294. PR 83 read back whole
+at this hand. PR 83 stands
+closed and merged: opened from
+refine/or-round45 on base
+5fb3193d38ad8903fdc48bd36024af
+6f5c317ff2, seven commits on
+the branch (db84be50, tree
+12922f71, contract 572,234
+bytes; 13f18d13, tree
+b8eb10e2, contract 575,184;
+58846459, tree 81ef28e4,
+contract 577,341; af5a204c,
+tree 567bb94c, contract
+580,287; 09499a99, tree
+d96f1ced, contract 582,399,
+the closure head; 1e54a212,
+tree 4614a13c, contract
+583,956; 3fa70479, tree
+321c0759, contract 585,193,
+the repair head), merged by
+the Trunk merge queue on
+2026-12-19T19:40:46Z as
+ef4879af87acba4c560888093d8cf8
+800be5fbb2, a single-parent
+squash commit on 5fb3193d
+whose tree
+321c075966129aadfe57a50220f318
+50512eb818 is identical to the
+repair head's tree. Main
+stands at the merge commit,
+CONTRACT.md on main measures
+585,193 bytes, the Status
+range reads OR-1 to OR-291
+with OR-291 standing as the
+Round 46 closure record inside
+the range as its last item and
+four repair records standing
+outside it (OR-272, OR-273,
+OR-292, and OR-293), no repair
+outstanding and none open, the
+README carries no rounds line
+and neither does the book, and
+the README's Status section
+carries the docs landing's
+shipped paragraph and no
+rounds sentence. This round
+opens at OR-294. The body
+stands in its final form at
+16,072 chars: the lane's body
+at 15,230 chars as it stood
+after the fifth seating's
+amendments (the banked draft
+at 12,218 chars as opened, the
+Step 0 section appended after
+the appendix with the pair
+solved at offset 12220
+spanning 545, the pair summing
+to the pre-Step-0 length
+12765); the owner's patch then
+corrected the OR-287 bullet
+and the Step 0 position at a
+net +333 chars (the body at
+15,563, the bullet clause at
++69 of it and the two
+pair-figure digit groups
+length-neutral) with the pair
+re-solved at offset 12289
+spanning 545 summing to 12834,
+the patched body read back
+byte-identical by the owner;
+the bot then re-rendered its
+appendix in place, its opening
+marker unmoved at offset
+12289, its span now 664 and
+the pair summing to 12953 (the
+body at 15,682); and the
+owner's gate note then
+recorded that movement on the
+body (the body at 16,072), the
+appendix verified at this hand
+in the final body at offset
+12289 spanning 664, the pair
+summing to 12953. The final
+census of PR 83 stands at 4
+issue comments, 1 review, and
+1 review comment: the Trunk
+note 7871602410 at 227 chars
+in its merged form; the bot
+shell 7871604397; the owner's
+gate record 7873379642 at
+1,772 chars; and the owner's
+enqueue comment 7873381620 (12
+chars, the trunk merge
+command) standing last by
+creation. No separate landing
+comment stands on the PR. The
+Trunk queue PR 84 stands
+closed unmerged. The Round 46
+gate is graded in the open and
+stands CLEAN as discharged on
+the head 3fa70479: spec
+fidelity PASS as discharged
+(its report at 11,909 bytes,
+withheld on one Minor, S-1,
+the realistic's launch-bound
+accounting; its delta PASS at
+6,900 bytes discharging S-1 on
+the repair record OR-292, and
+its second delta PASS at 8,540
+bytes discharging the red
+team's F-2 on the repair
+record OR-293); standards
+APPROVE as discharged (its
+report at 7,388 bytes,
+withheld on S-1 and one
+further Minor, S-2, a
+record-placement Minor owing
+no repair; its deltas clean at
+5,388 and 7,975 bytes); red
+team APPROVE on two Minors
+(its report at 13,065 bytes),
+F-1 the launch accounting at
+the charged head, answered by
+OR-292, and F-2 OR-292's
+attribution of the quoted rule
+to OR-275 where it stands in
+OR-267, answered by OR-293,
+every limb executed at its own
+hand on fresh assemblies with
+the closure pairs reproduced
+exactly and the base gate
+whole at its own hand. The
+CodeRabbit shell 7871604397
+stands settled at its true
+final form at this hand:
+11,828 chars, created
+2026-12-19T17:36:03Z, last
+edited 2026-12-19T19:31:57Z,
+before the merge and not
+edited at or after it, read
+whole at this hand. Its
+course: the review 6425290683
+(COMMENTED at 4,862 chars,
+submitted
+2026-12-19T17:39:31Z) posts
+one actionable comment, the
+inline Minor 4989098088 at
+2,028 chars at the closure
+record, "Correct the
+spent-launch claim", the
+observation accurate (OR-287's
+bound sentences counting a
+start its own account calls
+never a launch in substance),
+answered in the record's
+standing form by the repair
+record OR-292 with OR-287's
+text unrewritten, the
+attribution inside OR-292 then
+corrected by OR-293 on the red
+team's F-2, and the bot's
+inline comment carrying the
+marker "Addressed in commit
+1e54a21" against its finding;
+its walkthrough names the
+round correctly throughout, in
+three rows over CONTRACT.md,
+and names PR 79 as the
+possibly related pull request;
+its final assessment stands
+pinned to
+3fa7047994b8fe72a4629968488551
+354d8fe70f, kind reviewed,
+effort 2 (Simple) at about 10
+minutes, p3, Change type
+Other; its Merge Risk panel
+reads Minimal up to 3fa70 with
+the coverage record naming
+source and covered commit both
+as the head
+3fa7047994b8fe72a4629968488551
+354d8fe70f, kind reviewed, its
+risk note observing that this
+PR appends reconciliation,
+verification, and correction
+records without changing
+product behavior; its
+pre-merge checks stand at 4
+passed in the final form, the
+Title check standing Passed,
+its full details observing
+that the title refers to the
+right file and round but names
+a range stopping one record
+short of the records the PR
+carries, graded on PR 83's
+body face as accurate in
+observation and as the
+standing convention (the title
+follows PR 75's title in form,
+the family span with the
+closure record after it), no
+change owed; its final run
+configuration stands in the
+shell at Run ID
+ce7206f1-7c6c-42f7-8fa8-4ec607
+49d297 over the span
+09499a999ef4197de811a2ebdf6f53
+6b0487ceb3 to
+3fa7047994b8fe72a4629968488551
+354d8fe70f with files selected
+for processing at 1,
+CONTRACT.md, the review
+profile CHILL and the plan
+Advanced, and the review on
+the included allowance with 0
+remaining after it; and its
+final form carries the line
+"No actionable comments were
+generated in the recent
+review." One line reading
+"Addressed in commit" stands
+on the PR, in the bot's own
+inline comment as recorded
+above, and no other such line
+stands anywhere on the PR. The
+Step 0 record in PR 83's body
+stands read back whole at this
+hand: its moment-bounded shell
+figure of 9,115 chars stands
+covered by its express charge
+to this read-back, its true
+final form of 11,828 chars
+read here, its appendix pair
+(offset 12289 spanning 545,
+the pair summing to 12834)
+stood true of the body as the
+owner patched it, the bot's
+re-render then moving the pair
+to offset 12289 spanning 664,
+the pair summing to 12953, as
+the owner's gate note on the
+body records, and the pair
+stands verified at those
+figures in the final body at
+this hand; its dispositions
+stand as the owner's gate
+record left them, the gate
+standing CLEAN as discharged,
+and every other claim in it
+stands confirmed as it reads.
+The owner's Round 46 LANDING
+at 20261219T202500Z and Round
+47 CLAIM at 20261219T202600Z
+name exactly this lane's
+surface (the notices naming
+onrecord stand at 56 in this
+seating's pulled clone, 4,467
+notices enumerated), and
+nothing in any notice flags
+this round's assembled gate
+inputs. No pull request stands
+open on the repo at this hand.
+Checklist item 3 stands
+passing outright, graded whole
+here at the merged base: the
+canonical line (194 chars)
+stands byte-identical at its
+three homes, the repository
+description read live at this
+hand, the README's lede (line
+15 of README.md, the docs
+landing's header block
+standing above it), and the
+package description in
+Cargo.toml (line 5 of
+Cargo.toml). The remaining
+storefront items stand as the
+body states them. Hosted CI
+stands verified at this hand
+on the head 3fa70479: 23 check
+runs at 22 success and 1
+skipped (the Pages deploy,
+skipped as designed), the
+delta axes' earlier count of
+22 runs at 21 success and 1
+skipped standing in their
+reports, runs having appended
+since in the standing way; the
+merge commit's own runs stand
+recorded as they stand at this
+hand, 20 runs at 18 success
+and 2 in progress and none
+failed, no cause asserted
+here. The Round 46 round ran
+in five seatings of its
+completion lane plus its
+repair lane, and this round
+runs in one build lane
+seating, disclosed whole on
+this round's body and in its
+attempts ledger: the lane read
+the coordination notices
+whole, settled PR 83 whole,
+created this round's branch at
+the base, exhausted the
+Codespace course at three
+creates refused on a billing
+disallowance (HTTP 402, out of
+monthly free usage or over
+budget) at
+2026-12-19T20:43:34Z,
+20:43:42Z, and 20:43:50Z, and
+assembled the base tree and
+the oracle tree fresh through
+the API at its own paths, each
+verified blob for blob with
+its computed tree hash equal,
+under the owner's scoped
+ruling that execution of the
+repo's own code and the pinned
+flighttape tree's code,
+assembled fresh through the
+API at the lane's own target
+paths and verified blob for
+blob and mode for mode before
+reliance, stands authorized,
+and that content delivered
+inside a flagged exec result
+is never executed as code.
