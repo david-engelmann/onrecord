@@ -19964,3 +19964,608 @@ paired with storefront README,
 12-chapter mdBook handbook, and
 cargo-deny/wasm32/macOS/OIDC CI
 workflows.
+
+OR-286. Settlement and
+reconciliation. Round 45's
+items OR-274 to OR-279 never
+reached main through a pull
+request of their own. The
+original lane drafted them on
+refine/or-round45 in four
+commits
+(70842873b413968cf0bee4c8d532d
+6022134e4ea,
+1eab7a155de790f0252cc95ba9354e
+637b0e950b,
+05dc46e685a50064ab61e0cf00e1ac
+f91abebece,
+2a7cb90f7583df1b52b5c9bccf6c79
+b68ca9f305, now unreachable
+objects on no ref) and its
+pull request was never opened.
+On 2026-12-10 the feat pull
+request 79
+(antigravity/launch-v0.1.0,
+head 9bd4527cb783 on base
+c248f2014e7d) merged as the
+single-parent squash
+de54ecb66b5aee3c0d92874d548a50
+7302840d59, and its contract
+span carried the round's
+drafted items into main ahead
+of its own feature items
+OR-280 to OR-285. The landing
+stands verified byte for byte
+at this hand: the Round 44
+contract at 553,463 bytes
+(blob d5681729e181) is an
+exact byte prefix of main's
+contract at 568,915 bytes
+(blob
+156acbdbd76dd41fbb59277ac11757
+cbece3733e, tree
+a407e273e18b0c6402de96a59a53b6
+f087ef273d at main
+5fb3193d38ad8903fdc48bd36024af
+6f5c317ff2), main's appended
+span of 15,452 bytes opens
+with the round's drafted span
+of 13,362 bytes identical to
+the banked closure draft, and
+the feature span of 2,090
+bytes stands behind it. No
+gate stood in that course: no
+round pull request, no reviews
+seated, no gate record, until
+the owner read the merged pull
+requests 77 and 79 as the
+round's own, posted a
+disclosure on PR 77 (comment
+7862740565, 788 chars), and
+the error surfaced. PR 77 is
+the docs pull request
+(antigravity/launch-perfection
+, merged 2026-12-03 as
+49673fcf1ccd164dafbdbc3e8877cc
+880cbf733f), not the round's;
+the owner's corrections stand
+on it (comments 7862888260 at
+654 chars and 7863245003 at
+580 chars) and the owner's
+gate record for Round 45 as it
+landed stands on PR 79
+(comment 7863244674, 1,714
+chars). The three reviews then
+ran as the owner's post-hoc
+re-audit of the landed round,
+reports at or45-reviews: spec
+fidelity REPAIR (12,724 bytes)
+on one Critical against the
+audit's premise and one Major
+on the numbering collision;
+standards REPAIR (7,681 bytes)
+on two Majors of process and
+identification and one Minor;
+red team REPAIR (12,723 bytes)
+on two Majors of process and
+identification, no Critical,
+with every substantive limb of
+the round executed or verified
+at its own hand and passing.
+OR-279 stands unrewritten and
+this record corrects its one
+false sentence: PR 77 does not
+carry the round to the owner;
+the round landed inside PR
+79's squash and its reviews
+are the re-audit named above.
+OR-275's account stands true
+as landed: the realistic
+stands NOT COMPLETED in Round
+45, no launch of its three
+completed, 0 cells claimed,
+and its completion stands
+charged to this round first,
+taken up at OR-287. The last
+range statement on main is
+OR-279's (OR-1 to OR-279, with
+OR-272 and OR-273 standing
+outside it as repair records);
+OR-280 to OR-285 stand
+appended behind it carrying no
+range statement of their own.
+This round, Round 46 in the
+owner's counting, builds on
+branch refine/or-round45 based
+at current main
+5fb3193d38ad8903fdc48bd36024af
+6f5c317ff2: OR-286 this
+settlement, OR-287 the
+realistic, OR-288 the base
+gate on current main, OR-289
+the verification family on
+current main, OR-290 the
+chain, OR-291 the closure on
+the closure tree itself.
+
+OR-287. The realistic, charged
+first among the family by
+OR-286, stands NOT COMPLETED.
+It ran detached and
+checkpointed under the
+supervisor form written fresh
+by the completion lane's first
+seating (realistic_sup45c.py),
+the harness of record the
+md5-verified copy from the
+Round 43 banking,
+realistic24.py at md5
+f7a0c00151cfe413cc577568e1aac4
+8f, under CPython 3.12.14,
+against the banked stable-main
+binary (md5
+dcfc0c0f0f595bbfad77e2f8527cef
+0a, the base gate's pair value
+at OR-288) and the verified
+oracle assembly, its temp root
+inside each launch's directory
+so a kill is measurable from
+the surviving twins. The audit
+red team's detached run,
+launched against its base-tree
+binary in the re-audit's
+course, stands without an
+outcome: its log at 0 bytes
+and no twins surviving in its
+scratch, no figure resting on
+it. This lane's launches, each
+disclosed. Launch 1, spawned
+2026-12-19T08:16:07Z under the
+supervisor's disclosed slot
+exception (its bounded wait of
+900 seconds expired against
+the queue), composed under its
+checkpoints and died with its
+supervisor at about 10:12Z in
+the daemon restart pattern
+that ended the lane's first
+two seatings: its kill state,
+measured from the surviving
+twins, stands equal on both
+sides at 1,234 lines, 308,645
+bytes, md5
+4d54c7c81eca7384ddbf43b480257e
+ae, in phase 1; phases 2 to 4
+never began. Launch 2, spawned
+at 10:39:11Z under the same
+supervisor form after its own
+slot wait expired and the
+device probed genuine in its
+tree, composed under its
+60-second checkpoints across
+the seating boundary (the
+third seating ended while it
+composed; the fourth seating
+adopted it undisturbed) and
+died with its supervisor at
+about 12:15Z in the same
+restart pattern: its kill
+state, measured from the
+surviving twins in its
+retained temp root
+or24-real-rtyc5uf8, stands
+equal on both sides at 1,063
+lines, 265,830 bytes, md5
+0f120852f5976407c094c915b32ba9
+a0, in phase 1; its harness
+log at 0 bytes; phases 2 to 4
+never began. Launch 3, the
+fourth seating's one fresh
+launch under the same form:
+its supervisor started at
+12:16:52Z with the device
+genuine in its tree, its
+bounded slot wait expired at
+12:31:52Z against the queue
+and it proceeded outside the
+hold under the disclosed
+exception, the device then
+probed not genuine in its tree
+from that minute, and the
+runtime restart at about
+14:15Z killed the supervisor
+inside the device wait; the
+harness never spawned, and the
+genuine device stands returned
+in the restart's own tree
+after the supervisor was
+already dead, so launch 3 is
+never a launch in substance.
+No launch reached the
+harness's completed final
+accounting, so no cells are
+claimed from the realistic in
+this round; the furthest reach
+stands at launch 1's 1,234
+lines of phase 1's 2,600. The
+bound of three launches stands
+spent. The realistic's
+completion stands charged to
+Round 47 first among its
+family; the run of uncompleted
+rounds stands at three, Rounds
+44, 45, and 46.
+
+OR-288. The base gate ran
+whole on current main, on the
+assembly staged fresh through
+the API at the second
+seating's hand and used at
+this hand: 137 blobs, each
+verified by its recomputed git
+blob SHA-1 with its mode
+preserved from the tree
+entries, and the assembled
+tree's computed hash equal to
+the API tree
+a407e273e18b0c6402de96a59a53b6
+f087ef273d at main
+5fb3193d38ad8903fdc48bd36024af
+6f5c317ff2. The disclosed
+course: three Codespaces
+create attempts for this repo
+at this hand were each refused
+with HTTP 402, the account out
+of monthly free usage or over
+its Codespaces budget, the
+bound of three exhausted, and
+the local course under the
+shared build slot stands as
+the round's course; the build
+runner's bounded slot wait of
+900 seconds expired unacquired
+against the queue ahead of it
+and the builds proceeded
+outside the hold under the
+disclosed exception. The
+provenance pair stands equal
+at
+dcfc0c0f0f595bbfad77e2f8527cef
+0a at this lane's target path,
+the binary at 8,836,248 bytes,
+the value build-path scoped
+and the contracted property
+the pair's equality; the
+stable binary stands banked at
+the same md5 with mode 755.
+Clippy with warnings denied
+stands at exit 0 and cargo fmt
+--check at exit 0. The test
+leg's first run, at the second
+seating, died at its RUN line
+in the daemon restart that
+ended that seating and left no
+outcome; the leg ran whole
+again at this hand in a runner
+copying the gate runner's own
+test-leg block, its bounded
+slot wait likewise expired
+unacquired, /dev/full probed
+genuine (character device 1,7,
+writes failing with ENOSPC) in
+the runner's own process tree
+before the leg ran, and cargo
+test stands at exit 0 with 75
+passed and 0 failed, as 51
+store and 19 streams and 4
+cli-extras and 1 mcp with the
+lib, bin, and doc suites at 0,
+over seven result lines, the
+counts counted from the run's
+full output at this hand (the
+gate runner's own counting
+pass carries a latent
+single-group defect, recorded
+in the lane's attempts ledger,
+and no figure rests on it).
+The two added suites are the
+feat pull request 79 landing's
+own test growth, and the gate
+states current main's figures
+exactly as they stand.
+
+OR-289. The verification
+family ran whole on current
+main, on the verified
+assemblies. The battery of
+record, battery24.py at md5
+e8d3e838593ac55bd7a19bf56bee6b
+9d, ran in the Round 44 run
+form (its temp root at a
+scratch directory, its output
+captured, the device probed
+genuine in the runner's own
+tree) against the banked
+stable-main binary: 55 cells
+at 0 splits under CPython
+3.12.14, and 55 cells at
+exactly the standing nine
+stream-finalization splits
+under CPython 3.14.10
+(check1-8191-full1,
+check1-8191-pipe1,
+check1-8192-full1,
+check1-8192-pipe1,
+check1-8193-full1,
+check1-8193-pipe1,
+reroute-8192-closed2-full1,
+reroute-8193-closed2-full1,
+capacity-closed2-full1), the
+nine standing cell for cell as
+at OR-277. The battery stands
+sensitive to its run form,
+disclosed here in the standing
+way: this lane's first
+launches in another form (the
+family runner's battery leg
+without the form's temp root)
+split the same 11 cells under
+both interpreters
+(refusal2-8191-full2,
+refusal2-8191-pipe2,
+refusal2-8192-full2,
+refusal2-8192-pipe2,
+refusal2-8193-full2,
+refusal2-8193-pipe2,
+check1-8191-full1,
+check1-8191-pipe1,
+reroute-8191-closed2-full1,
+capacity-full2,
+capacity-pipe2), the Rust side
+at exit 120 against the
+oracle's 1 on the full-device
+cells, and no figure is
+counted from those runs. The
+pin suite ran on the verified
+pin assembly (the pinned
+flighttape commit
+74a83298aeb31c82e62b9fb0c613f5
+bc8600799e, 50 blobs, computed
+tree hash equal to
+afd4d7d13520411e003762548fc790
+82a1b9cf6e): 241 passed, 0
+failed, over exactly 19 result
+lines, the first line at 3, at
+exit 0. The golden stands by
+the digest alone (OR-151): the
+pin tree's fixture
+tests/fixtures/claude_session_
+synthetic.jsonl at 1,661 bytes
+converted at exit 0 to a tape
+of 1,663 bytes, the digest
+command printed
+cc9c4e01fca418dcc33114caf75fae
+1f6bf0d401f297b5d61f6776903fa9
+55a3, and verify against it
+exited 0 with the digest
+matching; no file of 1,663
+bytes stands in the pin tree,
+whose only 1,661-byte blob is
+the fixture itself. Items 6
+and 7 ran whole on current
+main: the installed binary at
+732,824 bytes; the README
+example's add printed
+claim-2946b699934e0f6b, its
+get view at 719 bytes
+byte-identical to the README's
+printed view, and check
+printed the record is sound.
+The budget constants stand at
+src/store.rs lines 32 and 34
+as BUDGET_READ (990, 988) and
+BUDGET_READ_NARROW (989, 987),
+read from the verified main
+assembly. The rounds-line scan
+ran in the standing form over
+the main assembly: 130 text
+blobs read, 7 binary media
+excepted
+(docs/assets/social-card.png,
+docs/media/demo-poster.png,
+docs/media/demo.gif,
+docs/media/icon.png,
+docs/media/money-shot.gif,
+docs/media/social-card-dark.pn
+g,
+docs/media/social-card.png),
+and no rounds line stands
+anywhere in the repo's public
+text outside CONTRACT.md. The
+family's total stands at 371
+in terms (75 cargo + 55
+battery + 241 pin), the
+realistic's cells standing in
+their own right at OR-287.
+
+OR-290. Round 46's chain
+stands at four commits on
+refine/or-round45 over base
+5fb3193d38ad8903fdc48bd36024af
+6f5c317ff2:
+db84be50d1411c4627517bedaf0c1d
+0bc57d0a09, tree 12922f71,
+contract 572,234 bytes
+(OR-286, the settlement and
+reconciliation);
+13f18d13fa6d167e762ed0b18b03c9
+2f77102a14, tree b8eb10e2,
+contract 575,184 (OR-287, the
+realistic);
+588464592a8b56e58618c02ccea0ee
+99a8bb9fe6, tree 81ef28e4,
+contract 577,341 (OR-288, the
+base gate on current main);
+af5a204cdaf8cb0de7a2545b30f86c
+bf869cdcef, tree 567bb94c,
+contract 580,287 (OR-289, the
+verification family on current
+main). Each commit carries
+CONTRACT.md alone as an exact
+byte-prefix append with the
+Signed-off-by trailer exactly
+once, its tree asserted before
+the ref moved and read back
+after. The closure gate runs
+next on the closure tree
+itself, the base tree carrying
+this round's six records, on
+both assemblies in the
+standing form, the staged tree
+and the API extraction, and
+its outcome stands in the
+closure record that follows as
+the Status range's last item.
+
+OR-291. Round 46 closes. The
+closure gate ran whole on the
+closure tree itself on both
+assemblies, the staged tree
+and the API extraction,
+CLOSURE_GATE_OK standing on
+each: the closing pairs stand
+equal within each target at
+ed92964198bb94da88eadb3cf8d6a3
+82 on the staged tree and
+deac3848bb37da9606b3936bfc4580
+c6 on the API extraction, the
+pair values build-path scoped;
+cargo 75 as 51 store and 19
+streams and 4 cli-extras and 1
+mcp at exit 0 on each
+assembly; clippy with warnings
+denied and cargo fmt --check
+at exit 0 on each; the battery
+at 55 cells and 0 splits under
+CPython 3.12.14 on each;
+/dev/full probed genuine
+(character device 1,7, writes
+failing with ENOSPC) in each
+gate's own tree before any
+device-dependent figure was
+counted; the codepoint scan of
+the closure contract at 0 em
+dashes and 0 en dashes with
+its planted control counted
+first at 1 and 1. The pull
+request opened on this branch
+carries the round to the owner
+for the three reviews. The
+Status range stands at
+OR-1..OR-291 with OR-272 and
+OR-273 standing outside it as
+repair records.
+
+OR-292. Repair record,
+appended after the round
+closed, answering CodeRabbit's
+Minor finding at this pull
+request's Step 0, its review
+comment on OR-287's launch
+accounting. OR-287 states
+three launches in substance
+inside the bound of three and
+the bound of three spent. The
+statement does not survive the
+rule standing at OR-275, where
+Round 45's own two detached
+starts of its third launch
+died before the harness
+spawned and stand recorded in
+the words "those starts are
+not launches in substance and
+are not counted". The fourth
+seating's start of
+2026-12-19T12:16:52Z died with
+its supervisor in the device
+wait, the harness never
+spawned, exactly the case the
+rule governs; OR-287's own
+account of that start says it
+"is never a launch in
+substance" while its bound
+sentences count it, and this
+record applies the rule
+throughout, OR-287 itself
+unrewritten. The true
+accounting: two launches in
+substance stand spent of the
+bound of three, launch 1 and
+launch 2, each killed by a
+runtime restart in phase 1 at
+its measured twin state as
+OR-287 records; one launch
+remains within the bound. The
+fourth seating's charge
+allowed it one fresh launch
+and no more, so the seating
+spends no second fresh start;
+the remaining launch passes to
+Round 47 with the completion
+charge, which stands
+unchanged: the realistic NOT
+COMPLETED in Round 46, 0 cells
+claimed from it, the
+uncompleted run at three
+rounds, the round's completed
+cells at 371 in terms. Nothing
+else in OR-287 or OR-291 is
+corrected; their kill states,
+figures, and charges stand as
+written.
+
+OR-293. Repair record,
+appended after the round
+closed, answering the red
+team's finding F-2 at this
+round's gate. OR-292 states
+the rule it applies as the
+rule standing at OR-275, where
+Round 45's own two detached
+starts of its third launch
+died before the harness
+spawned. The attribution is
+wrong in its particulars, and
+this record corrects the
+attribution only. The quoted
+words "those starts are not
+launches in substance and are
+not counted" stand in OR-267,
+in that item's own realistic
+account, where two detached
+starts of that round's third
+launch died before the harness
+spawned, their supervisors'
+own first writes refused in
+the same write-fault wave; the
+circumstance is OR-267's own.
+OR-275's words "never a launch
+in substance" govern a
+different start, that item's
+own launch 1's first seating,
+killed inside its wait before
+the relaunch that spawned the
+harness. The rule is real, the
+quotation verbatim, and its
+application to OR-287's launch
+3 stands; the accounting
+OR-292 establishes stands
+unchanged, two launches in
+substance spent and one
+remaining within the bound,
+the remaining launch passing
+to Round 47 with the
+completion charge. Nothing
+else in OR-292 is corrected,
+and OR-292 itself stands as
+written.
