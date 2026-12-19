@@ -20273,3 +20273,117 @@ feat pull request 79 landing's
 own test growth, and the gate
 states current main's figures
 exactly as they stand.
+
+OR-289. The verification
+family ran whole on current
+main, on the verified
+assemblies. The battery of
+record, battery24.py at md5
+e8d3e838593ac55bd7a19bf56bee6b
+9d, ran in the Round 44 run
+form (its temp root at a
+scratch directory, its output
+captured, the device probed
+genuine in the runner's own
+tree) against the banked
+stable-main binary: 55 cells
+at 0 splits under CPython
+3.12.14, and 55 cells at
+exactly the standing nine
+stream-finalization splits
+under CPython 3.14.10
+(check1-8191-full1,
+check1-8191-pipe1,
+check1-8192-full1,
+check1-8192-pipe1,
+check1-8193-full1,
+check1-8193-pipe1,
+reroute-8192-closed2-full1,
+reroute-8193-closed2-full1,
+capacity-closed2-full1), the
+nine standing cell for cell as
+at OR-277. The battery stands
+sensitive to its run form,
+disclosed here in the standing
+way: this lane's first
+launches in another form (the
+family runner's battery leg
+without the form's temp root)
+split the same 11 cells under
+both interpreters
+(refusal2-8191-full2,
+refusal2-8191-pipe2,
+refusal2-8192-full2,
+refusal2-8192-pipe2,
+refusal2-8193-full2,
+refusal2-8193-pipe2,
+check1-8191-full1,
+check1-8191-pipe1,
+reroute-8191-closed2-full1,
+capacity-full2,
+capacity-pipe2), the Rust side
+at exit 120 against the
+oracle's 1 on the full-device
+cells, and no figure is
+counted from those runs. The
+pin suite ran on the verified
+pin assembly (the pinned
+flighttape commit
+74a83298aeb31c82e62b9fb0c613f5
+bc8600799e, 50 blobs, computed
+tree hash equal to
+afd4d7d13520411e003762548fc790
+82a1b9cf6e): 241 passed, 0
+failed, over exactly 19 result
+lines, the first line at 3, at
+exit 0. The golden stands by
+the digest alone (OR-151): the
+pin tree's fixture
+tests/fixtures/claude_session_
+synthetic.jsonl at 1,661 bytes
+converted at exit 0 to a tape
+of 1,663 bytes, the digest
+command printed
+cc9c4e01fca418dcc33114caf75fae
+1f6bf0d401f297b5d61f6776903fa9
+55a3, and verify against it
+exited 0 with the digest
+matching; no file of 1,663
+bytes stands in the pin tree,
+whose only 1,661-byte blob is
+the fixture itself. Items 6
+and 7 ran whole on current
+main: the installed binary at
+732,824 bytes; the README
+example's add printed
+claim-2946b699934e0f6b, its
+get view at 719 bytes
+byte-identical to the README's
+printed view, and check
+printed the record is sound.
+The budget constants stand at
+src/store.rs lines 32 and 34
+as BUDGET_READ (990, 988) and
+BUDGET_READ_NARROW (989, 987),
+read from the verified main
+assembly. The rounds-line scan
+ran in the standing form over
+the main assembly: 130 text
+blobs read, 7 binary media
+excepted
+(docs/assets/social-card.png,
+docs/media/demo-poster.png,
+docs/media/demo.gif,
+docs/media/icon.png,
+docs/media/money-shot.gif,
+docs/media/social-card-dark.pn
+g,
+docs/media/social-card.png),
+and no rounds line stands
+anywhere in the repo's public
+text outside CONTRACT.md. The
+family's total stands at 371
+in terms (75 cargo + 55
+battery + 241 pin), the
+realistic's cells standing in
+their own right at OR-287.
