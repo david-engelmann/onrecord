@@ -20523,3 +20523,49 @@ else in OR-287 or OR-291 is
 corrected; their kill states,
 figures, and charges stand as
 written.
+
+OR-293. Repair record,
+appended after the round
+closed, answering the red
+team's finding F-2 at this
+round's gate. OR-292 states
+the rule it applies as the
+rule standing at OR-275, where
+Round 45's own two detached
+starts of its third launch
+died before the harness
+spawned. The attribution is
+wrong in its particulars, and
+this record corrects the
+attribution only. The quoted
+words "those starts are not
+launches in substance and are
+not counted" stand in OR-267,
+in that item's own realistic
+account, where two detached
+starts of that round's third
+launch died before the harness
+spawned, their supervisors'
+own first writes refused in
+the same write-fault wave; the
+circumstance is OR-267's own.
+OR-275's words "never a launch
+in substance" govern a
+different start, that item's
+own launch 1's first seating,
+killed inside its wait before
+the relaunch that spawned the
+harness. The rule is real, the
+quotation verbatim, and its
+application to OR-287's launch
+3 stands; the accounting
+OR-292 establishes stands
+unchanged, two launches in
+substance spent and one
+remaining within the bound,
+the remaining launch passing
+to Round 47 with the
+completion charge. Nothing
+else in OR-292 is corrected,
+and OR-292 itself stands as
+written.
