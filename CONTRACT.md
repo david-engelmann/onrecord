@@ -21207,3 +21207,81 @@ pin tests here), the
 realistic's 3,100 cells
 standing apart at OR-295 under
 its own accounting.
+
+OR-298. Round 47's chain
+stands at four commits on
+refine/or-round47 over base
+ef4879af87acba4c560888093d8cf8
+800be5fbb2:
+55ea7098838779c051ff688c89f6ee
+2134621fd0, tree 76fb4211,
+contract 594,299 bytes
+(OR-294, the settlement);
+ddff807e666073c06d8edbb86e9c93
+033b9b1fb4, tree d4743197,
+contract 596,980 (OR-295, the
+realistic);
+47e08ddc053ed237bcbfe20f41d6a5
+37a77339f8, tree 417a499f,
+contract 599,753 (OR-296, the
+base gate on the merged base);
+6d6120b105191021168566f327cf5c
+aac8cacadd, tree efa05ee4,
+contract 602,613 (OR-297, the
+verification family on current
+main). Each commit carries
+CONTRACT.md alone as an exact
+byte-prefix append with the
+Signed-off-by trailer exactly
+once, its tree asserted before
+the ref moved and read back
+after. The closure gate runs
+next on the closure tree
+itself, the base tree carrying
+this round's six records, on
+both assemblies in the
+standing form, the staged tree
+and the API extraction, and
+its outcome stands in the
+closure record that follows as
+the Status range's last item.
+
+OR-299. Round 47 closes. The
+closure gate ran whole on the
+closure tree itself on both
+assemblies, the staged tree
+and the API extraction,
+CLOSURE_GATE_OK standing on
+each: the closing pairs stand
+equal within each target at
+ec1151bca2a9cdd78149817e8bd478
+27 on the staged tree and
+57970961ef932b49cd698e07e07ca6
+22 on the API extraction, the
+pair values build-path scoped;
+cargo 75 as 51 store and 19
+streams and 4 cli-extras and 1
+mcp at exit 0 on each
+assembly; clippy with warnings
+denied and cargo fmt --check
+at exit 0 on each; the battery
+at 55 cells and 0 splits under
+CPython 3.12.14 on each;
+/dev/full probed genuine
+(character device 1,7, writes
+failing with ENOSPC) in each
+gate's own tree before any
+device-dependent figure was
+counted; the codepoint scan of
+the closure contract at 0 em
+dashes and 0 en dashes with
+its planted control counted
+first at 1 and 1. The pull
+request opened on this branch
+carries the round to the owner
+for the three reviews. The
+Status range stands at
+OR-1..OR-299 with OR-272,
+OR-273, OR-292, and OR-293
+standing outside it as repair
+records.
