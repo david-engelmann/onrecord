@@ -22765,3 +22765,74 @@ Round 50 outside any bound,
 and the round's completed
 cells stand at 371 in terms.
 Round 50 opens at OR-313.
+
+OR-313. Repair record,
+appended after the round
+closed, answering the red
+team's finding F-1 at this
+round's gate. OR-308 states
+that the realistic launches'
+checkpoint md5s agree at all
+22 distinct line counts
+sampled by two or more of the
+round's launches, and the same
+figure stands in the round's
+attempts ledger and in the
+pull request body's realistic
+account. Recounted at this
+record's own hand from the
+banked checkpoint files of the
+round's three launches, the
+sentence does not survive as
+written. Counted arm by arm,
+the rust arm's checkpoints
+share 22 distinct line counts
+across two or more launches,
+the md5s agreeing at every one
+of them with zero
+disagreements, and the python
+arm's checkpoints share 31
+distinct line counts across
+two or more launches, likewise
+with zero disagreements; the
+22 of OR-308's sentence is
+exactly the rust arm's
+shared-count total and no
+more. Counted the red team's
+two ways over the same files,
+a count at which both arms
+stand together in one
+checkpoint gives 16 distinct
+line counts sampled by two or
+more launches, the pairwise
+sharings standing at 8, 5, and
+5, and either arm's entry at a
+count counting as sampling it
+gives 39. The agreement the
+sentence supports stands true
+at every shared count under
+every counting: no md5
+disagrees at any count any two
+of the launches share, and the
+700-line figure stands as
+OR-308 states it in both
+launches that sampled it. No
+cell, launch, or round total
+rests on the corrected figure.
+OR-308's sentence stands
+corrected by this record to
+the per-arm form, 22 shared
+counts on the rust arm and 31
+on the python arm, each with
+zero disagreements, in the
+contract, in the attempts
+ledger, and in the body alike;
+OR-308 itself stands
+unrewritten. Nothing else is
+corrected: the realistic's
+verdict for Round 49 stands
+NOT COMPLETED with 0 cells
+claimed, and its completion
+stands charged first to Round
+50 outside any bound, in the
+same form.
