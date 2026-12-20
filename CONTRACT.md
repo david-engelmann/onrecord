@@ -22310,3 +22310,124 @@ reliance, stands authorized,
 and that content delivered
 inside a flagged exec result
 is never executed as code.
+
+OR-308. The realistic's
+completion stands charged
+first in this round, outside
+any bound, before every other
+family, and it stands NOT
+COMPLETED for the seventh
+consecutive round: it claims 0
+cells in this round, and its
+completion is charged first to
+Round 50, outside any bound,
+in the standing words of
+OR-281 and its successors. The
+round's completed cells stand
+at 371 in terms (75 cargo plus
+55 battery plus 241 pin), the
+realistic's 3,100 not among
+them. The course of the
+attempt in this round stands
+as follows. The harness stands
+md5-verified at this hand
+(realistic24.py at md5
+f7a0c00151cfe413cc577568e1aac4
+8f), run under its standing
+supervisor form at this lane's
+own paths: the supervisor
+verified /dev/full genuine in
+its own process tree before
+each launch, took the shared
+build slot inside its bounded
+wait at each launch, and ran
+the harness under CPython
+3.12.14 against the banked
+stable binary of OR-309's gate
+(md5
+b69a75f875fd8b56b39a40781fb0c4
+9e), the launches standing
+outside the exhausted bound of
+three as charged, each launch
+and its outcome disclosed here
+and in the attempts ledger
+exactly. Launch 1 spawned at
+2026-12-20T09:13:13Z and
+composed 73 minutes before a
+service restart killed it in
+phase 1 at about 10:26Z, its
+last checkpoint at 1,168 lines
+at md5
+1c4200b3082e38048e45b66e0965a0
+58 and the twins on disk at
+1,169 lines and 292,739 bytes
+each at md5
+2b1226edfc86f232416638d36efc82
+13, exactly equal. Launch 2
+spawned at
+2026-12-20T10:35:23Z and
+composed 89 minutes before a
+service restart killed it in
+phase 1 at about 12:04Z, its
+last checkpoint at 1,328 lines
+at md5
+ac963951825a3363d2e0c877023703
+e5 and the twins on disk at
+1,348 lines and 337,593 bytes
+each at md5
+1d4e7498e8475c637426c199994cc2
+ae, exactly equal. Launch 3
+spawned at
+2026-12-20T12:06:04Z and
+composed 147 minutes, the
+longest launch of the round,
+before a service restart
+killed it in phase 1 at about
+14:33Z, its last checkpoint at
+1,992 lines at md5
+9658eac4d4321731abb46cfc205a6b
+e7 and the twins on disk at
+1,999 rust lines and 501,430
+bytes at md5
+c86d10c802c137fac79fc26029f441
+83 and 1,998 python lines and
+501,172 bytes at md5
+01d0fd66d269d7fc1ff227f805a5fe
+e3, the python twin one line
+behind at the kill. No failure
+of the run itself stands
+anywhere in the round: no
+failure or split in any
+composed prefix of any launch,
+the twins standing exactly
+equal at every checkpoint
+where both arms had reached
+the same count, and the
+checkpoint md5s agreeing at
+all 22 distinct line counts
+sampled by two or more of the
+round's launches, the 700-line
+figure
+(1a9cf22d83db7a86874323f3b2373
+94a) agreeing with Round 48's
+cross-round figure in both
+launches that sampled it; the
+1,153-line count was sampled
+by no launch this round, Round
+48's figure standing from its
+own launches uncontradicted.
+The cause in each case is the
+environment's restart cadence,
+which on this day gave windows
+of about 142, 98, and 149
+minutes against a composition
+whose pace decays under the
+box's shared load from about
+50 lines a minute to single
+digits; phase 2 never stood
+reached in any launch, and no
+cell of the 3,100 is claimed
+on partial composition, per
+the charge. The uncompleted
+run stands at seven rounds,
+Rounds 43 to 49.
