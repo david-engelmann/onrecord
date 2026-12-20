@@ -21285,3 +21285,53 @@ OR-1..OR-299 with OR-272,
 OR-273, OR-292, and OR-293
 standing outside it as repair
 records.
+
+OR-300. Repair record,
+appended after the round
+closed, answering the red
+team's finding F-1 at this
+round's gate. OR-295 states
+the realistic's run of
+uncompleted rounds at four,
+Rounds 44, 45, 46, and 47,
+carrying forward the
+enumeration OR-287 first
+stated and OR-292 repeated.
+The enumeration drops Round
+43, and the contract's own
+verdicts make the consecutive
+run five. OR-260 records the
+realistic NOT COMPLETED at
+Round 43, its bound of three
+launches spent whole without a
+completion. OR-267, closing
+Round 44's realistic account,
+states in terms that Rounds 43
+and 44 both stand uncompleted,
+and OR-271 closes Round 44 on
+that account. OR-275 records
+Round 45 not completed, OR-287
+records Round 46 not
+completed, and OR-295 records
+Round 47 not completed. No
+sentence in this contract
+rebases the run, defines it
+from Round 44, or excludes
+Round 43 from it. The
+corrected run stands at five
+rounds: 43, 44, 45, 46, and
+47. OR-287's enumeration, as
+OR-292 repeated it and OR-295
+carried it forward, stands
+corrected by this record;
+OR-287, OR-292, and OR-295
+themselves stand unrewritten.
+Nothing else is corrected: the
+realistic's verdict for Round
+47 stands NOT COMPLETED with 0
+cells claimed, the bound of
+three launches stands
+exhausted as OR-295 accounts
+it, and the completion stands
+charged first to Round 48 in
+the same form.
