@@ -22528,3 +22528,109 @@ verified and the computed tree
 hash equal, its sources the
 battery's and the realistic's
 Python arm.
+
+OR-310. The verification
+family stands whole at this
+hand on this round's
+assemblies, its arms run
+against the banked stable
+binary of OR-309's gate (md5
+b69a75f875fd8b56b39a40781fb0c4
+9e) and the oracle sources
+assembled fresh through the
+API in OR-309's account, every
+figure at this lane's own
+hand. The differential
+battery: 55 cells (39 stream
+cells and 16 budget cells)
+under CPython 3.12.14, the
+oracle's interpreter of
+record, with 0 failures and 0
+splits, the arm exiting 0;
+under CPython 3.14.10 the same
+55 cells with 0 failures and
+exactly nine splits, named
+check1-8191-full1,
+check1-8191-pipe1,
+check1-8192-full1,
+check1-8192-pipe1,
+check1-8193-full1,
+check1-8193-pipe1,
+reroute-8192-closed2-full1,
+reroute-8193-closed2-full1,
+and capacity-closed2-full1,
+the standing nine of OR-297
+and OR-304, each a
+device-message case whose
+wording differs by interpreter
+version in the expected way,
+the Rust arm and the Python
+arm under 3.12 agreeing on all
+55 cells. The battery harness
+stands md5-verified at this
+hand (battery24.py at md5
+e8d3e838593ac55bd7a19bf56bee6b
+9d), and each arm ran in a
+process tree verified genuine
+for /dev/full before its cells
+counted. The pinned flighttape
+suite: the pin tree
+afd4d7d13520411e003762548fc790
+82a1b9cf6e at commit
+74a83298aeb31c82e62b9fb0c613f5
+bc8600799e assembled fresh
+through the API at this lane's
+own path (50 blobs, each
+fetched blob's recomputed hash
+equal, the computed tree hash
+equal), cargo test exits 0 at
+241 passed and 0 failed over
+exactly 19 result lines, the
+first line standing at 3
+passed, the standing shape of
+the pin's suite. The golden:
+the fixture
+tests/fixtures/claude_session_
+synthetic.jsonl (1,661 bytes)
+in the pin tree converts at
+this hand to a tape of 1,663
+bytes digesting to
+cc9c4e01fca418dcc33114caf75fae
+1f6bf0d401f297b5d61f6776903fa9
+55a3, and the installed
+converter's verify against
+that digest exits 0; the
+digest alone is the golden's
+identity, per OR-151. Items 6
+and 7 stand whole at this
+hand: cargo install of the
+base assembly exits 0 and the
+installed binary measures
+732,824 bytes; the README's
+printed add prints
+claim-2946b699934e0f6b and
+exits 0, the printed get view
+measures 719 bytes and stands
+byte-identical to the README's
+printed view, and check exits
+0 printing that the record is
+sound, the three figures at
+their standing values. The
+rounds-line scan over the base
+assembly stands at 130 text
+blobs scanned with 7 binary
+media blobs excepted and no
+rounds sentence standing
+anywhere, the only occurrences
+of the word outside
+CONTRACT.md being technical
+(rounding modes in the emitter
+and the store's module note
+naming Rounds 1 and 2); the
+README's lede stands as the
+storefront sentence, its third
+home, graded whole in OR-307
+with the settlement, the
+standing placement. The
+storefront items otherwise
+stand as the body states them.
