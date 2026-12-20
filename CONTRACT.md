@@ -21335,3 +21335,284 @@ exhausted as OR-295 accounts
 it, and the completion stands
 charged first to Round 48 in
 the same form.
+
+OR-301. PR 85 read back whole
+at this hand. PR 85 stands
+closed and merged: opened from
+refine/or-round47 on base
+ef4879af87acba4c560888093d8cf8
+800be5fbb2, six commits on the
+branch (55ea7098, tree
+76fb4211, contract 594,299
+bytes; ddff807e, tree
+d4743197, contract 596,980;
+47e08ddc, tree 417a499f,
+contract 599,753; 6d6120b1,
+tree efa05ee4, contract
+602,613; cc1ac40e, tree
+58814f10, contract 604,726,
+the closure head; 1c1cc6d7,
+tree b3b3f3b1, contract
+606,071, the repair head),
+merged by the Trunk merge
+queue on 2026-12-20T01:29:21Z
+as
+ea58b0747ca4d061d569ffff642727
+7a40aa5069, a single-parent
+squash commit on ef4879af
+whose tree
+b3b3f3b16be2cc40daacb8f7e47fd3
+9e3f2c7a23 is identical to the
+repair head's tree. Main
+stands at the merge commit,
+CONTRACT.md on main measures
+606,071 bytes, the Status
+range reads OR-1 to OR-299
+with OR-299 standing as the
+Round 47 closure record inside
+the range as its last item and
+five repair records standing
+outside it (OR-272, OR-273,
+OR-292, OR-293, and OR-300),
+no repair outstanding and none
+open, the README carries no
+rounds line and neither does
+the book. This round opens at
+OR-301. The body stands in its
+final form at 15,422 chars:
+the lane's body at 15,062
+chars after its Step 0 append
+(the appendix at offset 12101
+spanning 447, the pair summing
+to the pre-Step-0 length
+12548, the authored Step 0
+section after the appendix);
+the bot then re-rendered its
+appendix in place after the
+repair push, its opening
+marker unmoved at offset
+12101, its span now 610 (the
+body at 15,225); and the
+owner's repair patch then
+corrected the round's two
+four-round statements to five
+rounds with the repair record
+OR-300 named and re-solved the
+pair at offset 12298 spanning
+610, the pair summing to 12908
+(the body at 15,422), the
+patched body read back
+byte-identical by the owner.
+The final census of PR 85
+stands at 4 issue comments, 0
+reviews, and 0 review
+comments: the Trunk note
+7876776197 at 227 chars in its
+merged form; the bot shell
+7876777894; the owner's gate
+record 7878176592 at 1,821
+chars; and the owner's enqueue
+comment 7878177035 (12 chars,
+the trunk merge command)
+standing last by creation. No
+separate landing comment
+stands on the PR. The Trunk
+queue PR 86 stands closed
+unmerged. The Round 47 gate is
+graded in the open and stands
+CLEAN as discharged on the
+repair head 1c1cc6d7: spec
+fidelity PASS with no findings
+(its report at 7,844 chars);
+standards APPROVE on one Minor
+(its report at 5,771 chars),
+S-1 a record-placement Minor
+owing no repair; red team
+WITHHELD on one Minor (its
+report at 12,450 chars), F-1
+the realistic's uncompleted
+run stated at four rounds in
+OR-295 where the contract's
+own verdicts make it five,
+answered by the appended
+repair record OR-300 with the
+originals unrewritten, every
+other limb executed at its own
+hand on fresh assemblies with
+both closure gates whole and
+the closing pairs reproduced
+exactly; and the two delta
+reviews discharging F-1 on
+OR-300, spec delta PASS at
+6,221 chars and standards
+delta APPROVE at 6,061 chars,
+both with no findings. The
+CodeRabbit shell 7876777894
+stands settled at its true
+final form at this hand:
+11,987 chars, created
+2026-12-19T23:36:19Z, last
+edited 2026-12-20T01:14:58Z,
+after the repair push and
+before the merge, read whole
+at this hand. Its course: the
+bot reviewed automatically on
+opening and posted no review
+and no review comment on any
+endpoint, its pass standing in
+the shell alone; its opening
+form stood at 12,439 chars in
+the body's Step 0 record,
+moment-bounded, with Run ID
+8f710ebb-6690-4232-b00f-f2adf4
+b5a621 over the span
+ef4879af87acba4c560888093d8cf8
+800be5fbb2 to
+cc1ac40e03a3b5906caa8cbe3e196c
+f9005dd8b9, and the shell then
+re-rendered downward across
+the round (12,031 chars at
+2026-12-19T23:46:26Z) to its
+true final form after the
+repair push, its final Run ID
+fb47b38a-51da-471c-a10d-550c5e
+bf67d0 over the span to the
+repair head; its final
+assessment stands pinned to
+1c1cc6d74b28a41c7b79ae9aa0ebc7
+e397ab37ef, kind reviewed,
+effort 2 (Simple) at about 10
+minutes, p3, Change type
+Other; its Merge Risk panel
+reads Minimal up to 1c1cc with
+the coverage record naming
+source and covered commit both
+as the repair head, kind
+reviewed, its risk note
+observing that this change
+appends Round 47 records and
+corrects the consecutive
+incomplete-run count without
+changing runtime behavior and
+that no actionable
+merge-blocking risk is
+established; its walkthrough
+names the round correctly
+throughout, in rows over
+CONTRACT.md, and names PR 83
+as the possibly related pull
+request; its pre-merge checks
+stand at 4 passed in the final
+form, the Title check standing
+Passed, its full details
+observing that the title names
+the round and the record range
+while the range closes at
+OR-299, graded here as
+accurate in observation and as
+the standing convention (the
+title follows PR 83's title in
+form, the family span with the
+closure record after it), no
+change owed; the review stands
+on the included allowance with
+0 remaining after it; and its
+final form carries the line
+"No actionable comments were
+generated in the recent
+review." No line reading
+"Addressed in commit" stands
+anywhere on the PR. The Step 0
+record in PR 85's body stands
+read back whole at this hand:
+its moment-bounded shell
+figure of 12,439 chars stands
+covered by its express charge
+to this read-back, its true
+final form of 11,987 chars
+read here, its appendix pair
+(offset 12298 spanning 610,
+the pair summing to 12908)
+standing true of the body as
+the owner patched it, and
+every other claim in it stands
+confirmed as it reads. The
+owner's Round 47 LANDING at
+20261220T014500Z and Round 48
+CLAIM at 20261220T014600Z name
+exactly this lane's surface
+(the notices naming onrecord
+stand at 59 in this seating's
+enumeration through the git
+trees API, 4,573 notices
+enumerated, fleet-records main
+at
+6f5e3a6289a42d747a0d563651b779
+c794e89a6d), and nothing in
+any notice flags this round's
+assembled gate inputs. No pull
+request stands open on the
+repo at this hand. Checklist
+item 3 stands passing
+outright, graded whole here at
+the merged base: the canonical
+line (194 chars) stands
+byte-identical at its three
+homes, the repository
+description read live at this
+hand, the README's lede (line
+15 of README.md, the docs
+landing's header block
+standing above it), and the
+package description in
+Cargo.toml (line 5 of
+Cargo.toml). The remaining
+storefront items stand as the
+body states them. Hosted CI
+stands verified at this hand
+on the repair head 1c1cc6d7:
+23 check runs at 22 success
+and 1 skipped, the delta axes'
+earlier count of 22 runs at 21
+success and 1 skipped standing
+in their reports, runs having
+appended since in the standing
+way; the merge commit's own
+runs stand at 15, all success,
+at this hand, no cause
+asserted here. Round 47 ran in
+one build lane seating plus
+its repair lane, and this
+round runs in one build lane
+seating, disclosed whole on
+this round's body and in its
+attempts ledger: the lane read
+the coordination notices
+whole, settled PR 85 whole,
+created this round's branch at
+the base, exhausted the
+Codespace course at three
+creates refused on a billing
+disallowance (HTTP 402, out of
+monthly free usage or over
+budget) at
+2026-12-20T01:46:30Z,
+01:46:39Z, and 01:46:50Z, and
+assembled the base tree, the
+oracle tree, and the pin tree
+fresh through the API at its
+own paths, each verified blob
+for blob and mode for mode
+with its computed tree hash
+equal, under the owner's
+scoped ruling that execution
+of the repo's own code and the
+pinned flighttape tree's code,
+assembled fresh through the
+API at the lane's own target
+paths and verified blob for
+blob and mode for mode before
+reliance, stands authorized,
+and that content delivered
+inside a flagged exec result
+is never executed as code.
