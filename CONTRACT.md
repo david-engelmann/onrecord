@@ -21616,3 +21616,162 @@ reliance, stands authorized,
 and that content delivered
 inside a flagged exec result
 is never executed as code.
+
+OR-302. The realistic stands
+NOT COMPLETED in Round 48, its
+account standing here in the
+family's standing order,
+before the base gate and the
+family, as the charge to this
+round directs. The completion
+stood charged first to this
+round outside the bound of
+three launches, the bound
+standing exhausted as OR-295
+accounts it and OR-300 leaves
+it standing, the contracted
+shape unchanged (3,100 cells,
+0 splits, the twins composing
+to 2,600 lines and 652,833
+bytes at md5
+6cba153da883f7b76ad69373719b72
+ac, harness realistic24.py at
+md5
+f7a0c00151cfe413cc577568e1aac4
+8f, verified at this hand at
+OR-304). Three launches in
+substance ran, the segment's
+bound of three attempts, and a
+service restart killed each
+one in phase 1. Launch 1: the
+supervisor
+(realistic_sup48.py) started
+at 2026-12-20T02:10:41Z with
+/dev/full verified genuine in
+its own process tree
+(character device 1,7, a write
+failing ENOSPC), its bounded
+wait on the shared build slot
+ended acquired at 02:25:40Z,
+the device standing genuine
+again at the launch moment,
+and the harness spawned at
+02:25:40Z under CPython
+3.12.14 against the banked
+stable binary of OR-303 (md5
+d9cee6773cb5b830c13a863e9fa561
+9e) and the verified oracle
+sources; a service restart at
+about 02:26Z killed the
+supervisor and the harness
+together inside the first
+minute of composition, the
+twins surviving at 12 rust
+lines and 11 py lines,
+mid-compare at the kill, the
+harness log at 0 bytes. Launch
+2: the supervisor started at
+02:26:52Z in the restart's own
+tree with the device verified
+genuine in it, its bounded
+slot wait expired unacquired
+at 900 seconds at 02:41:52Z
+and it proceeded outside the
+hold under the disclosed
+exception, the device standing
+genuine again at the launch
+moment, and the harness
+spawned at 02:41:52Z under the
+same interpreter, binary, and
+sources, the supervisor
+checkpointing the twins'
+lines, bytes, and md5 every 60
+seconds to its checkpoint
+file; the twins composed in
+lockstep for 96 minutes to the
+checkpoint at 04:18:01Z, each
+standing at 1,388 lines and
+347,374 bytes with md5s equal
+at
+2ba74142e97dd1f7794a21e331dd48
+e8, no failure recorded and no
+split standing anywhere in the
+composed prefix, and a service
+restart at about 04:18Z then
+killed the supervisor and the
+harness together between that
+checkpoint and the next, the
+twins' files standing at 1,396
+rust lines and 1,395 py lines,
+one step apart mid-compare.
+Launch 3: the supervisor
+started at 04:19:54Z in the
+next restart's own tree, its
+slot wait ending acquired at
+once, the device verified
+genuine in it, and the harness
+spawned at 04:19:54Z; the
+twins composed in lockstep for
+109 minutes to the checkpoint
+at 06:09:13Z, each standing at
+1,359 lines and 340,270 bytes
+with md5s equal at
+add041a9eddeafaa070da35b698d17
+18, and a service restart at
+about 06:09Z then killed the
+supervisor and the harness
+together, the twins' files
+standing at 1,366 lines and
+341,979 bytes on each side
+with md5s equal at
+901a1b9c5003fc42069f5f6da8174b
+e4. The three launches'
+checkpoint md5s agree at every
+shared line count in the
+harness's deterministic course
+(the 700-line figure
+1a9cf22d83db7a86874323f3b23739
+4a and the 1,153-line figure
+4f149095fe54ea16bb1669eeaa7c27
+56 standing in two launches
+each), and no launch reached
+the harness's completed final
+accounting. Each launch counts
+as a launch in substance under
+the contract's own rule (each
+spawned the harness and
+composed; the pre-spawn deaths
+the rule excepts are not these
+cases), and with launch 3 the
+segment's three attempts stand
+spent: no fourth launch was
+attempted. The run's wall time
+at the box's contention,
+measured across the launches
+at rates decaying from about
+50 lines a minute to about 7,
+stands beyond every restart
+window the round observed, the
+longest survival at 109
+minutes against a phase 1 that
+stood 52 percent composed at
+that mark; no cause is
+asserted for the restarts
+beyond their standing pattern
+on this box, recorded in the
+attempts ledger. 0 of the
+realistic's 3,100 cells are
+claimed for Round 48, the
+family's terms standing at 371
+as OR-304 states them, and the
+completion stands charged
+first to Round 49 in the same
+form, the uncompleted run now
+standing at six rounds (43,
+44, 45, 46, 47, and 48), each
+disclosed in its own record in
+this same form. The checkpoint
+files and the twins' partial
+files stand banked in the
+lane's scratch as the
+launches' evidence.
