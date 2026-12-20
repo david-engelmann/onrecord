@@ -21982,3 +21982,87 @@ pin tests here), the
 realistic's 3,100 cells
 standing apart at OR-302 under
 its own accounting.
+
+OR-305. Round 48's chain
+stands at four commits on
+refine/or-round48 over base
+ea58b0747ca4d061d569ffff642727
+7a40aa5069:
+c66a139929b6df1c610870e09f3e9e
+c9b19f6e8f, tree 44e07e92,
+contract 613,844 bytes
+(OR-301, the settlement);
+9d1ec2dc22cd88f14d02d30baeddff
+62c905c4bb, tree 1e72a8d3,
+contract 618,251 (OR-302, the
+realistic);
+d73172888c8f30308a72761578b742
+7c98f4290f, tree 30050d23,
+contract 621,024 (OR-303, the
+base gate on the merged base);
+e2cdd0535c3344a2c03ded37ad627f
+79c3c43255, tree 38b120f7,
+contract 623,884 (OR-304, the
+verification family on current
+main). Each commit carries
+CONTRACT.md alone as an exact
+byte-prefix append with the
+Signed-off-by trailer exactly
+once, its tree asserted before
+the ref moved and read back
+after. The closure gate runs
+next on the closure tree
+itself, the base tree carrying
+this round's six records, on
+both assemblies in the
+standing form, the staged tree
+and the API extraction, and
+its outcome stands in the
+closure record that follows as
+the Status range's last item.
+
+OR-306. Round 48 closes. The
+closure gate ran whole on the
+closure tree itself on both
+assemblies, the staged tree
+and the API extraction,
+CLOSURE_GATE_OK standing on
+each: the closing pairs stand
+equal within each target at
+6f13de9fbc61d29da7bb8293404234
+d0 on the staged tree and
+46930c8f2ae6ef81791d945f076d9c
+ae on the API extraction, the
+pair values build-path scoped;
+cargo 75 as 51 store and 19
+streams and 4 cli-extras and 1
+mcp at exit 0 on each
+assembly; clippy with warnings
+denied and cargo fmt --check
+at exit 0 on each; the battery
+at 55 cells and 0 splits under
+CPython 3.12.14 on each;
+/dev/full probed genuine
+(character device 1,7, writes
+failing with ENOSPC) in each
+gate's own tree before any
+device-dependent figure was
+counted; the codepoint scan of
+the closure contract at 0 em
+dashes and 0 en dashes with
+its planted control counted
+first at 1 and 1, on each
+assembly; the final gates
+re-run whole on the final tree
+at the draft runs' own target
+paths reproducing the solved
+pairs exactly; wrap care
+stands across the appended
+span, the head contract
+carrying exactly the six
+trailing-whitespace lines of
+the base prefix and no more;
+the round's completed cells at
+371 in terms; no public
+surface touched beyond
+CONTRACT.md.
