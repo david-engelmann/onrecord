@@ -22431,3 +22431,100 @@ on partial composition, per
 the charge. The uncompleted
 run stands at seven rounds,
 Rounds 43 to 49.
+
+OR-309. The base gate stands
+whole on the merged base at
+this hand, every figure at
+this lane's own hand on
+assemblies built fresh for
+this round. The base tree is
+main's tree
+5bafe26208872f1d7276ed5fc16cda
+78b6b8bf0a at
+cb7f3ffd9eec43a4d9f3b52b1051fb
+18deff3293, assembled fresh
+through the API at this lane's
+own path and verified blob for
+blob and mode for mode before
+any figure rested on it: 137
+blobs, each fetched blob's
+recomputed hash equal to the
+hash the API returned for it,
+the computed git tree hash of
+the whole assembly equal to
+the tree hash on the commit,
+and the tree's CONTRACT.md
+equal byte for byte to the
+contract this item appends to.
+The clean-rebuild pair stands
+equal at this lane's target
+path: two cargo builds of the
+tree from clean, the second
+after cargo clean removed 293
+files and 79.9MiB, both
+producing a binary of
+8,836,248 bytes at md5
+b69a75f875fd8b56b39a40781fb0c4
+9e, the banked stable binary
+standing at that same md5 at
+mode 755, its value build-path
+scoped under the contract's
+provenance rule and stated so.
+Clippy over all targets with
+warnings denied exits 0 and
+cargo fmt in check mode exits
+0, both on the same assembly.
+The test leg ran in the
+runner's own tree with
+/dev/full verified genuine in
+that tree (character device
+1,7, a write failing ENOSPC,
+the wait at 0s): cargo test
+exits 0, and the counts stand
+counted at this hand from the
+full output of a re-run of the
+same suite on the same
+assembly, the gate runner's
+own counting pass having died
+on its latent single-group
+defect after its test leg
+exited 0 (the defect disclosed
+at OR-288, standing unrepaired
+in the runner): 75 passed and
+0 failed, as 0 and 0 for the
+library and binary unit
+suites, 4 for the CLI extras
+suite, 1 for the MCP suite, 51
+for the store suite, 19 for
+the streams suite, and 0 for
+the doc tests, over seven
+result lines, the two
+feat-landing suites
+(cli-extras and mcp)
+accounting for the growth from
+the 70 of Round 44's base
+gate. The budget constants
+stand read from the verified
+assembly: src/store.rs line 32
+carries BUDGET_READ at (990,
+988) and line 34 carries
+BUDGET_READ_NARROW at (989,
+987), the standing values at
+their standing lines. The
+runner acquired the shared
+build slot at once inside its
+bounded wait, no exception
+standing for this gate. The
+oracle stands verified through
+the API at the same hand:
+commit
+0c25a9aa703b38c7579f7928d61443
+a881a62465, tree
+f88eb75044f2e751915ab9a8254261
+77972f2b58, assembled fresh at
+this lane's own path at 14
+blobs with every blob hash
+verified and the computed tree
+hash equal, its sources the
+battery's and the realistic's
+Python arm.
