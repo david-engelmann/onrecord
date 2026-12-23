@@ -22836,3 +22836,50 @@ claimed, and its completion
 stands charged first to Round
 50 outside any bound, in the
 same form.
+
+OR-314. Repair record,
+appended after the round
+closed, answering the spec
+fidelity delta axis's finding
+D-1 (Minor) at this round's
+gate, which sustained in
+substance the bot's inline
+Minor, review comment
+4994936075 on the first repair
+commit. OR-312, the closure
+record and the last item of
+the Status range, closes with
+the sentence that Round 50
+opens at OR-313. The first
+repair record took OR-313, and
+it nowhere records the
+displacement or Round 50's
+corrected opening, so the
+closure record's forward
+statement stands false in the
+head contract. One consequence
+stands recorded for the next
+round, in the form the
+contract's own precedent
+settled when the record that
+took OR-234 corrected the
+opening OR-233 had stated:
+this record stands outside the
+Status range, which continues
+to run through OR-312, and
+with OR-313 taken by the first
+repair record and OR-314 taken
+by this record, Round 50 opens
+at OR-315, not at the OR-313
+that OR-312 states; OR-312 and
+OR-313 both stand unrewritten,
+and Round 50's settlement
+records the shift from this
+record. Nothing else is
+corrected: the realistic's
+verdict for Round 49 stands
+NOT COMPLETED with 0 cells
+claimed, and its completion
+stands charged first to Round
+50 outside any bound, in the
+same form.
